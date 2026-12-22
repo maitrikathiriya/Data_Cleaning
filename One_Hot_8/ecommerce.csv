@@ -1,0 +1,201 @@
+Product,Brand,Category,Customer_Type,Payment_Method,Region,Quantity,Unit_Price,Discount_Percent,Rating
+Phone,NovaTech,Electronics,New,UPI,North,3,51948,20,2
+Phone,NovaTech,Accessories,Returning,Credit Card,South,1,44603,10,3
+Laptop,Orbit,Accessories,VIP,UPI,East,6,18444,20,5
+Smartwatch,Orbit,Accessories,Returning,Debit Card,South,6,67313,5,4
+Smartwatch,Orbit,Electronics,New,Debit Card,North,6,14461,10,3
+Smartwatch,Zenith,Electronics,New,Credit Card,South,2,49931,5,5
+Phone,Zenith,Accessories,VIP,Debit Card,North,4,45815,15,4
+Phone,Apex,Accessories,New,Cash,North,5,16608,5,5
+Phone,NovaTech,Wearables,Returning,Cash,North,2,17022,10,3
+Laptop,NovaTech,Wearables,New,Cash,East,6,62174,20,4
+Tablet,Apex,Accessories,VIP,Debit Card,North,4,33283,20,1
+Tablet,Zenith,Accessories,VIP,Cash,East,1,1766,15,5
+Headphones,NovaTech,Electronics,New,UPI,South,2,60229,5,1
+Headphones,Orbit,Electronics,Returning,Credit Card,East,6,63230,15,2
+Headphones,NovaTech,Electronics,Returning,Credit Card,South,3,54081,20,2
+Phone,NovaTech,Electronics,New,UPI,West,6,34981,0,2
+Phone,NovaTech,Wearables,Returning,UPI,West,7,24128,0,2
+Phone,Zenith,Electronics,New,Cash,East,3,16858,10,2
+Phone,Apex,Electronics,VIP,UPI,North,1,76702,0,2
+Laptop,NovaTech,Accessories,VIP,UPI,West,3,56435,0,1
+Tablet,Apex,Accessories,New,Cash,West,7,16325,10,2
+Smartwatch,Zenith,Wearables,Returning,Debit Card,South,2,78938,20,4
+Phone,Orbit,Accessories,New,Credit Card,North,5,76207,10,1
+Laptop,Zenith,Accessories,New,Debit Card,North,6,14683,15,4
+Headphones,Apex,Electronics,VIP,Debit Card,West,7,50100,10,5
+Tablet,Orbit,Electronics,Returning,UPI,North,1,40981,10,2
+Headphones,Zenith,Wearables,VIP,Debit Card,South,2,67458,5,3
+Tablet,Orbit,Wearables,VIP,UPI,East,5,71650,20,5
+Phone,NovaTech,Accessories,Returning,Cash,North,5,76242,5,4
+Smartwatch,Orbit,Electronics,Returning,Debit Card,South,4,77604,10,2
+Phone,Apex,Electronics,New,Cash,West,7,67278,5,3
+Laptop,Orbit,Electronics,New,UPI,West,7,39568,5,2
+Headphones,Orbit,Electronics,New,UPI,North,7,26393,10,5
+Headphones,Zenith,Electronics,VIP,UPI,North,7,79548,0,1
+Tablet,Orbit,Wearables,Returning,Debit Card,West,5,48879,20,4
+Headphones,NovaTech,Accessories,VIP,UPI,East,7,29899,15,4
+Headphones,Zenith,Electronics,Returning,Credit Card,North,7,13101,0,3
+Tablet,NovaTech,Wearables,VIP,Debit Card,West,5,68440,0,1
+Headphones,NovaTech,Wearables,New,Credit Card,South,7,17052,10,4
+Laptop,Orbit,Wearables,New,Debit Card,West,5,53798,0,3
+Phone,Apex,Accessories,Returning,Credit Card,West,4,29033,15,2
+Tablet,NovaTech,Electronics,Returning,Credit Card,South,5,61811,15,2
+Tablet,Zenith,Accessories,New,UPI,West,5,10762,10,1
+Phone,Orbit,Electronics,Returning,Cash,North,1,50047,20,2
+Laptop,Apex,Accessories,Returning,Cash,East,1,63867,0,1
+Phone,Apex,Electronics,Returning,UPI,West,7,35605,20,3
+Laptop,Zenith,Electronics,Returning,Debit Card,East,3,16515,15,3
+Laptop,Orbit,Electronics,VIP,Credit Card,South,3,27588,0,1
+Smartwatch,NovaTech,Wearables,VIP,Cash,West,2,57346,20,1
+Smartwatch,Orbit,Wearables,Returning,Cash,West,6,34999,10,1
+Tablet,NovaTech,Wearables,New,Debit Card,South,1,12702,5,1
+Smartwatch,NovaTech,Electronics,Returning,Debit Card,West,3,19449,5,1
+Smartwatch,NovaTech,Wearables,VIP,Debit Card,South,7,18747,5,2
+Headphones,Apex,Accessories,VIP,Debit Card,South,5,71305,0,4
+Headphones,Orbit,Accessories,Returning,Credit Card,North,5,72385,0,4
+Headphones,Apex,Wearables,VIP,Debit Card,North,5,42459,5,2
+Headphones,Apex,Wearables,New,Debit Card,North,4,49335,15,5
+Laptop,Zenith,Accessories,VIP,Debit Card,North,1,76210,0,4
+Smartwatch,Orbit,Electronics,New,Credit Card,South,4,38637,0,3
+Phone,NovaTech,Accessories,VIP,UPI,South,3,18287,5,3
+Phone,Apex,Electronics,Returning,UPI,South,5,18525,5,3
+Headphones,Apex,Accessories,VIP,Credit Card,South,4,39902,0,1
+Smartwatch,Apex,Wearables,New,Cash,East,2,15905,10,5
+Phone,Zenith,Accessories,VIP,Credit Card,North,7,56100,20,5
+Headphones,Apex,Electronics,VIP,Credit Card,West,2,1243,5,5
+Tablet,Apex,Wearables,New,Credit Card,East,4,19189,0,4
+Headphones,NovaTech,Electronics,VIP,Credit Card,North,5,51153,20,5
+Headphones,NovaTech,Electronics,New,Credit Card,East,7,48263,20,4
+Phone,Orbit,Electronics,VIP,Debit Card,East,1,57348,15,2
+Phone,Apex,Electronics,New,Cash,South,2,42222,15,4
+Headphones,Apex,Accessories,New,UPI,West,4,16916,0,2
+Headphones,NovaTech,Accessories,Returning,Credit Card,North,7,18493,15,3
+Laptop,Orbit,Wearables,Returning,Credit Card,North,3,6222,20,1
+Headphones,NovaTech,Wearables,Returning,UPI,East,1,39933,10,1
+Tablet,Apex,Accessories,Returning,UPI,East,6,38585,0,5
+Tablet,Orbit,Electronics,Returning,UPI,East,4,42247,20,1
+Laptop,Orbit,Accessories,Returning,Credit Card,South,2,59384,10,3
+Tablet,Orbit,Wearables,New,Cash,South,2,28651,10,1
+Phone,Orbit,Wearables,New,UPI,South,7,9214,10,2
+Laptop,NovaTech,Wearables,Returning,Debit Card,West,2,5952,20,4
+Smartwatch,Zenith,Electronics,VIP,UPI,East,4,22766,20,5
+Laptop,Orbit,Accessories,VIP,Cash,West,3,58371,10,2
+Tablet,Zenith,Accessories,Returning,Debit Card,South,1,37915,0,3
+Phone,Orbit,Electronics,Returning,Cash,South,3,69619,10,1
+Smartwatch,Zenith,Electronics,Returning,Credit Card,South,4,22740,20,1
+Tablet,NovaTech,Electronics,VIP,Cash,North,6,39128,0,2
+Smartwatch,Orbit,Electronics,New,Cash,South,7,5445,10,4
+Headphones,Orbit,Wearables,VIP,UPI,West,2,2332,5,5
+Tablet,Zenith,Wearables,VIP,UPI,South,7,65224,0,5
+Laptop,NovaTech,Accessories,VIP,Debit Card,East,3,21795,20,2
+Tablet,Orbit,Wearables,Returning,Credit Card,North,2,51621,15,2
+Headphones,Zenith,Accessories,VIP,Credit Card,West,1,74544,10,4
+Headphones,NovaTech,Accessories,New,Cash,South,5,31001,0,5
+Phone,Orbit,Electronics,Returning,Credit Card,South,3,33298,5,1
+Laptop,Apex,Accessories,New,UPI,East,4,51631,20,2
+Tablet,Zenith,Accessories,Returning,UPI,East,4,64493,15,5
+Laptop,Orbit,Accessories,Returning,Debit Card,West,4,18082,15,3
+Smartwatch,NovaTech,Accessories,New,Credit Card,West,3,34380,5,4
+Tablet,Zenith,Wearables,New,UPI,North,4,19169,20,5
+Tablet,Apex,Accessories,Returning,UPI,East,5,19452,5,4
+Tablet,Orbit,Wearables,Returning,Credit Card,East,4,48130,20,1
+Phone,NovaTech,Accessories,Returning,UPI,North,7,30831,0,3
+Laptop,Orbit,Wearables,Returning,Credit Card,West,3,53587,10,3
+Tablet,Zenith,Electronics,VIP,Cash,West,2,55863,0,1
+Smartwatch,Orbit,Accessories,New,Credit Card,West,5,4660,5,5
+Phone,Apex,Accessories,Returning,Credit Card,West,4,68427,5,4
+Phone,Orbit,Wearables,VIP,Debit Card,North,1,73973,0,4
+Headphones,NovaTech,Accessories,VIP,Cash,South,3,12289,0,2
+Phone,Apex,Accessories,New,Credit Card,West,2,30163,0,5
+Tablet,Orbit,Wearables,New,Credit Card,West,2,58093,20,5
+Headphones,Apex,Electronics,VIP,Credit Card,South,7,26959,20,1
+Laptop,Orbit,Wearables,VIP,Debit Card,East,7,34481,5,2
+Tablet,NovaTech,Wearables,VIP,Credit Card,South,4,32137,15,3
+Phone,Apex,Accessories,VIP,Credit Card,West,3,65303,20,3
+Smartwatch,Zenith,Wearables,VIP,UPI,East,6,55327,5,1
+Tablet,Apex,Electronics,VIP,Debit Card,East,7,57927,5,2
+Smartwatch,Apex,Accessories,New,Cash,West,7,42477,20,1
+Phone,Zenith,Wearables,New,UPI,North,6,37875,20,1
+Laptop,NovaTech,Accessories,New,Debit Card,North,6,10284,0,5
+Phone,Orbit,Electronics,New,UPI,North,4,67580,20,5
+Laptop,Orbit,Accessories,New,Debit Card,South,7,37833,10,1
+Headphones,Zenith,Accessories,New,Credit Card,South,2,30987,20,5
+Tablet,Orbit,Electronics,New,UPI,West,5,9041,5,4
+Tablet,Zenith,Electronics,Returning,Cash,South,2,39685,5,4
+Laptop,NovaTech,Wearables,VIP,Credit Card,North,7,66747,15,3
+Tablet,Apex,Wearables,New,Debit Card,North,3,71492,0,4
+Smartwatch,Apex,Accessories,New,UPI,South,2,17320,0,5
+Headphones,Apex,Accessories,Returning,Cash,East,3,20961,20,4
+Laptop,Orbit,Electronics,New,Debit Card,East,5,64578,10,5
+Phone,NovaTech,Electronics,New,UPI,South,4,55298,0,5
+Phone,Orbit,Accessories,Returning,Cash,West,5,6239,5,3
+Tablet,Orbit,Wearables,New,UPI,North,6,10144,20,3
+Smartwatch,Zenith,Electronics,VIP,Cash,East,3,78695,0,4
+Tablet,NovaTech,Wearables,Returning,Credit Card,South,5,48310,5,5
+Laptop,Apex,Accessories,Returning,Cash,South,6,38018,0,3
+Tablet,Apex,Wearables,VIP,Cash,West,2,38817,0,5
+Phone,Zenith,Electronics,Returning,Credit Card,South,3,33154,0,5
+Laptop,Zenith,Accessories,VIP,Cash,South,4,8412,20,4
+Phone,Zenith,Wearables,New,UPI,North,6,49108,0,5
+Headphones,Apex,Accessories,VIP,UPI,South,4,77984,20,2
+Headphones,Apex,Accessories,Returning,Debit Card,East,5,72941,20,1
+Phone,Zenith,Electronics,New,UPI,East,6,61870,5,5
+Headphones,Orbit,Wearables,VIP,Cash,South,6,28500,5,2
+Phone,Apex,Accessories,Returning,Debit Card,North,3,30930,15,2
+Tablet,NovaTech,Accessories,Returning,Debit Card,North,7,24320,10,1
+Tablet,Orbit,Electronics,New,Debit Card,East,6,22951,0,5
+Smartwatch,NovaTech,Wearables,VIP,Credit Card,West,2,22407,0,1
+Phone,NovaTech,Wearables,Returning,Cash,East,7,34250,20,3
+Tablet,Apex,Wearables,Returning,UPI,West,2,10673,20,5
+Headphones,NovaTech,Accessories,VIP,Credit Card,West,5,34417,20,3
+Laptop,Orbit,Accessories,Returning,UPI,South,3,12908,10,3
+Tablet,Apex,Electronics,Returning,UPI,East,5,66760,0,1
+Tablet,Orbit,Accessories,VIP,Debit Card,East,4,5392,20,1
+Laptop,Zenith,Accessories,New,UPI,South,5,62261,5,5
+Laptop,Apex,Accessories,New,Credit Card,South,7,33497,10,5
+Tablet,Zenith,Accessories,VIP,Cash,East,3,47103,20,3
+Phone,NovaTech,Electronics,Returning,Debit Card,East,5,30463,10,1
+Headphones,NovaTech,Accessories,Returning,Cash,West,5,74455,5,3
+Smartwatch,Orbit,Electronics,New,Cash,West,3,46037,20,1
+Headphones,NovaTech,Electronics,Returning,Debit Card,West,2,21092,10,4
+Laptop,Orbit,Accessories,New,UPI,North,2,67851,5,3
+Headphones,Apex,Wearables,VIP,Cash,West,6,5849,5,3
+Smartwatch,Orbit,Wearables,VIP,UPI,South,5,2574,20,1
+Laptop,NovaTech,Accessories,Returning,Debit Card,East,1,6743,20,1
+Laptop,Zenith,Wearables,Returning,Debit Card,West,1,47189,10,3
+Smartwatch,NovaTech,Electronics,VIP,Cash,North,6,51341,15,2
+Smartwatch,NovaTech,Wearables,VIP,Debit Card,South,7,78028,15,3
+Headphones,Zenith,Accessories,Returning,UPI,West,6,65952,10,5
+Phone,NovaTech,Accessories,New,Credit Card,East,3,45436,10,4
+Smartwatch,NovaTech,Accessories,Returning,Credit Card,North,2,11460,20,3
+Tablet,NovaTech,Accessories,Returning,Credit Card,North,5,34672,20,2
+Phone,Apex,Electronics,Returning,Cash,North,4,79229,10,2
+Laptop,Orbit,Electronics,VIP,Debit Card,East,3,5417,15,5
+Laptop,Zenith,Electronics,New,UPI,East,3,43437,0,5
+Headphones,NovaTech,Accessories,VIP,Credit Card,North,3,50314,5,3
+Tablet,Apex,Accessories,New,UPI,South,2,1261,5,4
+Tablet,Orbit,Electronics,New,UPI,East,1,69934,20,3
+Tablet,Zenith,Electronics,Returning,Debit Card,North,6,23709,20,5
+Tablet,NovaTech,Wearables,VIP,Debit Card,East,6,34702,15,4
+Headphones,Zenith,Accessories,New,Debit Card,North,2,5523,5,2
+Phone,Zenith,Wearables,New,UPI,East,3,71583,20,1
+Phone,Zenith,Wearables,New,Cash,North,1,10194,0,4
+Smartwatch,Apex,Accessories,New,Debit Card,East,6,63946,20,1
+Phone,Orbit,Wearables,New,Debit Card,East,6,53192,15,3
+Smartwatch,Zenith,Wearables,VIP,UPI,West,3,7386,5,2
+Laptop,Zenith,Electronics,VIP,UPI,South,1,40097,10,5
+Laptop,Apex,Electronics,VIP,Cash,South,5,36803,20,2
+Headphones,Apex,Electronics,New,Debit Card,North,2,51078,15,1
+Phone,Zenith,Accessories,Returning,UPI,East,3,22177,0,5
+Tablet,NovaTech,Wearables,New,UPI,West,2,14120,20,2
+Headphones,Apex,Electronics,VIP,Debit Card,North,1,68291,10,4
+Tablet,Zenith,Electronics,Returning,UPI,West,7,48021,10,4
+Smartwatch,Zenith,Electronics,New,Cash,East,7,20710,10,2
+Laptop,NovaTech,Wearables,Returning,Debit Card,North,2,53649,5,4
+Smartwatch,Orbit,Electronics,VIP,Debit Card,North,5,59764,20,3
+Headphones,Zenith,Electronics,New,Cash,West,2,17018,10,5
+Headphones,NovaTech,Wearables,Returning,Debit Card,West,6,36927,15,5
+Tablet,Zenith,Wearables,New,Credit Card,North,2,70299,5,3
+Laptop,NovaTech,Wearables,Returning,Debit Card,South,5,74846,5,2
+Headphones,Apex,Accessories,New,Credit Card,North,5,16049,10,3

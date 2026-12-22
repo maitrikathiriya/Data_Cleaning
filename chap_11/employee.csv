@@ -1,0 +1,1501 @@
+employee_id,age,gender,department,city,education_level,employment_type,years_experience,monthly_salary_inr,weekly_work_hours,performance_rating,annual_leave_days,training_hours_yearly,projects_completed,remote_work_days_week,overtime_hours_monthly,satisfaction_score
+EMP200001,55,Male,Operations,Surat,Diploma,Full-time,22,40763.0,9.5,2.6,19,6.4,10,4,5.8,3
+EMP200002,55,Female,Sales,Vadodara,Master,Full-time,25,35715.0,8.3,2.7,9,22.8,1,2,15.4,4
+EMP200003,25,Female,Operations,Bengaluru,Master,Full-time,0,62298.0,9.4,3.2,17,3.2,15,1,9.8,2
+EMP200004,26,Female,IT,Rajkot,Master,Full-time,0,57217.0,10.2,2.2,5,16.1,13,5,6.8,6
+EMP200005,39,Male,Customer Support,Ahmedabad,PhD,Contract,15,48024.0,9.0,2.9,3,7.3,11,3,5.7,5
+EMP200006,55,Female,Design,Pune,Bachelor,Part-time,31,30236.0,9.1,3.3,4,1.8,9,4,9.3,8
+EMP200007,50,Female,Design,Bengaluru,High School,Full-time,26,18000.0,8.7,4.2,22,12.4,10,2,26.4,5
+EMP200008,35,Male,HR,Bengaluru,High School,Part-time,15,30794.0,7.0,4.3,23,6.5,11,4,13.8,3
+EMP200009,27,Male,HR,Surat,Diploma,Contract,0,44440.0,8.0,3.5,17,9.4,7,5,4.8,7
+EMP200010,49,Male,Design,Vadodara,Master,Full-time,28,65323.0,9.3,2.5,22,4.5,6,3,11.3,7
+EMP200011,40,Male,Customer Support,Delhi,Diploma,Contract,20,57353.0,9.5,3.8,24,17.4,4,4,6.8,3
+EMP200012,56,Female,Customer Support,Vadodara,Bachelor,Part-time,23,50120.0,7.6,3.8,22,3.1,2,3,1.5,2
+EMP200013,37,Male,Accounting,Delhi,Bachelor,Full-time,17,18000.0,8.3,3.5,4,3.1,8,0,2.5,8
+EMP200014,24,Male,Operations,Ahmedabad,PhD,Full-time,0,57173.0,8.0,4.2,25,5.2,12,2,4.0,3
+EMP200015,46,Male,Customer Support,Delhi,High School,Full-time,14,33647.0,8.4,3.4,12,3.8,9,4,6.3,3
+EMP200016,57,Male,Design,Delhi,Bachelor,Full-time,36,55294.0,7.3,2.5,6,8.5,8,4,11.3,6
+EMP200017,58,Female,Operations,Surat,Bachelor,Contract,30,66828.0,8.8,3.1,3,18.8,6,2,3.8,7
+EMP200018,30,Female,IT,Ahmedabad,Bachelor,Contract,8,60349.0,7.3,4.0,13,25.0,11,2,23.7,4
+EMP200019,53,Male,Customer Support,Rajkot,Diploma,Part-time,27,62841.0,9.1,3.6,11,12.7,12,5,12.0,6
+EMP200020,50,Female,Sales,Bengaluru,Bachelor,Full-time,17,34473.0,9.0,2.3,25,9.1,14,1,1.4,7
+EMP200021,57,Female,Design,Rajkot,Bachelor,Full-time,30,52431.0,7.9,2.9,25,4.7,0,1,3.7,1
+EMP200022,112,Female,HR,Rajkot,High School,Full-time,34,60596.0,6.5,3.0,3,3.1,1,2,5.9,5
+EMP200023,28,Male,HR,Bengaluru,Diploma,Full-time,4,84768.0,8.3,2.1,5,21.8,9,1,8.5,5
+EMP200024,36,Male,Sales,Delhi,Bachelor,Full-time,8,18957.0,9.4,3.7,12,6.3,2,3,2.4,10
+EMP200025,56,Female,IT,Vadodara,Master,Full-time,32,76137.0,8.1,4.5,6,29.0,7,5,14.8,9
+EMP200026,31,Male,Design,Surat,Diploma,Full-time,2,52113.0,7.9,3.3,9,4.4,13,2,1.3,2
+EMP200027,38,Male,IT,Bengaluru,Bachelor,Full-time,10,57943.0,8.3,3.5,24,4.8,15,5,10.4,6
+EMP200028,41,Male,IT,Bengaluru,Master,Full-time,20,59028.0,5.3,2.6,18,10.0,8,5,8.2,4
+EMP200029,27,Female,Design,Surat,Master,Full-time,0,92496.0,8.8,2.3,2,1.5,5,1,1.0,7
+EMP200030,42,Male,Operations,Rajkot,Bachelor,Full-time,15,43556.0,9.5,5.0,6,15.4,6,0,5.7,1
+EMP200031,45,Male,IT,Vadodara,Bachelor,Full-time,15,53935.0,8.6,3.2,18,19.7,10,5,1.5,2
+EMP200032,44,Female,Customer Support,Delhi,Bachelor,Full-time,18,46049.0,9.6,2.9,2,8.9,3,1,1.1,7
+EMP200033,22,Male,Marketing,Ahmedabad,Diploma,Part-time,0,54887.0,9.4,4.2,8,2.4,14,0,2.0,2
+EMP200034,51,Female,IT,Mumbai,Bachelor,Part-time,19,18000.0,8.6,2.1,2,11.2,10,4,19.1,4
+EMP200035,35,Other,Design,Ahmedabad,Diploma,Full-time,5,77860.0,9.4,3.5,6,3.1,15,4,12.1,7
+EMP200036,47,Male,Sales,Delhi,Bachelor,Contract,13,53171.0,9.4,4.4,1,11.1,15,1,16.0,10
+EMP200037,45,Female,Operations,Mumbai,Master,Full-time,24,51519.0,7.5,3.8,7,6.0,8,0,2.6,7
+EMP200038,42,Female,HR,Vadodara,Diploma,Part-time,11,63323.0,8.5,3.1,7,8.0,6,1,0.8,3
+EMP200039,55,Male,Design,Pune,Bachelor,Full-time,26,42568.0,8.2,2.6,8,2.9,1,2,10.4,7
+EMP200040,43,Male,Marketing,Delhi,Bachelor,Part-time,13,26231.0,8.3,2.6,22,1.8,0,1,4.8,1
+EMP200041,53,Female,Operations,Bengaluru,Master,Part-time,19,46918.0,8.8,2.7,1,14.7,8,3,15.1,1
+EMP200042,35,Female,IT,Ahmedabad,Bachelor,Part-time,8,32605.0,8.6,1.8,9,10.2,13,4,0.7,9
+EMP200043,48,Female,Accounting,Mumbai,Diploma,Full-time,17,46599.0,9.1,3.9,18,17.3,10,0,15.8,10
+EMP200044,50,Male,Operations,Surat,Bachelor,Full-time,16,18000.0,9.1,3.0,1,6.4,12,4,7.3,9
+EMP200045,31,Male,Accounting,Delhi,High School,Full-time,7,55811.0,7.5,4.5,19,9.2,7,2,10.1,3
+EMP200046,48,Female,Accounting,Bengaluru,Bachelor,Full-time,26,44238.0,7.6,2.6,16,7.7,0,4,9.2,3
+EMP200047,60,Female,Customer Support,Surat,Master,Full-time,28,26449.0,7.8,3.2,4,19.0,15,4,4.4,7
+EMP200048,22,Male,Design,Vadodara,PhD,Full-time,0,82470.0,9.1,1.9,20,1.6,13,0,9.5,8
+EMP200049,39,Male,Sales,Pune,PhD,Full-time,11,51961.0,9.2,3.7,12,16.3,4,2,0.7,2
+EMP200050,23,Male,IT,Ahmedabad,Master,Full-time,0,50806.0,8.2,3.5,9,9.2,2,2,5.6,1
+EMP200051,41,Male,Accounting,Rajkot,Bachelor,Full-time,7,32100.0,7.9,3.6,20,11.8,12,4,7.1,5
+EMP200052,36,Female,Marketing,Delhi,High School,Part-time,13,60653.0,9.0,3.7,20,11.2,4,1,9.9,9
+EMP200053,41,Male,Sales,Vadodara,Bachelor,Full-time,19,35674.0,7.1,3.1,9,10.3,3,4,12.2,9
+EMP200054,36,Female,Sales,Ahmedabad,High School,Full-time,7,43716.0,9.2,3.9,18,1.9,5,4,16.9,4
+EMP200055,23,Female,HR,Mumbai,High School,Full-time,0,50140.0,9.8,2.3,12,23.6,0,5,9.3,4
+EMP200056,35,Male,Accounting,Pune,Master,Full-time,5,58869.0,7.7,2.5,10,4.6,14,0,15.8,4
+EMP200057,48,Female,Marketing,Mumbai,Diploma,Full-time,20,47033.0,7.9,3.7,18,6.3,5,2,3.4,9
+EMP200058,49,Female,Sales,Mumbai,PhD,Full-time,21,46373.0,8.9,3.3,19,9.5,13,2,6.2,3
+EMP200059,22,Female,Sales,Delhi,Bachelor,Part-time,0,58945.0,8.1,3.3,24,4.3,10,0,15.6,9
+EMP200060,45,Female,Operations,Vadodara,Diploma,Full-time,17,80027.0,9.1,4.8,5,11.7,10,1,14.1,5
+EMP200061,39,Male,Accounting,Ahmedabad,Diploma,Contract,6,55692.0,8.0,3.1,24,7.0,11,5,19.5,10
+EMP200062,57,Female,Accounting,Ahmedabad,PhD,Contract,34,47938.0,9.5,3.9,0,6.2,10,2,3.1,6
+EMP200063,44,Male,HR,Rajkot,High School,Contract,12,61094.0,8.5,3.1,3,16.6,11,2,13.8,1
+EMP200064,40,Male,Design,Pune,PhD,Full-time,10,33371.0,10.2,3.7,1,5.7,1,1,1.4,8
+EMP200065,38,Female,Marketing,Mumbai,Master,Part-time,16,51629.0,9.2,2.6,0,7.8,9,5,6.6,10
+EMP200066,51,Male,Accounting,Ahmedabad,High School,Full-time,30,53703.0,8.4,3.7,12,6.3,12,1,10.5,8
+EMP200067,50,Male,Sales,Pune,Bachelor,Full-time,18,54909.0,8.5,3.6,18,8.9,3,2,2.6,2
+EMP200068,50,Male,Design,Bengaluru,Bachelor,Full-time,18,36385.0,9.5,3.5,15,13.0,6,0,1.5,4
+EMP200069,57,Female,Sales,Rajkot,Master,Full-time,32,20819.0,8.3,4.1,2,25.2,6,3,12.0,8
+EMP200070,29,Female,Marketing,Vadodara,Master,Full-time,0,55458.0,9.7,3.7,13,7.0,4,4,2.7,5
+EMP200071,53,Other,Marketing,Pune,Diploma,Full-time,30,49635.0,7.7,3.0,24,8.3,12,5,15.4,9
+EMP200072,40,Male,Design,Vadodara,Master,Full-time,9,41497.0,9.1,4.1,22,3.7,11,4,9.2,8
+EMP200073,35,Male,Design,Surat,High School,Full-time,15,82240.0,9.4,4.1,25,17.2,5,1,7.2,9
+EMP200074,47,Male,Accounting,Ahmedabad,Diploma,Part-time,21,38400.0,9.9,2.3,11,23.0,12,1,23.3,10
+EMP200075,60,Male,Operations,Surat,Bachelor,Full-time,39,18894.0,11.0,3.5,2,21.9,15,0,5.9,7
+EMP200076,50,Male,Sales,Bengaluru,PhD,Full-time,23,73428.0,8.9,4.2,25,1.3,4,4,9.3,4
+EMP200077,48,Male,Design,Bengaluru,Bachelor,Part-time,14,52427.0,9.3,2.7,14,6.3,4,1,13.0,7
+EMP200078,46,Female,IT,Pune,Bachelor,Full-time,17,51633.0,8.6,2.8,12,3.3,7,1,2.6,7
+EMP200079,21,Male,Customer Support,Bengaluru,Bachelor,Full-time,0,52996.0,8.6,3.4,13,23.3,5,3,8.9,3
+EMP200080,54,Female,Sales,Bengaluru,High School,Full-time,30,75083.0,7.8,1.5,25,5.1,0,2,12.3,2
+EMP200081,41,Female,Operations,Pune,Diploma,Full-time,8,45678.0,7.9,3.4,7,2.4,11,3,8.6,3
+EMP200082,28,Male,Sales,Rajkot,Master,Full-time,3,48166.0,9.4,3.9,22,2.7,7,2,1.0,8
+EMP200083,35,Male,Marketing,Bengaluru,Bachelor,Full-time,14,52632.0,9.0,4.0,14,4.0,1,2,9.0,3
+EMP200084,42,Male,IT,Delhi,Diploma,Part-time,12,51756.0,8.1,3.9,19,0.8,14,4,2.6,6
+EMP200085,56,Male,IT,Rajkot,Bachelor,Full-time,28,66612.0,7.4,3.5,8,10.0,12,0,7.5,1
+EMP200086,42,Male,Customer Support,Vadodara,Master,Full-time,18,49086.0,9.5,2.9,23,4.4,0,5,10.5,4
+EMP200087,60,Female,Operations,Mumbai,High School,Full-time,30,69088.0,8.1,4.3,3,7.5,14,4,8.3,8
+EMP200088,48,Male,HR,Delhi,Bachelor,Full-time,75,74211.0,8.9,2.6,6,2.9,10,1,4.2,9
+EMP200089,28,Male,IT,Delhi,Bachelor,Part-time,1,50265.0,8.7,3.7,25,9.1,3,1,1.4,9
+EMP200090,38,Male,IT,Delhi,Diploma,Full-time,12,53841.0,7.5,3.3,3,7.0,10,0,4.3,3
+EMP200091,50,Female,Accounting,Pune,High School,Full-time,18,37389.0,8.3,3.0,8,6.0,6,0,1.1,1
+EMP200092,32,Male,Operations,Ahmedabad,Bachelor,Full-time,0,42039.0,8.7,2.5,19,12.9,8,4,10.3,6
+EMP200093,29,Male,IT,Rajkot,High School,Full-time,0,21528.0,6.9,3.8,3,13.2,8,5,2.3,7
+EMP200094,28,Female,HR,Mumbai,High School,Full-time,0,52450.0,7.2,3.1,15,2.4,13,3,6.7,10
+EMP200095,57,Female,Sales,Ahmedabad,Bachelor,Full-time,37,75910.0,7.2,3.3,9,9.1,11,5,9.7,10
+EMP200096,22,Male,Accounting,Surat,Diploma,Full-time,0,44317.0,7.6,2.8,23,1.3,6,3,9.8,3
+EMP200097,25,Female,Accounting,Mumbai,Bachelor,Full-time,0,22518.0,8.0,3.7,23,3.3,9,1,3.8,7
+EMP200098,23,Male,Accounting,Surat,Diploma,Part-time,0,69062.0,8.8,3.3,12,20.5,10,3,10.5,2
+EMP200099,57,Female,Sales,Ahmedabad,Master,Contract,27,66114.0,12.0,3.2,21,5.8,1,2,3.8,1
+EMP200100,57,Female,Marketing,Rajkot,Master,Part-time,24,25647.0,9.5,5.0,23,9.9,0,3,19.7,4
+EMP200101,60,Female,Design,Ahmedabad,Bachelor,Contract,33,73846.0,9.7,3.9,7,17.3,9,4,6.7,4
+EMP200102,28,Male,Marketing,Bengaluru,Bachelor,Full-time,0,59237.0,8.1,3.9,14,5.6,10,3,7.7,8
+EMP200103,39,Male,Operations,Surat,Master,Full-time,16,33917.0,7.3,3.8,23,1.8,4,0,6.9,10
+EMP200104,58,Female,Marketing,Surat,Bachelor,Full-time,29,70302.0,6.3,2.0,8,13.2,6,4,3.3,6
+EMP200105,44,Female,Operations,Rajkot,Bachelor,Contract,19,68653.0,7.0,3.3,7,29.2,7,4,3.7,9
+EMP200106,55,Female,Design,Surat,High School,Full-time,23,70057.0,9.1,4.0,2,6.9,11,4,1.1,8
+EMP200107,55,Female,Accounting,Pune,High School,Full-time,35,84676.0,7.2,4.2,8,13.3,3,1,4.3,1
+EMP200108,25,Male,Customer Support,Pune,Bachelor,Full-time,0,40095.0,7.4,4.8,17,5.3,11,0,1.5,10
+EMP200109,41,Female,Design,Delhi,Diploma,Full-time,12,53496.0,9.5,3.0,6,5.1,7,5,3.1,8
+EMP200110,29,Male,Operations,Delhi,High School,Part-time,0,55998.0,8.6,2.8,20,6.1,13,0,14.5,8
+EMP200111,27,Female,HR,Bengaluru,Bachelor,Contract,0,57712.0,7.8,2.7,24,10.4,15,5,10.7,2
+EMP200112,36,Female,Design,Ahmedabad,Bachelor,Full-time,10,44440.0,8.1,2.8,22,29.1,11,1,7.5,10
+EMP200113,51,Female,Operations,Pune,Bachelor,Full-time,30,53100.0,9.9,3.6,3,8.7,9,3,8.9,5
+EMP200114,36,Male,Accounting,Pune,Diploma,Full-time,15,26312.0,9.7,3.8,24,18.2,14,1,3.1,7
+EMP200115,47,Female,Operations,Pune,Bachelor,Full-time,14,27514.0,7.0,4.7,21,2.4,5,4,5.6,1
+EMP200116,45,Female,IT,Surat,Bachelor,Full-time,15,35432.0,9.3,2.9,10,16.7,4,0,8.3,9
+EMP200117,22,Male,Marketing,Bengaluru,Master,Full-time,2,52346.0,9.0,4.3,15,13.2,4,1,5.1,2
+EMP200118,25,Female,Customer Support,Surat,Bachelor,Full-time,0,62512.0,9.9,3.4,5,1.7,11,0,5.2,1
+EMP200119,38,Male,IT,Delhi,Bachelor,Part-time,14,47371.0,8.8,2.1,6,19.3,0,5,9.7,2
+EMP200120,42,Female,Accounting,Surat,Diploma,Full-time,16,68365.0,8.1,3.1,2,3.7,15,3,8.2,2
+EMP200121,43,Male,Sales,Mumbai,Bachelor,Part-time,15,47547.0,6.6,2.4,22,9.4,5,1,3.4,1
+EMP200122,21,Male,Accounting,Rajkot,Diploma,Full-time,1,74019.0,10.8,1.9,5,3.3,5,2,2.0,2
+EMP200123,60,Male,Sales,Vadodara,Master,Full-time,31,51756.0,8.2,3.1,15,30.2,5,3,4.0,7
+EMP200124,34,Female,IT,Pune,Master,Full-time,0,56856.0,6.2,4.0,13,9.9,12,0,8.4,4
+EMP200125,43,Male,Customer Support,Mumbai,Bachelor,Full-time,10,52055.0,6.8,3.8,11,6.8,10,4,6.2,5
+EMP200126,60,Female,Operations,Rajkot,PhD,Full-time,31,69292.0,11.0,3.5,22,8.1,12,4,24.9,8
+EMP200127,35,Male,Sales,Pune,Bachelor,Full-time,15,60627.0,8.4,2.9,23,8.7,2,0,4.1,7
+EMP200128,23,Male,HR,Pune,Diploma,Contract,0,43449.0,7.7,3.7,10,14.5,13,0,2.2,5
+EMP200129,46,Female,Sales,Delhi,PhD,Full-time,15,54077.0,9.3,2.1,23,2.6,11,0,15.1,4
+EMP200130,39,Male,Accounting,Ahmedabad,Bachelor,Full-time,12,61833.0,8.5,2.9,0,10.7,4,0,14.6,8
+EMP200131,25,Other,HR,Vadodara,High School,Full-time,3,18000.0,9.6,3.6,0,21.2,8,2,6.7,5
+EMP200132,58,Female,Marketing,Surat,Bachelor,Full-time,36,39930.0,9.3,3.3,10,6.8,9,3,7.1,7
+EMP200133,21,Male,Accounting,Mumbai,Master,Part-time,0,73017.0,7.7,2.8,18,1.7,2,1,8.6,1
+EMP200134,36,Male,Sales,Vadodara,Bachelor,Full-time,10,31362.0,9.8,3.0,19,19.1,4,5,13.9,10
+EMP200135,45,Male,Marketing,Ahmedabad,Bachelor,Full-time,15,59887.0,7.1,3.1,25,5.8,10,3,11.6,4
+EMP200136,46,Male,Marketing,Pune,Master,Full-time,25,40948.0,7.9,3.6,3,10.0,11,2,4.2,8
+EMP200137,48,Female,Customer Support,Bengaluru,Bachelor,Full-time,14,56706.0,9.0,3.1,10,11.5,8,1,20.1,6
+EMP200138,45,Male,IT,Pune,Diploma,Full-time,15,59617.0,8.5,2.6,3,1.9,11,2,11.5,5
+EMP200139,49,Female,Marketing,Bengaluru,Bachelor,Full-time,22,33229.0,9.1,3.3,25,4.0,11,5,20.3,9
+EMP200140,49,Male,Operations,Bengaluru,Master,Full-time,21,66796.0,8.4,3.7,9,23.4,12,1,5.6,1
+EMP200141,41,Female,Customer Support,Rajkot,Diploma,Full-time,12,44903.0,8.0,3.6,20,3.2,14,5,6.8,3
+EMP200142,48,Male,Sales,Delhi,Bachelor,Full-time,14,25386.0,9.3,3.0,14,16.2,4,2,2.6,3
+EMP200143,29,Female,Customer Support,Mumbai,Bachelor,Part-time,7,29085.0,6.5,2.8,16,25.4,13,2,4.3,7
+EMP200144,53,Female,Marketing,Surat,Master,Full-time,23,41565.0,9.3,2.8,7,17.5,5,4,8.4,2
+EMP200145,44,Other,IT,Pune,Diploma,Part-time,22,950000.0,9.5,4.3,18,10.8,14,0,5.3,8
+EMP200146,21,Male,Sales,Delhi,Bachelor,Full-time,0,56158.0,10.0,3.4,19,5.7,2,0,3.1,7
+EMP200147,52,Male,IT,Rajkot,Master,Full-time,27,20000.0,9.6,4.2,23,20.2,14,0,8.0,2
+EMP200148,59,Male,Marketing,Bengaluru,Bachelor,Full-time,30,74772.0,12.0,4.0,22,1.0,14,3,6.1,4
+EMP200149,50,Male,IT,Surat,Diploma,Full-time,20,20534.0,8.4,2.8,1,3.8,8,1,9.0,5
+EMP200150,39,Female,Operations,Mumbai,Bachelor,Part-time,7,33133.0,10.2,2.9,4,15.5,5,2,12.9,7
+EMP200151,40,Female,HR,Delhi,Bachelor,Full-time,16,52806.0,7.8,2.2,19,10.5,3,3,7.4,9
+EMP200152,32,Male,Customer Support,Ahmedabad,Master,Full-time,12,57803.0,7.4,2.3,23,14.4,12,3,6.8,5
+EMP200153,40,Female,Accounting,Surat,PhD,Full-time,11,51821.0,8.2,2.9,6,6.1,0,4,8.5,7
+EMP200154,34,Male,IT,Vadodara,Diploma,Full-time,13,38764.0,7.2,3.5,5,7.7,4,3,20.3,3
+EMP200155,28,Female,Marketing,Surat,Bachelor,Part-time,6,43266.0,9.1,3.0,14,17.8,9,0,2.3,8
+EMP200156,57,Male,Accounting,Pune,Bachelor,Full-time,37,54479.0,7.8,5.0,23,7.7,13,5,3.5,2
+EMP200157,51,Male,HR,Delhi,Bachelor,Full-time,26,66891.0,8.5,2.6,10,2.9,9,2,11.3,8
+EMP200158,49,Female,Customer Support,Surat,Bachelor,Part-time,22,40786.0,9.0,2.9,23,24.6,15,4,7.2,9
+EMP200159,45,Female,Sales,Bengaluru,Diploma,Full-time,16,67464.0,8.5,2.1,3,10.2,7,4,8.0,6
+EMP200160,51,Male,Customer Support,Delhi,Master,Full-time,17,78895.0,10.3,2.6,2,12.1,13,5,8.9,7
+EMP200161,60,Male,Accounting,Delhi,High School,Full-time,35,18000.0,10.2,3.8,2,3.8,9,2,9.1,6
+EMP200162,37,Female,Customer Support,Delhi,Diploma,Full-time,10,68813.0,8.7,4.1,10,11.3,14,5,27.9,1
+EMP200163,35,Female,HR,Bengaluru,High School,Part-time,2,60540.0,9.5,3.0,3,1.9,7,3,10.7,2
+EMP200164,24,Female,Customer Support,Surat,Bachelor,Full-time,0,36327.0,8.2,3.7,6,16.5,6,2,9.7,9
+EMP200165,56,Female,Customer Support,Rajkot,Bachelor,Full-time,26,74533.0,7.4,4.8,10,7.7,5,1,0.6,6
+EMP200166,29,Female,HR,Pune,Master,Full-time,0,37425.0,9.8,3.9,7,8.7,12,2,7.6,6
+EMP200167,59,Male,Design,Bengaluru,Diploma,Full-time,37,57230.0,7.8,4.6,10,2.3,13,5,9.6,2
+EMP200168,23,Female,Operations,Rajkot,Master,Full-time,0,38519.0,7.4,3.8,19,4.9,1,0,4.6,5
+EMP200169,41,Female,Customer Support,Pune,Master,Part-time,15,60083.0,10.1,3.9,8,14.8,12,1,7.4,10
+EMP200170,23,Male,Sales,Rajkot,High School,Full-time,1,55005.0,9.1,3.5,25,8.5,10,3,2.4,10
+EMP200171,60,Female,Operations,Delhi,Master,Full-time,36,72420.0,7.4,3.6,23,16.0,5,2,5.0,8
+EMP200172,33,Male,IT,Ahmedabad,PhD,Full-time,6,42378.0,10.4,2.4,21,10.0,3,4,2.1,4
+EMP200173,42,Female,Accounting,Mumbai,Master,Full-time,22,43682.0,7.0,4.1,1,6.3,8,4,10.5,5
+EMP200174,31,Female,Sales,Delhi,Master,Part-time,7,31522.0,5.6,4.3,5,5.4,6,4,6.6,1
+EMP200175,43,Male,Customer Support,Bengaluru,High School,Full-time,14,67975.0,6.9,4.1,23,15.9,4,1,8.9,9
+EMP200176,49,Male,Customer Support,Mumbai,Diploma,Full-time,17,54937.0,7.9,5.0,18,20.9,5,3,21.9,4
+EMP200177,28,Female,Marketing,Ahmedabad,Bachelor,Full-time,0,53453.0,9.1,3.5,14,6.7,11,1,2.7,7
+EMP200178,30,Female,Customer Support,Vadodara,Bachelor,Full-time,0,56852.0,8.5,4.6,4,17.3,10,0,5.4,5
+EMP200179,33,Female,Customer Support,Ahmedabad,Master,Full-time,2,53272.0,9.4,3.0,0,12.4,12,3,4.5,2
+EMP200180,55,Male,Sales,Ahmedabad,Master,Full-time,27,78517.0,9.4,3.2,19,6.5,8,3,6.3,3
+EMP200181,30,Male,Accounting,Mumbai,Master,Full-time,5,75513.0,7.7,4.5,8,12.8,14,0,4.2,6
+EMP200182,55,Male,Accounting,Surat,Master,Full-time,23,49339.0,8.0,4.4,22,11.3,8,1,6.5,1
+EMP200183,51,Female,IT,Mumbai,Diploma,Full-time,23,37524.0,8.2,4.8,15,10.3,1,3,11.3,4
+EMP200184,38,Male,Accounting,Delhi,Master,Full-time,11,87233.0,8.3,3.1,17,4.4,5,0,7.7,9
+EMP200185,51,Female,IT,Rajkot,Diploma,Full-time,21,61462.0,9.4,2.8,4,7.7,10,3,10.0,3
+EMP200186,37,Male,Operations,Rajkot,Diploma,Full-time,11,72049.0,9.8,3.5,1,10.8,4,5,7.1,3
+EMP200187,36,Female,Operations,Surat,Master,Full-time,5,77872.0,7.9,4.6,18,4.8,9,0,2.9,4
+EMP200188,30,Female,Operations,Mumbai,Master,Contract,3,56047.0,8.9,3.5,5,2.9,14,0,6.8,8
+EMP200189,50,Male,Marketing,Delhi,Bachelor,Part-time,22,58365.0,8.4,3.5,7,4.8,6,2,18.2,8
+EMP200190,25,Female,Customer Support,Surat,Master,Full-time,2,51511.0,8.5,3.4,24,1.8,7,5,4.9,6
+EMP200191,42,Male,IT,Vadodara,Master,Full-time,13,53551.0,6.9,2.8,2,8.9,4,2,5.4,5
+EMP200192,43,Male,HR,Delhi,Master,Full-time,11,64558.0,8.6,3.1,19,8.0,13,3,8.3,1
+EMP200193,33,Male,Operations,Surat,High School,Full-time,0,70171.0,7.0,3.9,6,7.8,3,3,16.6,5
+EMP200194,40,Male,Sales,Vadodara,Master,Full-time,9,68691.0,7.1,2.9,2,12.5,6,0,18.0,1
+EMP200195,36,Male,HR,Bengaluru,Bachelor,Full-time,13,45374.0,8.9,3.4,5,8.9,4,1,7.1,7
+EMP200196,44,Male,Design,Mumbai,Bachelor,Full-time,12,25724.0,7.9,4.1,3,8.5,7,2,2.0,9
+EMP200197,59,Female,IT,Ahmedabad,Diploma,Full-time,39,69338.0,9.6,3.2,8,2.5,8,4,2.3,10
+EMP200198,52,Male,Sales,Pune,Master,Full-time,30,45799.0,7.7,3.3,17,2.8,6,1,8.3,2
+EMP200199,53,Female,Customer Support,Ahmedabad,Bachelor,Full-time,32,69736.0,6.1,4.4,21,7.7,5,3,4.0,9
+EMP200200,37,Male,Accounting,Rajkot,Diploma,Full-time,4,45670.0,10.0,3.1,8,2.7,5,4,4.3,10
+EMP200201,44,Other,Marketing,Ahmedabad,Master,Contract,11,79403.0,8.0,2.8,10,14.0,15,4,9.1,9
+EMP200202,47,Male,Design,Bengaluru,Master,Full-time,23,78635.0,7.4,4.0,14,8.7,7,5,9.1,2
+EMP200203,50,Male,Operations,Surat,Diploma,Full-time,23,48365.0,6.5,2.9,2,7.8,0,2,4.8,4
+EMP200204,29,Male,Marketing,Mumbai,Bachelor,Full-time,1,18000.0,7.7,3.6,3,4.3,6,4,2.6,1
+EMP200205,47,Female,Accounting,Pune,Master,Part-time,17,65331.0,9.2,3.6,25,11.5,15,5,7.6,5
+EMP200206,27,Male,IT,Surat,Bachelor,Full-time,0,36542.0,9.7,3.4,13,12.5,10,4,5.9,5
+EMP200207,34,Female,HR,Pune,Bachelor,Full-time,7,48639.0,6.8,2.8,10,12.8,3,4,8.4,6
+EMP200208,36,Male,Customer Support,Ahmedabad,Master,Full-time,5,52602.0,7.6,4.2,8,3.9,1,2,11.0,7
+EMP200209,25,Female,Design,Rajkot,PhD,Full-time,1,51596.0,6.2,4.1,22,25.3,1,1,6.1,2
+EMP200210,32,Male,IT,Rajkot,Bachelor,Full-time,0,18851.0,8.0,3.3,4,19.1,4,5,7.1,5
+EMP200211,35,Female,Marketing,Ahmedabad,PhD,Full-time,3,43613.0,9.8,3.2,9,2.1,3,5,6.3,3
+EMP200212,28,Male,IT,Ahmedabad,Master,Full-time,0,67279.0,6.6,2.4,21,8.3,3,2,6.2,7
+EMP200213,44,Male,Customer Support,Rajkot,Master,Contract,13,51157.0,8.3,4.3,9,17.0,2,0,10.1,2
+EMP200214,55,Female,Customer Support,Rajkot,High School,Full-time,35,20602.0,7.3,3.8,19,4.7,7,3,7.8,7
+EMP200215,23,Other,Design,Ahmedabad,Master,Full-time,0,69284.0,8.8,3.2,5,5.7,3,5,12.4,8
+EMP200216,33,Male,IT,Vadodara,Bachelor,Contract,7,51997.0,9.7,4.1,15,19.9,8,5,13.5,1
+EMP200217,54,Female,Operations,Mumbai,Bachelor,Full-time,20,35540.0,7.0,3.6,14,9.7,2,1,7.1,8
+EMP200218,33,Female,Customer Support,Surat,Bachelor,Full-time,9,42867.0,9.6,4.0,21,13.5,6,0,6.2,2
+EMP200219,42,Male,Customer Support,Pune,Bachelor,Full-time,20,54977.0,9.6,2.1,9,3.0,10,1,4.1,2
+EMP200220,56,Male,Accounting,Pune,Bachelor,Contract,30,57603.0,9.2,3.0,1,14.7,9,2,3.7,7
+EMP200221,40,Male,Accounting,Rajkot,Bachelor,Full-time,13,66146.0,9.2,3.1,10,10.2,9,5,5.4,9
+EMP200222,29,Male,Marketing,Bengaluru,Diploma,Full-time,0,48411.0,9.4,4.0,14,5.1,10,4,5.9,5
+EMP200223,37,Female,Operations,Rajkot,Diploma,Full-time,8,45795.0,7.0,4.0,22,4.1,3,1,2.3,10
+EMP200224,40,Female,Customer Support,Pune,Master,Contract,11,62994.0,9.4,3.5,25,17.4,4,1,2.3,2
+EMP200225,46,Male,Design,Vadodara,Master,Full-time,22,36634.0,9.6,1.1,2,4.8,14,4,4.7,9
+EMP200226,55,Female,Customer Support,Ahmedabad,Master,Full-time,27,47223.0,7.9,4.6,7,15.1,5,0,2.8,8
+EMP200227,30,Male,Design,Bengaluru,Diploma,Full-time,0,45838.0,9.6,3.2,3,16.3,3,1,20.0,2
+EMP200228,39,Male,Design,Delhi,Diploma,Full-time,16,43933.0,7.5,3.0,19,10.4,6,0,8.4,5
+EMP200229,57,Female,IT,Mumbai,Bachelor,Part-time,34,31088.0,7.5,3.2,0,19.4,1,2,6.2,7
+EMP200230,48,Male,Customer Support,Ahmedabad,Bachelor,Full-time,22,48428.0,10.4,3.4,1,5.5,9,4,1.9,3
+EMP200231,53,Female,Design,Vadodara,Master,Full-time,22,44814.0,8.8,3.1,1,9.1,9,3,4.4,7
+EMP200232,25,Female,Accounting,Surat,Bachelor,Full-time,0,42464.0,8.9,4.4,12,32.0,4,0,6.9,9
+EMP200233,52,Female,Accounting,Delhi,Master,Contract,22,57130.0,10.9,2.4,22,10.2,12,1,14.5,8
+EMP200234,21,Female,HR,Mumbai,Bachelor,Full-time,0,29916.0,9.8,3.0,18,3.8,4,4,17.0,2
+EMP200235,25,Female,IT,Vadodara,Bachelor,Full-time,1,26386.0,9.2,4.2,6,6.5,8,3,10.8,3
+EMP200236,46,Female,Sales,Ahmedabad,Master,Part-time,15,59146.0,96.0,3.8,13,6.3,4,2,7.1,9
+EMP200237,44,Female,Accounting,Mumbai,Master,Full-time,19,74220.0,10.0,4.2,23,6.9,2,1,2.2,4
+EMP200238,21,Other,Accounting,Bengaluru,Diploma,Contract,0,56457.0,9.6,3.4,11,3.3,3,1,3.4,10
+EMP200239,36,Male,Design,Rajkot,Bachelor,Full-time,14,54246.0,5.2,4.0,21,4.5,12,3,7.9,4
+EMP200240,22,Female,Operations,Vadodara,Bachelor,Full-time,0,47794.0,10.2,3.4,0,15.7,6,3,4.0,1
+EMP200241,26,Male,Marketing,Vadodara,Diploma,Contract,0,35282.0,8.8,4.1,4,13.7,0,2,5.6,7
+EMP200242,21,Male,Accounting,Surat,High School,Full-time,0,79067.0,6.5,3.4,10,2.8,15,4,5.7,8
+EMP200243,58,Female,Design,Surat,High School,Contract,36,34808.0,8.6,3.3,16,7.2,13,4,9.7,2
+EMP200244,34,Other,Accounting,Rajkot,Master,Part-time,8,41966.0,7.9,3.8,14,9.8,13,1,11.6,1
+EMP200245,47,Male,Accounting,Mumbai,Diploma,Full-time,16,57678.0,5.7,3.7,4,2.8,8,1,2.8,8
+EMP200246,46,Female,IT,Bengaluru,Master,Full-time,18,65194.0,9.8,3.7,20,4.7,6,2,5.0,5
+EMP200247,52,Male,Marketing,Pune,Bachelor,Full-time,20,49282.0,7.7,2.9,7,8.6,3,0,21.8,1
+EMP200248,26,Female,Customer Support,Bengaluru,Bachelor,Full-time,0,61480.0,8.9,3.7,22,5.6,6,2,15.7,4
+EMP200249,31,Female,Sales,Ahmedabad,Master,Full-time,10,38816.0,9.7,4.0,12,5.3,4,4,12.2,9
+EMP200250,57,Male,Marketing,Ahmedabad,Bachelor,Full-time,37,51883.0,8.9,4.0,21,12.1,13,0,6.9,6
+EMP200251,24,Male,HR,Bengaluru,Diploma,Full-time,0,85296.0,9.4,3.2,5,15.8,8,5,14.2,8
+EMP200252,58,Female,Operations,Rajkot,Master,Contract,37,63014.0,8.0,3.2,18,9.8,3,2,3.1,6
+EMP200253,42,Female,HR,Mumbai,Bachelor,Full-time,12,64148.0,8.6,3.6,17,12.6,6,1,2.1,7
+EMP200254,37,Male,IT,Ahmedabad,High School,Full-time,5,35561.0,9.1,2.8,13,5.3,1,3,2.9,6
+EMP200255,48,Female,HR,Pune,High School,Full-time,24,78747.0,8.0,3.7,10,3.8,2,3,4.6,8
+EMP200256,31,Female,Accounting,Delhi,Diploma,Full-time,2,70326.0,8.1,3.4,14,6.2,1,3,11.5,9
+EMP200257,33,Male,Customer Support,Surat,Master,Full-time,8,83432.0,7.5,4.1,9,14.1,14,3,13.4,5
+EMP200258,41,Female,HR,Mumbai,Bachelor,Full-time,10,65228.0,11.1,3.9,9,10.5,5,2,10.8,4
+EMP200259,37,Female,Accounting,Rajkot,Bachelor,Full-time,5,46637.0,6.7,3.8,4,11.9,4,4,2.3,2
+EMP200260,49,Male,Marketing,Ahmedabad,Diploma,Full-time,18,76845.0,10.6,4.1,2,14.5,10,5,7.6,5
+EMP200261,50,Female,Accounting,Rajkot,Bachelor,Full-time,19,59422.0,7.3,3.7,13,1.3,14,3,12.2,2
+EMP200262,32,Male,Customer Support,Rajkot,Diploma,Contract,2,49628.0,8.6,3.4,13,13.0,1,2,1.7,6
+EMP200263,59,Female,Marketing,Delhi,Master,Contract,28,35657.0,8.9,3.2,11,1.8,2,5,5.0,2
+EMP200264,38,Female,Sales,Pune,Diploma,Full-time,16,51963.0,7.8,3.5,17,9.5,3,1,8.3,8
+EMP200265,54,Male,Operations,Ahmedabad,Master,Full-time,28,51653.0,11.3,3.4,15,6.6,15,2,8.5,5
+EMP200266,50,Male,IT,Mumbai,Bachelor,Full-time,24,42944.0,7.8,2.4,24,13.6,2,4,8.7,10
+EMP200267,28,Male,Sales,Mumbai,Bachelor,Full-time,0,55578.0,8.9,4.0,8,5.1,9,4,5.3,2
+EMP200268,53,Male,IT,Vadodara,Bachelor,Full-time,24,70980.0,9.4,3.4,1,7.7,15,5,14.5,6
+EMP200269,30,Female,Customer Support,Ahmedabad,Diploma,Contract,5,38207.0,10.0,2.4,4,1.7,13,4,19.4,6
+EMP200270,41,Male,HR,Delhi,Master,Full-time,18,62924.0,10.5,4.8,24,7.0,12,0,16.1,1
+EMP200271,40,Male,Accounting,Vadodara,Master,Part-time,19,58770.0,9.1,4.1,3,7.2,13,3,13.9,8
+EMP200272,36,Female,HR,Mumbai,Diploma,Full-time,9,65866.0,6.7,2.7,19,1.9,12,2,2.5,7
+EMP200273,56,Male,Marketing,Bengaluru,Master,Full-time,29,50835.0,7.0,1.6,20,2.3,9,0,4.7,6
+EMP200274,40,Male,Design,Vadodara,Bachelor,Contract,14,57186.0,9.5,2.9,18,1.1,9,3,21.9,2
+EMP200275,26,Male,Accounting,Vadodara,Bachelor,Full-time,0,62792.0,9.2,4.3,25,29.8,9,4,2.1,8
+EMP200276,40,Male,Accounting,Rajkot,Bachelor,Full-time,9,28386.0,7.5,2.5,13,26.3,11,1,9.6,2
+EMP200277,30,Female,IT,Surat,Master,Full-time,0,52468.0,11.5,3.2,15,7.4,15,0,1.1,6
+EMP200278,60,Male,Marketing,Bengaluru,High School,Full-time,40,36964.0,6.4,4.0,11,10.7,11,2,15.6,10
+EMP200279,47,Female,Sales,Delhi,Diploma,Full-time,23,45625.0,7.7,2.7,8,16.1,12,3,4.6,7
+EMP200280,49,Female,Marketing,Delhi,Bachelor,Full-time,22,54635.0,7.7,4.1,18,9.7,9,2,8.5,2
+EMP200281,21,Female,Operations,Pune,Bachelor,Full-time,0,76772.0,8.7,2.9,10,2.7,1,5,13.8,10
+EMP200282,26,Female,IT,Ahmedabad,Diploma,Full-time,6,69221.0,8.3,3.5,13,39.0,6,2,12.1,6
+EMP200283,57,Male,IT,Vadodara,Bachelor,Full-time,30,54878.0,9.0,3.3,17,11.4,2,4,20.3,4
+EMP200284,33,Male,Accounting,Rajkot,High School,Full-time,2,30853.0,8.3,2.7,21,9.8,9,3,17.0,9
+EMP200285,32,Male,IT,Mumbai,Bachelor,Full-time,0,65736.0,6.0,3.1,15,6.9,1,4,7.2,5
+EMP200286,41,Female,Operations,Delhi,High School,Full-time,17,103477.0,8.0,1.8,4,1.8,6,5,3.9,5
+EMP200287,30,Female,HR,Vadodara,High School,Full-time,0,52730.0,8.9,2.9,5,5.6,7,5,0.8,4
+EMP200288,37,Female,Marketing,Surat,Bachelor,Full-time,4,46924.0,9.0,3.9,14,19.8,12,0,11.8,10
+EMP200289,41,Male,Sales,Surat,Master,Full-time,14,60213.0,8.5,3.2,0,2.9,8,3,2.4,5
+EMP200290,30,Male,Sales,Rajkot,Bachelor,Part-time,1,42722.0,6.1,3.8,24,32.7,15,0,7.8,4
+EMP200291,21,Female,Customer Support,Pune,Diploma,Full-time,0,76214.0,8.4,2.6,10,1.2,5,1,12.6,2
+EMP200292,58,Female,Customer Support,Rajkot,Bachelor,Full-time,30,67477.0,9.0,3.7,2,5.3,10,0,4.7,8
+EMP200293,60,Male,HR,Pune,Diploma,Full-time,33,28771.0,8.6,4.7,18,11.8,7,2,3.7,6
+EMP200294,21,Male,HR,Delhi,Master,Part-time,0,49571.0,8.6,4.4,24,6.2,3,4,3.9,5
+EMP200295,59,Male,Sales,Vadodara,Bachelor,Contract,33,40200.0,8.3,2.8,9,11.6,6,0,2.7,3
+EMP200296,40,Female,Design,Delhi,Diploma,Full-time,15,58261.0,8.2,4.2,3,5.0,10,4,4.0,9
+EMP200297,25,Male,Accounting,Ahmedabad,High School,Full-time,5,45514.0,8.7,2.6,10,5.0,0,4,17.4,4
+EMP200298,35,Female,Marketing,Bengaluru,High School,Full-time,2,25069.0,8.8,2.4,20,15.7,2,2,3.7,5
+EMP200299,26,Female,Accounting,Bengaluru,Master,Full-time,1,38742.0,8.1,4.9,4,13.0,15,2,14.5,10
+EMP200300,29,Female,Customer Support,Rajkot,Master,Full-time,4,47236.0,10.3,3.9,8,8.2,9,1,10.4,4
+EMP200301,40,Female,Marketing,Vadodara,Diploma,Full-time,17,79381.0,7.9,4.0,9,19.5,4,0,2.5,8
+EMP200302,52,Female,Customer Support,Bengaluru,Bachelor,Contract,27,38391.0,8.7,2.5,3,2.9,5,0,7.9,8
+EMP200303,21,Male,Operations,Vadodara,Diploma,Full-time,1,45497.0,6.4,2.7,1,4.5,1,1,7.0,1
+EMP200304,28,Male,Customer Support,Vadodara,Master,Full-time,0,68928.0,7.7,3.9,13,8.8,2,4,6.1,10
+EMP200305,30,Male,Operations,Ahmedabad,Diploma,Full-time,0,24610.0,9.9,3.9,22,28.2,0,0,1.2,1
+EMP200306,51,Male,Customer Support,Mumbai,Diploma,Full-time,23,65651.0,9.1,2.6,6,12.3,15,2,3.2,2
+EMP200307,27,Female,HR,Pune,Bachelor,Full-time,0,43359.0,10.1,3.2,17,7.9,8,1,3.5,10
+EMP200308,30,Male,IT,Rajkot,Master,Contract,5,59014.0,8.9,4.9,8,1.6,9,0,8.6,4
+EMP200309,34,Female,HR,Ahmedabad,Diploma,Full-time,1,48214.0,8.4,3.9,15,2.3,3,3,3.3,10
+EMP200310,56,Female,Operations,Bengaluru,Bachelor,Full-time,36,49849.0,7.2,4.0,15,14.9,1,4,4.3,8
+EMP200311,41,Male,HR,Ahmedabad,High School,Full-time,16,35103.0,8.1,4.2,23,31.7,3,0,23.5,1
+EMP200312,24,Male,Operations,Surat,Master,Part-time,0,46610.0,9.9,3.8,13,22.2,6,0,3.5,3
+EMP200313,47,Female,Design,Mumbai,Master,Full-time,17,19784.0,7.6,3.7,17,26.2,1,1,3.4,4
+EMP200314,30,Male,IT,Delhi,Bachelor,Contract,8,73841.0,7.9,2.6,21,38.5,14,2,7.6,1
+EMP200315,34,Male,Design,Ahmedabad,Master,Full-time,14,44675.0,7.6,2.9,17,17.5,9,5,16.3,4
+EMP200316,34,Female,Customer Support,Pune,Master,Full-time,12,48142.0,8.6,2.8,9,20.5,15,2,17.8,2
+EMP200317,47,Female,HR,Bengaluru,Bachelor,Full-time,22,82975.0,8.9,3.3,3,31.1,13,4,11.1,7
+EMP200318,59,Male,Customer Support,Ahmedabad,Bachelor,Part-time,25,91071.0,10.6,2.6,25,7.0,6,4,3.7,2
+EMP200319,39,Female,HR,Pune,Bachelor,Full-time,18,62239.0,6.7,3.1,25,4.2,10,3,13.9,5
+EMP200320,24,Male,Accounting,Pune,Bachelor,Full-time,3,55316.0,8.0,4.1,9,6.5,12,0,11.7,5
+EMP200321,45,Male,Operations,Mumbai,PhD,Full-time,25,77511.0,9.7,3.1,10,14.5,7,4,13.9,9
+EMP200322,60,Female,Marketing,Bengaluru,High School,Part-time,33,63904.0,8.5,2.1,3,15.2,11,3,6.8,9
+EMP200323,51,Female,Sales,Ahmedabad,Bachelor,Full-time,20,61824.0,8.7,3.1,8,11.2,13,0,2.1,6
+EMP200324,43,Female,Design,Ahmedabad,Master,Full-time,16,32084.0,8.4,2.9,12,20.8,0,1,4.1,3
+EMP200325,34,Female,Marketing,Delhi,High School,Full-time,13,27243.0,10.1,3.7,2,13.3,9,4,1.2,1
+EMP200326,55,Male,IT,Surat,Bachelor,Contract,27,68953.0,7.1,3.8,8,10.3,4,0,1.5,3
+EMP200327,38,Male,Design,Surat,Master,Contract,7,45671.0,6.0,2.8,12,33.8,8,3,0.3,10
+EMP200328,46,Other,Marketing,Delhi,Bachelor,Full-time,21,71322.0,6.5,4.0,20,7.7,9,4,3.6,8
+EMP200329,46,Female,Customer Support,Pune,Diploma,Full-time,24,69529.0,7.4,3.7,19,14.3,13,3,4.3,3
+EMP200330,22,Male,IT,Pune,Bachelor,Full-time,0,57484.0,10.1,9.8,6,11.0,2,3,3.4,2
+EMP200331,21,Female,IT,Mumbai,Bachelor,Full-time,1,43365.0,7.9,3.6,20,6.1,15,5,19.2,8
+EMP200332,23,Male,Design,Vadodara,Diploma,Part-time,0,44949.0,8.0,2.0,5,1.2,9,5,11.2,5
+EMP200333,49,Male,Accounting,Rajkot,Master,Full-time,23,58845.0,9.8,2.9,16,9.3,13,3,10.7,4
+EMP200334,60,Female,Marketing,Surat,Bachelor,Full-time,36,47379.0,7.8,4.0,21,4.1,11,3,6.8,10
+EMP200335,21,Male,HR,Rajkot,Bachelor,Full-time,0,33575.0,8.6,3.4,10,30.8,15,4,6.0,3
+EMP200336,42,Female,Accounting,Bengaluru,Bachelor,Full-time,8,61235.0,8.2,4.3,21,18.8,8,3,11.9,9
+EMP200337,24,Other,Design,Vadodara,Diploma,Full-time,2,44339.0,11.1,4.8,15,15.7,11,3,8.6,7
+EMP200338,21,Female,IT,Delhi,Master,Full-time,0,44617.0,8.8,4.4,24,9.6,1,0,23.1,9
+EMP200339,26,Other,IT,Delhi,Diploma,Full-time,0,46260.0,7.7,4.8,13,20.8,4,1,8.0,4
+EMP200340,23,Female,Marketing,Rajkot,Master,Full-time,0,60485.0,8.7,3.8,9,13.6,8,0,8.1,4
+EMP200341,47,Male,Accounting,Surat,Bachelor,Full-time,16,46976.0,9.7,3.0,10,2.4,7,4,20.1,9
+EMP200342,28,Male,HR,Pune,Bachelor,Part-time,0,108002.0,8.5,3.2,22,3.7,5,5,14.7,8
+EMP200343,55,Female,Accounting,Rajkot,Bachelor,Part-time,21,67878.0,7.2,3.7,23,2.7,1,3,4.4,1
+EMP200344,38,Female,Customer Support,Delhi,Master,Full-time,15,73818.0,9.9,2.5,14,1.8,12,1,13.6,10
+EMP200345,43,Male,HR,Rajkot,Master,Full-time,18,32553.0,7.0,3.6,12,12.5,2,2,0.5,8
+EMP200346,60,Female,Operations,Bengaluru,Master,Full-time,37,41949.0,8.1,3.0,11,6.0,3,0,13.6,3
+EMP200347,39,Male,HR,Delhi,Bachelor,Full-time,11,34098.0,6.4,2.7,1,5.6,10,0,1.4,2
+EMP200348,36,Male,Operations,Pune,Bachelor,Full-time,16,37691.0,8.5,3.2,22,2.8,0,5,8.4,5
+EMP200349,59,Female,Sales,Ahmedabad,Master,Full-time,31,57919.0,9.6,2.5,19,17.5,13,2,5.9,8
+EMP200350,41,Male,Design,Surat,Bachelor,Contract,19,71697.0,10.9,3.6,12,1.5,6,4,9.4,1
+EMP200351,35,Female,Customer Support,Pune,Bachelor,Full-time,8,59294.0,9.7,2.1,20,21.1,11,5,0.8,2
+EMP200352,21,Male,Design,Vadodara,PhD,Full-time,0,42878.0,9.1,4.9,19,1.6,7,5,21.0,2
+EMP200353,39,Other,Operations,Rajkot,Master,Full-time,17,48306.0,9.2,2.0,11,20.6,0,0,3.5,7
+EMP200354,35,Female,Customer Support,Surat,Bachelor,Full-time,9,60197.0,7.5,3.6,6,2.4,4,4,5.3,10
+EMP200355,31,Female,Design,Vadodara,Master,Full-time,7,43401.0,8.4,2.5,22,8.0,14,3,4.8,7
+EMP200356,30,Female,Customer Support,Mumbai,Bachelor,Full-time,0,74494.0,8.7,2.4,19,15.6,7,5,3.5,4
+EMP200357,55,Male,Accounting,Surat,Diploma,Full-time,27,74343.0,7.9,3.2,8,10.0,4,4,0.8,9
+EMP200358,47,Female,IT,Vadodara,High School,Full-time,16,25877.0,9.3,3.1,1,9.0,1,1,17.8,7
+EMP200359,41,Male,IT,Surat,High School,Full-time,8,52690.0,9.6,2.2,4,4.3,12,2,4.3,7
+EMP200360,59,Male,IT,Vadodara,Bachelor,Full-time,39,42030.0,10.7,3.4,16,4.8,1,0,3.7,7
+EMP200361,55,Male,Operations,Surat,High School,Full-time,23,58994.0,9.1,3.5,25,11.9,3,0,14.7,5
+EMP200362,24,Male,Customer Support,Ahmedabad,Master,Full-time,0,33702.0,8.9,2.2,15,10.6,14,2,4.8,7
+EMP200363,33,Male,Sales,Ahmedabad,Bachelor,Part-time,0,18000.0,8.0,4.9,23,16.6,5,4,2.6,7
+EMP200364,29,Female,Accounting,Ahmedabad,Bachelor,Full-time,4,63921.0,8.2,4.2,6,9.3,6,5,4.9,6
+EMP200365,59,Female,Accounting,Pune,Bachelor,Full-time,37,27804.0,7.6,3.4,8,11.7,11,4,10.6,3
+EMP200366,33,Male,Customer Support,Delhi,Bachelor,Full-time,3,25051.0,11.4,3.5,14,8.4,5,0,14.7,5
+EMP200367,30,Female,HR,Mumbai,Bachelor,Full-time,8,66761.0,9.2,1.8,0,11.5,4,4,2.6,3
+EMP200368,23,Male,HR,Vadodara,Bachelor,Full-time,0,22990.0,9.3,3.3,17,21.8,14,0,6.3,5
+EMP200369,49,Female,Customer Support,Rajkot,PhD,Full-time,16,34234.0,9.1,3.1,12,8.3,5,1,4.9,10
+EMP200370,22,Female,Operations,Pune,Bachelor,Full-time,1,39245.0,8.2,4.6,25,20.8,6,5,4.0,3
+EMP200371,24,Male,Accounting,Ahmedabad,Bachelor,Full-time,0,27466.0,8.2,3.2,18,1.4,9,1,1.5,4
+EMP200372,26,Female,Sales,Surat,Diploma,Full-time,0,65820.0,8.6,3.2,21,3.4,3,4,13.2,1
+EMP200373,37,Female,Marketing,Surat,Bachelor,Contract,5,23232.0,10.6,3.6,10,7.9,8,2,8.3,6
+EMP200374,45,Female,Operations,Ahmedabad,Master,Full-time,21,76281.0,9.6,3.2,6,7.5,7,5,7.5,6
+EMP200375,38,Male,Sales,Delhi,Master,Full-time,9,61080.0,11.2,2.8,21,13.8,5,2,9.8,1
+EMP200376,36,Male,Design,Surat,Bachelor,Full-time,2,52038.0,8.9,4.0,19,3.2,6,3,22.2,8
+EMP200377,41,Male,Design,Rajkot,Master,Full-time,21,58727.0,7.1,2.7,8,7.3,15,0,2.2,10
+EMP200378,52,Female,Design,Bengaluru,High School,Full-time,18,80445.0,8.7,4.2,3,9.9,11,1,11.4,10
+EMP200379,21,Male,Accounting,Surat,Diploma,Full-time,0,42872.0,8.2,3.4,5,2.2,3,5,18.1,5
+EMP200380,52,Female,Sales,Delhi,Bachelor,Full-time,25,21956.0,9.0,2.9,18,7.5,14,4,12.8,3
+EMP200381,26,Female,Sales,Rajkot,Bachelor,Full-time,0,44783.0,8.8,3.6,18,19.8,2,3,4.2,8
+EMP200382,45,Male,Customer Support,Vadodara,Diploma,Full-time,22,62875.0,6.1,2.3,21,26.7,10,5,11.1,7
+EMP200383,42,Male,Marketing,Vadodara,Bachelor,Full-time,19,34272.0,9.2,4.3,19,13.2,13,5,1.2,7
+EMP200384,37,Male,HR,Ahmedabad,Diploma,Full-time,15,50093.0,9.2,3.4,24,3.6,7,2,2.2,1
+EMP200385,53,Male,Design,Mumbai,Diploma,Full-time,29,50736.0,7.5,3.9,2,10.6,2,3,3.6,6
+EMP200386,52,Female,Accounting,Delhi,Bachelor,Full-time,21,67304.0,8.3,3.0,24,8.2,11,4,3.9,10
+EMP200387,45,Male,Sales,Bengaluru,Bachelor,Contract,18,19038.0,8.7,3.6,17,1.1,2,2,4.2,8
+EMP200388,28,Female,Marketing,Mumbai,Bachelor,Part-time,2,47102.0,6.7,3.7,3,22.9,8,2,3.6,2
+EMP200389,58,Male,Sales,Rajkot,Bachelor,Contract,30,44478.0,7.1,3.3,4,2.7,4,3,1.8,4
+EMP200390,23,Female,Marketing,Delhi,Diploma,Part-time,0,18000.0,7.7,3.7,9,4.5,12,2,5.4,7
+EMP200391,39,Other,Accounting,Vadodara,Bachelor,Full-time,8,79667.0,8.4,3.5,21,11.5,10,5,5.0,6
+EMP200392,36,Male,IT,Ahmedabad,Diploma,Full-time,4,84699.0,8.1,3.9,13,17.9,5,4,5.7,10
+EMP200393,47,Male,Sales,Bengaluru,Master,Full-time,13,33109.0,6.4,3.8,18,11.2,8,5,1.4,8
+EMP200394,45,Male,IT,Surat,Bachelor,Full-time,11,63060.0,8.0,3.4,6,8.4,8,2,2.9,9
+EMP200395,23,Male,Design,Ahmedabad,Master,Full-time,0,65769.0,9.3,3.1,24,8.8,6,2,1.7,3
+EMP200396,51,Male,Operations,Surat,Diploma,Full-time,29,74385.0,7.9,2.9,14,3.2,1,3,1.4,6
+EMP200397,53,Female,HR,Rajkot,Diploma,Full-time,19,57580.0,7.8,2.6,5,4.5,1,5,5.6,2
+EMP200398,42,Male,Sales,Rajkot,Diploma,Full-time,17,84105.0,8.2,3.9,2,18.1,3,0,11.7,6
+EMP200399,29,Female,HR,Pune,Master,Part-time,8,54585.0,8.4,3.6,7,8.9,9,3,5.2,4
+EMP200400,21,Male,Customer Support,Ahmedabad,PhD,Contract,0,49057.0,6.8,2.4,25,0.8,12,0,6.2,1
+EMP200401,35,Male,IT,Ahmedabad,Bachelor,Full-time,8,40466.0,9.3,3.1,23,28.0,7,2,3.0,9
+EMP200402,40,Male,Accounting,Ahmedabad,Bachelor,Full-time,20,39083.0,8.6,2.5,14,14.3,9,2,7.5,5
+EMP200403,35,Male,HR,Bengaluru,Master,Full-time,9,49592.0,7.5,2.9,5,8.3,14,3,3.7,10
+EMP200404,40,Male,HR,Delhi,Master,Full-time,7,44764.0,7.1,3.8,14,7.5,2,4,1.5,4
+EMP200405,37,Female,Marketing,Rajkot,Bachelor,Contract,6,36055.0,6.8,3.0,22,5.2,6,3,4.5,4
+EMP200406,36,Female,Customer Support,Rajkot,Bachelor,Full-time,15,41425.0,7.6,4.1,19,9.8,6,0,3.4,10
+EMP200407,24,Male,IT,Rajkot,Diploma,Full-time,0,59189.0,7.7,4.8,3,26.0,4,0,1.2,3
+EMP200408,46,Female,Operations,Vadodara,Master,Full-time,25,50926.0,7.7,3.5,14,5.4,10,0,8.9,10
+EMP200409,56,Male,Operations,Rajkot,Bachelor,Full-time,25,46847.0,7.1,3.3,21,6.2,14,2,10.1,7
+EMP200410,24,Male,Customer Support,Ahmedabad,Bachelor,Full-time,2,35630.0,7.0,3.6,18,12.2,1,2,3.6,4
+EMP200411,34,Male,Design,Vadodara,Bachelor,Full-time,14,18000.0,7.0,4.3,1,19.5,6,0,11.2,9
+EMP200412,42,Male,HR,Rajkot,Diploma,Full-time,13,58032.0,7.8,2.6,18,10.7,3,0,4.6,3
+EMP200413,45,Female,Operations,Mumbai,Bachelor,Full-time,24,57280.0,6.6,3.1,1,6.8,7,0,2.0,10
+EMP200414,47,Female,Design,Pune,Master,Full-time,13,39415.0,7.5,3.3,5,2.1,13,1,8.2,10
+EMP200415,26,Female,Operations,Delhi,Diploma,Full-time,0,66673.0,8.5,3.3,5,5.1,8,1,25.4,5
+EMP200416,50,Male,HR,Vadodara,Diploma,Full-time,24,58915.0,8.1,4.4,25,23.0,5,2,6.5,6
+EMP200417,47,Male,Sales,Ahmedabad,Bachelor,Full-time,21,54152.0,8.7,3.0,10,12.0,7,5,10.0,6
+EMP200418,32,Female,Marketing,Mumbai,High School,Full-time,6,69752.0,7.6,4.2,5,5.8,12,3,9.8,2
+EMP200419,54,Female,Operations,Surat,High School,Full-time,34,65484.0,7.2,2.8,180,14.0,11,4,4.6,3
+EMP200420,30,Female,HR,Bengaluru,PhD,Full-time,3,37698.0,8.9,2.7,16,4.0,12,5,7.9,1
+EMP200421,48,Female,Operations,Vadodara,High School,Full-time,27,40982.0,9.4,3.3,24,6.3,10,5,4.5,5
+EMP200422,26,Male,Customer Support,Surat,Diploma,Full-time,0,41314.0,7.9,3.7,2,7.3,12,2,7.5,7
+EMP200423,33,Female,Design,Mumbai,Master,Full-time,2,42892.0,9.0,3.5,1,7.7,7,3,9.5,5
+EMP200424,26,Male,Marketing,Ahmedabad,Bachelor,Full-time,0,57464.0,7.9,3.2,20,12.5,5,4,0.3,2
+EMP200425,43,Male,Accounting,Bengaluru,PhD,Full-time,11,63843.0,8.9,3.6,5,14.8,10,0,7.3,1
+EMP200426,29,Female,Customer Support,Mumbai,Bachelor,Full-time,3,45540.0,7.8,3.2,25,7.1,4,4,12.2,10
+EMP200427,43,Male,Design,Bengaluru,Bachelor,Full-time,23,37497.0,8.5,2.7,8,5.7,0,4,6.2,9
+EMP200428,22,Male,IT,Ahmedabad,Bachelor,Full-time,0,55354.0,9.9,4.4,2,34.8,2,1,6.4,7
+EMP200429,25,Female,Design,Pune,Bachelor,Part-time,0,46110.0,9.2,2.7,22,10.7,5,4,7.8,5
+EMP200430,31,Female,Operations,Mumbai,Bachelor,Full-time,0,29244.0,8.5,3.6,12,10.4,1,1,2.2,9
+EMP200431,40,Male,Customer Support,Surat,Master,Contract,18,52354.0,8.4,4.1,10,14.9,2,0,5.6,6
+EMP200432,44,Male,Design,Rajkot,Bachelor,Full-time,20,51309.0,8.1,4.2,22,9.2,15,2,4.7,7
+EMP200433,33,Male,Design,Bengaluru,Diploma,Full-time,5,56863.0,8.4,4.8,16,5.2,0,2,14.9,1
+EMP200434,36,Male,HR,Rajkot,Master,Full-time,6,50844.0,8.2,3.6,14,15.4,7,2,5.3,1
+EMP200435,42,Male,Sales,Vadodara,Master,Full-time,11,41924.0,7.9,4.0,1,1.2,9,1,3.0,7
+EMP200436,25,Female,HR,Ahmedabad,Bachelor,Full-time,0,73202.0,7.7,3.1,1,9.8,12,1,9.2,3
+EMP200437,48,Female,Accounting,Surat,Diploma,Contract,26,56435.0,8.7,2.8,1,2.3,11,5,12.0,6
+EMP200438,43,Male,Customer Support,Vadodara,Bachelor,Full-time,14,43097.0,7.4,2.8,23,1.5,10,1,4.6,3
+EMP200439,28,Male,Sales,Delhi,Bachelor,Full-time,4,38176.0,10.0,3.3,17,3.9,0,5,29.2,7
+EMP200440,45,Male,Accounting,Pune,Diploma,Full-time,25,39376.0,9.8,1.9,1,3.9,1,0,11.2,7
+EMP200441,52,Female,Operations,Mumbai,Diploma,Full-time,20,55182.0,8.0,2.4,9,4.0,14,3,15.0,8
+EMP200442,45,Male,Design,Ahmedabad,Bachelor,Contract,19,23777.0,9.6,3.7,15,8.3,6,3,4.7,3
+EMP200443,42,Female,Accounting,Mumbai,Bachelor,Contract,12,48953.0,7.3,4.1,4,9.6,1,2,1.9,4
+EMP200444,36,Male,Marketing,Pune,High School,Full-time,12,96390.0,8.2,3.0,2,4.2,4,5,2.1,2
+EMP200445,23,Male,Accounting,Vadodara,Diploma,Full-time,0,72102.0,8.3,4.3,1,3.1,6,1,5.9,9
+EMP200446,29,Male,Operations,Bengaluru,High School,Contract,0,61908.0,9.9,3.4,0,14.2,6,2,9.1,1
+EMP200447,33,Male,Operations,Pune,Bachelor,Full-time,10,73101.0,8.2,3.2,5,4.0,12,2,3.3,7
+EMP200448,27,Male,HR,Rajkot,Bachelor,Contract,0,59077.0,6.7,4.1,22,5.7,8,5,9.8,5
+EMP200449,27,Male,HR,Vadodara,Diploma,Full-time,0,51439.0,8.6,4.4,1,16.8,0,4,8.5,5
+EMP200450,43,Female,Sales,Vadodara,High School,Full-time,12,40728.0,8.7,4.8,25,7.5,14,2,4.0,8
+EMP200451,26,Female,HR,Vadodara,Bachelor,Contract,0,18000.0,9.6,3.4,23,7.9,4,5,8.1,4
+EMP200452,46,Female,HR,Vadodara,Bachelor,Contract,21,28210.0,8.8,3.8,16,45.4,12,2,7.5,1
+EMP200453,35,Female,Sales,Mumbai,Bachelor,Full-time,9,87856.0,9.2,4.0,7,7.7,12,1,5.4,2
+EMP200454,38,Male,HR,Vadodara,Bachelor,Part-time,13,75215.0,10.2,3.3,18,8.3,15,4,7.9,2
+EMP200455,53,Male,IT,Bengaluru,Master,Full-time,20,18881.0,8.0,2.1,24,7.2,7,2,12.5,6
+EMP200456,28,Female,HR,Pune,Bachelor,Full-time,0,67982.0,8.7,5.0,7,9.4,7,1,10.2,3
+EMP200457,59,Female,Sales,Vadodara,Master,Full-time,27,30771.0,10.9,4.8,16,2.7,1,0,7.9,6
+EMP200458,44,Female,Operations,Vadodara,Diploma,Full-time,10,45897.0,9.3,3.2,21,11.8,2,5,9.1,7
+EMP200459,23,Male,Design,Vadodara,PhD,Full-time,2,44455.0,7.7,3.6,15,4.4,3,3,4.4,3
+EMP200460,50,Other,Design,Surat,Bachelor,Full-time,20,40145.0,6.8,4.2,18,3.8,1,3,8.5,4
+EMP200461,56,Female,IT,Delhi,Bachelor,Full-time,26,55565.0,9.0,4.5,11,1.6,3,5,2.8,10
+EMP200462,29,Other,IT,Pune,Diploma,Full-time,0,67967.0,9.4,4.7,14,2.1,10,3,7.7,6
+EMP200463,21,Male,Design,Delhi,High School,Full-time,0,35560.0,9.3,2.8,10,10.5,8,5,13.4,9
+EMP200464,22,Male,Sales,Rajkot,Master,Full-time,1,66929.0,6.0,2.7,15,6.0,5,1,10.7,2
+EMP200465,36,Male,Accounting,Pune,Bachelor,Full-time,15,54102.0,8.1,4.7,23,23.4,11,1,6.6,3
+EMP200466,54,Female,IT,Ahmedabad,Master,Contract,28,60766.0,7.8,3.2,20,4.4,2,5,5.1,8
+EMP200467,26,Male,Marketing,Delhi,Bachelor,Full-time,0,81095.0,8.1,3.2,23,6.6,4,2,2.5,3
+EMP200468,35,Female,Design,Ahmedabad,Diploma,Part-time,15,53050.0,8.2,2.2,24,18.7,1,0,6.7,4
+EMP200469,45,Female,Marketing,Rajkot,Master,Full-time,13,40453.0,8.6,3.8,24,9.5,15,0,6.3,10
+EMP200470,35,Male,Accounting,Bengaluru,Bachelor,Part-time,2,70821.0,9.5,2.1,9,21.8,4,0,3.3,6
+EMP200471,43,Female,Sales,Delhi,Bachelor,Full-time,10,18000.0,7.2,4.0,7,5.7,11,1,0.8,9
+EMP200472,24,Male,Design,Surat,High School,Full-time,2,36853.0,8.5,3.9,13,13.9,9,2,14.9,5
+EMP200473,40,Female,Customer Support,Rajkot,Master,Full-time,7,63628.0,9.0,5.0,3,14.2,6,5,8.8,8
+EMP200474,48,Female,IT,Ahmedabad,Bachelor,Full-time,19,55796.0,10.1,3.5,25,15.5,4,4,1.3,6
+EMP200475,31,Male,Design,Mumbai,Master,Full-time,10,74084.0,8.6,2.3,17,33.8,15,4,2.7,8
+EMP200476,35,Female,Operations,Delhi,Diploma,Full-time,13,50950.0,8.0,3.5,14,10.9,12,0,8.8,7
+EMP200477,50,Female,IT,Surat,Master,Full-time,16,56865.0,9.8,3.3,24,5.1,4,0,11.0,7
+EMP200478,40,Female,Sales,Bengaluru,Master,Full-time,18,34292.0,8.6,3.2,25,10.8,3,2,7.5,4
+EMP200479,43,Female,Customer Support,Bengaluru,Bachelor,Full-time,16,73161.0,8.3,3.3,11,3.1,15,5,9.2,5
+EMP200480,58,Male,Marketing,Bengaluru,Diploma,Full-time,35,40039.0,7.9,3.8,23,16.2,2,4,7.2,3
+EMP200481,32,Male,Design,Ahmedabad,Diploma,Contract,0,63369.0,6.4,3.3,23,5.7,1,3,3.3,7
+EMP200482,54,Male,Operations,Bengaluru,Bachelor,Full-time,28,23820.0,7.2,3.1,19,8.1,11,2,1.7,3
+EMP200483,31,Female,Operations,Ahmedabad,Bachelor,Full-time,11,74514.0,8.9,3.0,20,9.0,14,0,6.1,10
+EMP200484,39,Female,Customer Support,Bengaluru,Master,Full-time,17,27874.0,8.9,3.3,17,11.1,14,0,45.1,6
+EMP200485,50,Male,Marketing,Mumbai,Diploma,Part-time,26,41711.0,8.1,2.7,0,16.1,5,2,21.2,9
+EMP200486,56,Male,Operations,Bengaluru,Bachelor,Full-time,36,34423.0,10.2,3.4,5,6.4,10,0,11.1,5
+EMP200487,40,Female,IT,Mumbai,Bachelor,Part-time,14,30513.0,10.6,4.0,22,15.1,12,4,15.4,5
+EMP200488,59,Male,Customer Support,Rajkot,Bachelor,Part-time,30,73530.0,8.3,2.3,16,12.5,3,0,9.5,9
+EMP200489,21,Female,Marketing,Vadodara,Bachelor,Full-time,0,63273.0,8.1,2.7,16,7.6,7,1,10.6,2
+EMP200490,46,Female,Customer Support,Vadodara,Bachelor,Full-time,26,75937.0,7.9,3.8,12,14.4,7,5,20.5,7
+EMP200491,28,Male,Customer Support,Rajkot,High School,Contract,0,52320.0,6.8,4.2,2,18.8,8,2,6.4,8
+EMP200492,50,Female,Accounting,Rajkot,Bachelor,Part-time,28,62247.0,7.7,3.3,25,5.2,6,1,2.9,7
+EMP200493,48,Male,HR,Bengaluru,Diploma,Full-time,18,44196.0,9.8,4.1,9,3.9,2,0,15.1,4
+EMP200494,23,Female,IT,Rajkot,Master,Contract,1,54162.0,9.9,2.7,21,5.4,8,4,3.7,7
+EMP200495,43,Female,Customer Support,Rajkot,PhD,Full-time,13,38211.0,7.2,4.0,14,5.5,0,4,5.6,8
+EMP200496,46,Male,Operations,Ahmedabad,Bachelor,Part-time,23,60463.0,8.8,3.9,6,16.3,15,1,12.3,5
+EMP200497,22,Female,Marketing,Bengaluru,Diploma,Full-time,0,44633.0,9.2,4.1,17,15.6,0,1,2.9,7
+EMP200498,43,Male,Marketing,Delhi,Diploma,Full-time,9,34750.0,9.3,3.9,0,5.3,12,4,1.9,7
+EMP200499,48,Female,Customer Support,Bengaluru,Bachelor,Contract,15,45836.0,9.7,4.1,16,2.9,14,2,2.9,2
+EMP200500,41,Male,IT,Ahmedabad,Diploma,Full-time,21,50268.0,7.8,4.0,12,13.8,14,3,8.8,6
+EMP200501,52,Male,HR,Mumbai,Diploma,Full-time,19,47827.0,9.1,3.1,24,11.8,2,3,7.9,10
+EMP200502,28,Male,HR,Ahmedabad,Bachelor,Full-time,4,49105.0,8.8,3.8,20,32.4,0,1,12.8,10
+EMP200503,60,Male,Design,Bengaluru,Diploma,Full-time,26,71044.0,8.1,2.9,19,2.4,7,1,2.0,6
+EMP200504,48,Male,Design,Pune,Diploma,Full-time,21,55489.0,10.6,3.2,17,22.5,15,3,7.7,6
+EMP200505,30,Male,Accounting,Vadodara,PhD,Full-time,3,63539.0,9.6,3.3,14,3.9,6,3,8.7,6
+EMP200506,40,Female,Operations,Bengaluru,Diploma,Full-time,13,50548.0,8.8,3.2,14,2.5,6,1,9.2,9
+EMP200507,52,Male,Sales,Vadodara,Master,Full-time,28,38542.0,9.7,2.9,5,12.0,14,5,2.1,5
+EMP200508,35,Female,HR,Rajkot,Bachelor,Full-time,12,66429.0,10.2,3.7,11,780.0,9,1,11.0,1
+EMP200509,35,Other,Marketing,Mumbai,Diploma,Full-time,11,69019.0,7.5,3.8,13,25.2,2,4,10.9,10
+EMP200510,51,Female,Design,Ahmedabad,Bachelor,Full-time,25,57843.0,8.0,3.4,1,3.4,9,0,4.7,8
+EMP200511,51,Female,Marketing,Ahmedabad,Diploma,Full-time,26,23473.0,9.4,3.8,24,4.4,8,1,11.3,7
+EMP200512,21,Other,Operations,Rajkot,Bachelor,Part-time,0,41690.0,9.7,3.5,19,2.8,10,2,6.0,6
+EMP200513,41,Male,IT,Delhi,Master,Full-time,20,32373.0,8.3,2.5,14,3.7,6,2,3.5,5
+EMP200514,46,Female,IT,Ahmedabad,Master,Contract,13,87676.0,7.7,3.3,2,19.5,12,2,11.5,3
+EMP200515,32,Female,Operations,Pune,Master,Contract,4,67445.0,8.0,3.0,10,2.0,14,3,1.7,7
+EMP200516,45,Male,Operations,Bengaluru,Bachelor,Full-time,19,82877.0,7.8,4.5,17,7.3,12,5,18.5,5
+EMP200517,42,Female,Sales,Pune,PhD,Contract,15,59489.0,7.8,2.5,7,14.8,0,1,18.2,10
+EMP200518,57,Male,IT,Rajkot,High School,Full-time,33,71714.0,7.8,3.8,18,24.9,3,1,14.7,3
+EMP200519,23,Female,HR,Mumbai,Master,Full-time,0,33781.0,8.1,3.9,18,7.5,14,3,3.9,9
+EMP200520,40,Male,Sales,Surat,Master,Full-time,14,84646.0,9.1,4.3,18,6.0,3,5,4.7,1
+EMP200521,21,Other,Accounting,Vadodara,Master,Full-time,0,43201.0,8.9,2.6,1,2.4,6,4,13.2,10
+EMP200522,27,Male,Customer Support,Vadodara,Master,Full-time,7,44214.0,7.3,2.2,12,7.0,0,3,5.4,4
+EMP200523,30,Female,Customer Support,Ahmedabad,Master,Full-time,0,51013.0,7.5,3.4,14,14.8,1,0,6.4,9
+EMP200524,31,Female,Sales,Vadodara,High School,Full-time,0,53006.0,8.4,3.7,7,15.1,8,0,5.6,2
+EMP200525,35,Female,Customer Support,Bengaluru,Bachelor,Full-time,4,52697.0,8.3,4.1,3,6.9,7,4,7.7,1
+EMP200526,26,Male,IT,Surat,Master,Full-time,4,34512.0,9.2,3.2,23,15.2,6,2,7.8,1
+EMP200527,27,Male,Design,Pune,High School,Full-time,6,23280.0,8.4,3.8,21,15.5,7,3,13.6,1
+EMP200528,35,Male,Customer Support,Pune,Bachelor,Full-time,7,87522.0,8.4,3.2,23,12.0,7,2,3.6,7
+EMP200529,53,Male,Design,Pune,PhD,Full-time,26,52228.0,8.5,3.4,17,5.7,7,0,5.3,2
+EMP200530,26,Male,Customer Support,Vadodara,Bachelor,Full-time,5,51863.0,8.6,1.9,11,15.3,6,2,13.1,4
+EMP200531,27,Male,Operations,Ahmedabad,Diploma,Contract,3,56429.0,7.8,3.3,15,11.6,3,1,10.1,7
+EMP200532,60,Female,Design,Ahmedabad,Bachelor,Full-time,30,79093.0,8.4,2.7,7,1.1,3,5,1.1,3
+EMP200533,47,Male,Marketing,Rajkot,Bachelor,Part-time,21,51941.0,7.0,3.3,13,7.1,8,0,4.4,6
+EMP200534,44,Male,Design,Delhi,Bachelor,Full-time,21,30188.0,7.6,2.8,4,8.7,8,5,11.6,9
+EMP200535,32,Female,Sales,Delhi,PhD,Full-time,0,41571.0,10.1,2.8,13,26.4,15,0,7.1,4
+EMP200536,53,Male,IT,Ahmedabad,Bachelor,Part-time,23,79671.0,9.4,3.5,19,9.6,1,4,18.8,10
+EMP200537,26,Female,Design,Surat,Diploma,Full-time,6,83606.0,9.8,3.2,23,8.4,1,4,1.9,2
+EMP200538,44,Male,HR,Ahmedabad,Diploma,Full-time,15,33008.0,9.1,3.0,22,18.0,11,2,17.0,8
+EMP200539,33,Male,IT,Surat,Bachelor,Contract,12,28297.0,7.2,3.6,25,14.6,13,0,7.6,8
+EMP200540,42,Male,Operations,Rajkot,Diploma,Full-time,11,33912.0,8.3,4.9,18,2.0,9,1,15.1,1
+EMP200541,40,Female,Operations,Pune,Bachelor,Part-time,8,94387.0,9.3,3.6,15,10.4,14,5,9.1,6
+EMP200542,25,Male,IT,Surat,Master,Full-time,0,42454.0,9.9,3.2,2,9.2,11,0,3.4,8
+EMP200543,29,Male,Accounting,Ahmedabad,Bachelor,Full-time,5,55173.0,7.8,3.3,15,9.9,10,4,7.0,8
+EMP200544,31,Female,IT,Mumbai,Master,Full-time,0,54932.0,6.7,3.7,25,2.4,9,1,12.5,8
+EMP200545,55,Male,Marketing,Bengaluru,Bachelor,Part-time,24,75079.0,7.6,3.6,19,8.8,5,1,3.8,3
+EMP200546,27,Male,Operations,Ahmedabad,Master,Contract,0,47305.0,8.8,3.8,8,2.4,5,4,2.8,6
+EMP200547,34,Male,Design,Delhi,Bachelor,Full-time,13,41770.0,8.7,2.2,13,2.7,1,0,12.6,5
+EMP200548,38,Male,Operations,Ahmedabad,Diploma,Full-time,10,50351.0,9.2,5.0,3,12.6,15,0,2.7,10
+EMP200549,35,Male,Design,Bengaluru,Bachelor,Full-time,3,83832.0,9.3,3.7,16,5.0,2,0,10.7,5
+EMP200550,23,Male,Operations,Surat,Bachelor,Full-time,0,36148.0,8.1,3.5,15,13.6,9,5,4.2,4
+EMP200551,49,Male,IT,Vadodara,High School,Contract,23,60283.0,9.4,3.5,1,7.0,9,4,11.3,7
+EMP200552,54,Male,Sales,Surat,Bachelor,Full-time,29,37925.0,8.6,3.8,10,7.3,15,3,18.1,10
+EMP200553,44,Female,Customer Support,Pune,High School,Full-time,17,35887.0,8.6,2.9,18,7.6,8,3,8.2,4
+EMP200554,46,Male,Accounting,Pune,PhD,Full-time,20,60589.0,8.5,3.5,2,14.9,1,4,8.1,4
+EMP200555,31,Female,Operations,Bengaluru,Master,Full-time,8,25258.0,9.1,3.4,24,24.7,0,1,0.8,4
+EMP200556,26,Female,Design,Delhi,High School,Full-time,2,70013.0,9.1,2.0,19,10.2,1,2,18.7,2
+EMP200557,32,Female,IT,Rajkot,Bachelor,Full-time,2,26159.0,6.9,3.5,3,12.0,8,4,11.8,5
+EMP200558,31,Male,Operations,Mumbai,Bachelor,Full-time,0,52267.0,7.4,3.7,11,19.9,8,2,11.5,4
+EMP200559,22,Male,Operations,Delhi,Bachelor,Full-time,0,64592.0,10.8,3.5,13,4.6,14,3,2.3,4
+EMP200560,60,Male,Design,Ahmedabad,Bachelor,Full-time,34,20301.0,8.3,3.3,4,20.8,15,3,4.4,4
+EMP200561,51,Female,Sales,Delhi,Master,Full-time,27,37701.0,8.4,3.7,18,6.1,10,1,9.4,9
+EMP200562,52,Male,Design,Delhi,Bachelor,Full-time,22,62457.0,7.6,3.9,14,5.1,5,3,10.5,10
+EMP200563,48,Female,Customer Support,Mumbai,Bachelor,Part-time,16,44505.0,9.3,3.4,11,6.2,0,2,16.9,1
+EMP200564,51,Male,Accounting,Mumbai,Bachelor,Full-time,24,28873.0,8.7,3.5,23,3.9,9,3,10.2,8
+EMP200565,28,Other,Marketing,Rajkot,Master,Full-time,0,67645.0,7.7,3.3,5,23.4,15,0,2.6,8
+EMP200566,27,Other,Sales,Delhi,PhD,Full-time,0,37487.0,8.2,2.9,8,11.3,5,1,8.2,10
+EMP200567,36,Female,Design,Ahmedabad,High School,Full-time,12,85436.0,7.0,1.7,7,19.9,15,1,31.9,6
+EMP200568,38,Male,HR,Delhi,High School,Full-time,15,18000.0,9.9,3.2,0,9.8,7,1,14.5,6
+EMP200569,32,Male,Design,Bengaluru,Bachelor,Full-time,4,57511.0,8.3,2.3,15,23.9,4,0,7.7,1
+EMP200570,40,Male,Customer Support,Rajkot,PhD,Full-time,16,79147.0,8.4,4.0,9,6.5,1,2,9.7,8
+EMP200571,45,Female,Sales,Surat,Master,Full-time,17,66807.0,9.6,3.9,18,9.0,6,5,5.2,6
+EMP200572,34,Female,Marketing,Pune,Diploma,Full-time,3,18000.0,8.7,3.2,4,16.5,3,4,19.2,8
+EMP200573,59,Female,Marketing,Pune,Master,Contract,39,58954.0,7.4,3.3,3,14.2,10,0,3.3,8
+EMP200574,49,Male,Customer Support,Ahmedabad,High School,Full-time,19,29585.0,7.8,4.2,7,4.7,8,3,15.1,8
+EMP200575,25,Male,Marketing,Surat,Bachelor,Full-time,0,82423.0,9.6,2.8,8,1.2,6,4,21.5,2
+EMP200576,21,Male,Operations,Surat,Master,Full-time,0,71238.0,7.5,2.9,5,14.1,9,5,16.3,9
+EMP200577,23,Male,Design,Ahmedabad,Bachelor,Full-time,3,65891.0,9.0,2.6,25,9.6,15,4,3.9,5
+EMP200578,60,Male,Design,Pune,Bachelor,Full-time,30,45267.0,8.6,3.9,6,14.5,1,5,6.6,5
+EMP200579,45,Male,Customer Support,Rajkot,Diploma,Full-time,25,42599.0,9.2,3.4,21,11.4,15,0,4.3,10
+EMP200580,21,Male,IT,Surat,Bachelor,Full-time,0,54169.0,6.5,3.0,2,2.7,13,3,23.5,4
+EMP200581,51,Female,Customer Support,Vadodara,Bachelor,Full-time,17,44619.0,9.1,3.8,25,3.8,3,5,10.2,2
+EMP200582,29,Female,Customer Support,Delhi,Bachelor,Full-time,0,34145.0,7.0,3.4,10,8.0,2,4,4.7,5
+EMP200583,43,Female,Accounting,Bengaluru,PhD,Part-time,19,83683.0,8.5,3.6,25,1.5,1,4,9.2,6
+EMP200584,24,Female,Marketing,Ahmedabad,Bachelor,Full-time,0,54791.0,9.1,2.5,0,12.3,3,1,8.5,5
+EMP200585,31,Female,HR,Ahmedabad,Bachelor,Contract,7,65782.0,8.1,2.2,2,3.5,2,4,7.6,4
+EMP200586,33,Female,Customer Support,Mumbai,High School,Contract,4,64518.0,7.8,3.8,15,21.0,6,3,11.5,3
+EMP200587,34,Male,Sales,Delhi,Diploma,Full-time,0,55742.0,9.6,3.0,16,3.3,11,1,13.6,8
+EMP200588,31,Female,HR,Ahmedabad,Master,Full-time,0,48435.0,8.6,4.1,23,2.5,2,5,5.5,5
+EMP200589,48,Male,Sales,Vadodara,Bachelor,Full-time,28,61995.0,8.0,2.1,12,8.4,13,5,7.1,2
+EMP200590,49,Female,Sales,Rajkot,Bachelor,Full-time,22,21550.0,7.1,4.1,2,7.9,8,2,4.9,6
+EMP200591,59,Male,Marketing,Rajkot,High School,Full-time,39,66543.0,8.6,3.6,14,2.0,11,1,6.3,10
+EMP200592,41,Male,Operations,Pune,Bachelor,Full-time,12,70804.0,8.7,3.1,16,5.2,8,3,6.6,9
+EMP200593,32,Male,Customer Support,Delhi,Master,Full-time,7,60391.0,9.9,3.2,10,19.5,0,2,15.8,1
+EMP200594,22,Female,IT,Rajkot,Diploma,Contract,1,45358.0,6.3,4.2,13,19.7,7,3,0.5,5
+EMP200595,22,Male,IT,Pune,High School,Contract,0,64104.0,9.3,2.5,8,8.6,15,0,4.9,4
+EMP200596,43,Male,Sales,Pune,Diploma,Full-time,9,42491.0,8.1,3.7,23,9.9,0,4,5.6,9
+EMP200597,31,Female,Marketing,Delhi,Bachelor,Full-time,0,54694.0,8.7,2.6,17,11.9,5,5,17.4,4
+EMP200598,37,Male,Design,Bengaluru,Diploma,Part-time,6,46695.0,9.5,3.0,10,4.3,10,5,4.8,8
+EMP200599,27,Male,Marketing,Rajkot,Bachelor,Full-time,5,61298.0,8.0,4.2,8,3.9,6,5,3.1,3
+EMP200600,28,Female,Sales,Rajkot,Master,Part-time,0,63162.0,8.4,2.2,23,15.2,6,5,9.0,4
+EMP200601,47,Female,IT,Vadodara,Bachelor,Contract,22,45737.0,7.3,2.8,14,14.6,2,4,1.3,3
+EMP200602,56,Female,Sales,Surat,Bachelor,Contract,27,28059.0,8.1,3.1,3,21.7,10,0,3.4,4
+EMP200603,38,Female,Sales,Surat,High School,Full-time,15,38869.0,7.9,3.9,24,4.2,5,3,17.2,4
+EMP200604,27,Female,Design,Pune,High School,Full-time,4,30557.0,8.5,3.0,15,3.7,1,0,4.1,6
+EMP200605,53,Female,Marketing,Rajkot,High School,Contract,28,62696.0,8.0,3.2,6,2.9,13,0,4.3,2
+EMP200606,35,Female,Accounting,Pune,Master,Part-time,15,76440.0,7.7,3.5,20,26.3,7,5,10.2,2
+EMP200607,53,Male,HR,Vadodara,Bachelor,Full-time,26,83181.0,8.2,2.9,15,7.2,3,5,3.9,3
+EMP200608,36,Male,Sales,Mumbai,Bachelor,Full-time,8,72262.0,9.9,2.5,1,2.5,15,3,7.6,1
+EMP200609,40,Female,Design,Pune,Bachelor,Part-time,6,57795.0,7.9,3.2,5,9.0,8,5,2.9,10
+EMP200610,25,Male,HR,Ahmedabad,High School,Full-time,0,67009.0,8.9,2.9,17,19.5,10,3,6.3,7
+EMP200611,28,Male,Design,Ahmedabad,Diploma,Full-time,1,38458.0,6.9,4.1,23,17.8,15,3,3.2,9
+EMP200612,33,Male,Design,Ahmedabad,Bachelor,Full-time,2,50173.0,10.1,3.7,21,20.0,13,0,9.1,4
+EMP200613,46,Female,Design,Ahmedabad,Diploma,Full-time,24,30533.0,7.1,2.3,12,19.0,8,5,4.4,8
+EMP200614,33,Female,Sales,Mumbai,High School,Full-time,10,69386.0,9.6,3.6,12,8.1,13,1,9.2,7
+EMP200615,55,Female,Design,Mumbai,Master,Full-time,26,41630.0,8.6,4.5,4,40.8,4,3,4.7,9
+EMP200616,49,Male,Design,Pune,Diploma,Full-time,19,50007.0,7.5,2.6,2,5.4,12,1,13.5,10
+EMP200617,34,Female,Operations,Pune,Bachelor,Full-time,14,47172.0,8.9,3.6,6,5.5,15,1,18.4,3
+EMP200618,44,Male,IT,Surat,Master,Full-time,20,38790.0,9.8,2.9,9,20.2,11,2,4.8,6
+EMP200619,26,Female,Accounting,Bengaluru,Master,Full-time,0,39320.0,8.3,2.8,24,1.2,145,4,5.2,10
+EMP200620,34,Female,Marketing,Vadodara,Diploma,Full-time,3,46906.0,8.5,3.3,11,14.7,10,4,6.0,2
+EMP200621,34,Female,HR,Pune,Bachelor,Full-time,12,46051.0,8.7,4.5,24,15.7,10,3,23.3,2
+EMP200622,28,Male,Sales,Bengaluru,Master,Full-time,0,60191.0,8.0,3.2,20,16.1,12,1,13.1,4
+EMP200623,44,Male,Operations,Delhi,Master,Part-time,20,73381.0,6.4,3.4,3,11.2,1,2,7.9,5
+EMP200624,51,Female,Operations,Vadodara,Master,Full-time,29,50284.0,9.2,3.9,12,12.6,9,0,2.7,9
+EMP200625,56,Female,Design,Pune,Bachelor,Full-time,28,26425.0,10.3,3.4,9,24.7,4,4,4.7,3
+EMP200626,36,Male,Accounting,Surat,Bachelor,Full-time,13,49012.0,9.5,3.5,22,6.5,13,5,3.5,3
+EMP200627,58,Male,Sales,Ahmedabad,Bachelor,Full-time,28,48736.0,9.0,2.1,6,11.8,7,1,14.3,7
+EMP200628,30,Male,Customer Support,Pune,Diploma,Full-time,5,24899.0,9.1,4.7,7,3.6,9,4,10.5,8
+EMP200629,44,Male,IT,Ahmedabad,Diploma,Full-time,17,63069.0,8.3,1.4,23,15.6,11,0,3.2,1
+EMP200630,26,Male,HR,Surat,Bachelor,Full-time,6,38252.0,8.5,4.8,16,16.4,8,0,2.6,4
+EMP200631,46,Male,Sales,Delhi,Bachelor,Full-time,13,56488.0,8.1,2.2,8,22.0,6,1,1.6,3
+EMP200632,36,Male,Accounting,Vadodara,Master,Full-time,13,49081.0,7.9,2.7,3,4.4,10,0,6.7,1
+EMP200633,42,Other,Customer Support,Rajkot,Bachelor,Full-time,13,26958.0,8.1,3.5,16,9.5,0,0,1.5,3
+EMP200634,55,Male,Marketing,Surat,Diploma,Full-time,29,36173.0,11.3,3.7,18,15.3,11,0,8.0,7
+EMP200635,21,Male,Marketing,Delhi,Master,Full-time,0,77661.0,6.5,3.4,2,5.4,6,5,7.7,4
+EMP200636,57,Female,Design,Mumbai,Diploma,Full-time,28,44059.0,8.9,2.8,19,11.0,11,1,2.7,5
+EMP200637,28,Male,Sales,Vadodara,High School,Full-time,0,40471.0,8.0,3.1,22,3.2,5,5,7.0,7
+EMP200638,52,Male,Sales,Surat,Bachelor,Full-time,26,71696.0,8.1,3.1,4,8.9,6,5,13.4,2
+EMP200639,30,Male,Marketing,Vadodara,Master,Full-time,0,68335.0,9.0,3.1,25,14.5,0,2,2.9,8
+EMP200640,36,Other,Marketing,Pune,PhD,Full-time,4,39745.0,9.0,3.5,18,6.5,11,0,2.7,9
+EMP200641,22,Male,Operations,Ahmedabad,Bachelor,Full-time,0,21833.0,9.4,2.6,3,15.3,4,0,3.1,6
+EMP200642,53,Male,Design,Pune,Bachelor,Full-time,19,27517.0,11.1,3.0,13,3.2,2,4,13.9,3
+EMP200643,60,Female,Accounting,Pune,Master,Full-time,39,29360.0,7.5,3.1,24,3.8,11,2,1.9,4
+EMP200644,27,Male,Sales,Delhi,Master,Contract,4,51353.0,7.9,3.1,6,37.0,9,3,9.2,1
+EMP200645,50,Female,Sales,Rajkot,Master,Full-time,16,70924.0,9.1,3.0,8,7.3,10,0,0.5,9
+EMP200646,24,Male,Design,Delhi,Bachelor,Full-time,0,50593.0,8.0,4.6,17,15.0,0,0,0.3,2
+EMP200647,47,Female,Operations,Vadodara,Bachelor,Full-time,16,100364.0,8.8,4.1,6,10.1,4,2,0.9,1
+EMP200648,56,Male,Operations,Rajkot,Bachelor,Full-time,24,28831.0,8.8,2.8,21,16.4,5,3,12.3,4
+EMP200649,50,Other,Sales,Delhi,High School,Full-time,29,77024.0,10.6,3.5,1,19.1,8,4,1.4,7
+EMP200650,41,Other,Accounting,Rajkot,High School,Full-time,8,52082.0,9.3,3.2,10,4.9,1,3,11.4,4
+EMP200651,33,Female,Operations,Surat,Bachelor,Contract,3,33208.0,7.4,3.2,24,6.2,1,4,16.9,4
+EMP200652,30,Male,HR,Mumbai,High School,Full-time,0,25585.0,8.9,4.0,15,10.0,15,5,3.3,8
+EMP200653,53,Female,Design,Pune,Bachelor,Full-time,23,49810.0,7.8,3.9,15,19.6,5,4,12.1,6
+EMP200654,50,Other,Accounting,Mumbai,Master,Full-time,22,33187.0,7.1,2.6,16,33.5,11,4,3.3,2
+EMP200655,27,Female,HR,Delhi,Diploma,Full-time,0,38379.0,10.0,3.8,25,8.8,15,0,8.2,7
+EMP200656,44,Other,HR,Delhi,Bachelor,Full-time,24,33397.0,5.8,2.7,12,5.8,15,4,9.5,2
+EMP200657,31,Female,IT,Bengaluru,Bachelor,Full-time,10,45731.0,7.2,2.5,15,2.8,2,3,9.3,6
+EMP200658,24,Male,Customer Support,Bengaluru,High School,Full-time,2,52348.0,6.8,1.4,22,2.8,7,5,10.8,7
+EMP200659,29,Male,HR,Ahmedabad,Bachelor,Full-time,6,56965.0,8.1,3.7,6,1.4,10,5,6.9,1
+EMP200660,25,Male,Operations,Delhi,Bachelor,Full-time,5,53962.0,7.7,3.9,6,9.9,11,5,6.7,8
+EMP200661,53,Male,Customer Support,Delhi,Master,Full-time,28,56816.0,8.7,2.9,22,4.7,4,4,2.9,3
+EMP200662,34,Other,HR,Mumbai,Bachelor,Full-time,6,83336.0,8.7,3.5,20,34.3,11,0,20.4,8
+EMP200663,25,Male,Sales,Vadodara,Master,Full-time,0,46406.0,7.4,3.0,8,13.6,15,5,10.6,2
+EMP200664,42,Male,Marketing,Vadodara,Diploma,Part-time,21,55478.0,7.0,3.1,10,7.3,13,4,10.4,3
+EMP200665,23,Female,Operations,Delhi,High School,Part-time,0,43950.0,7.6,3.7,7,11.4,15,5,6.5,6
+EMP200666,43,Male,Operations,Bengaluru,Bachelor,Full-time,14,65135.0,9.1,3.0,4,9.7,14,1,1.6,9
+EMP200667,53,Male,Operations,Mumbai,Master,Full-time,33,71832.0,9.2,4.2,11,3.8,10,5,10.9,7
+EMP200668,38,Female,Accounting,Bengaluru,Bachelor,Full-time,12,57204.0,7.4,3.0,8,2.2,1,0,2.5,2
+EMP200669,39,Male,Accounting,Surat,Diploma,Part-time,8,49218.0,8.2,3.2,22,2.7,10,1,6.1,5
+EMP200670,43,Male,Operations,Mumbai,Bachelor,Full-time,9,45939.0,9.1,3.3,10,22.8,14,2,4.9,7
+EMP200671,46,Female,Marketing,Surat,Bachelor,Full-time,13,40989.0,9.2,3.2,9,9.6,8,0,10.5,1
+EMP200672,55,Female,Sales,Ahmedabad,High School,Full-time,22,34042.0,8.9,2.9,16,2.8,4,5,11.2,3
+EMP200673,22,Male,IT,Bengaluru,Diploma,Full-time,1,47375.0,7.8,4.2,3,22.9,0,1,1.3,1
+EMP200674,32,Female,Design,Pune,Bachelor,Full-time,3,57465.0,9.4,3.8,2,11.6,14,0,9.1,3
+EMP200675,43,Male,Sales,Pune,Diploma,Full-time,16,43457.0,7.9,3.0,24,13.4,15,4,5.8,2
+EMP200676,59,Female,Accounting,Bengaluru,Master,Full-time,28,56345.0,7.2,4.1,0,9.7,10,2,13.8,9
+EMP200677,42,Male,Operations,Rajkot,Bachelor,Contract,16,33266.0,8.4,4.4,4,3.9,14,0,16.2,3
+EMP200678,30,Male,Design,Mumbai,Bachelor,Contract,0,41624.0,9.9,3.6,4,8.2,5,1,11.7,5
+EMP200679,39,Female,Accounting,Bengaluru,High School,Part-time,12,54511.0,8.0,3.5,10,17.8,7,1,4.9,1
+EMP200680,57,Male,Customer Support,Ahmedabad,Bachelor,Full-time,34,41138.0,6.7,3.4,0,11.3,8,1,10.1,9
+EMP200681,42,Male,Sales,Delhi,Diploma,Full-time,17,59280.0,7.4,3.7,3,3.2,1,5,12.6,8
+EMP200682,24,Male,Design,Vadodara,Master,Full-time,0,26835.0,9.7,3.4,0,7.0,12,0,5.8,9
+EMP200683,46,Male,HR,Pune,Diploma,Full-time,20,40095.0,7.5,3.1,4,8.2,4,5,2.6,5
+EMP200684,26,Female,Accounting,Pune,Bachelor,Full-time,0,80097.0,7.2,2.8,24,13.3,1,4,3.4,5
+EMP200685,60,Male,HR,Delhi,Master,Full-time,26,61924.0,8.7,3.3,22,10.0,3,0,7.4,9
+EMP200686,32,Male,Accounting,Surat,Bachelor,Full-time,11,66366.0,9.5,4.2,9,7.5,0,3,3.0,4
+EMP200687,22,Female,HR,Mumbai,Master,Part-time,0,19974.0,6.1,3.5,8,5.2,13,0,9.3,7
+EMP200688,23,Female,Sales,Delhi,Master,Full-time,0,24800.0,7.7,2.1,2,23.9,7,5,7.9,5
+EMP200689,53,Male,Operations,Delhi,Diploma,Full-time,22,60545.0,8.0,2.7,2,31.3,10,0,15.0,6
+EMP200690,38,Male,Design,Bengaluru,Bachelor,Full-time,9,74953.0,8.1,3.4,10,10.7,8,5,5.5,10
+EMP200691,44,Male,Operations,Surat,Diploma,Full-time,11,49005.0,8.6,4.0,14,7.0,14,5,1.7,4
+EMP200692,38,Female,Sales,Mumbai,Bachelor,Full-time,4,75751.0,8.3,2.4,22,10.0,8,5,7.5,10
+EMP200693,39,Female,Marketing,Vadodara,Bachelor,Full-time,7,61707.0,9.8,3.0,12,2.4,6,5,5.6,4
+EMP200694,50,Male,HR,Ahmedabad,Master,Full-time,22,66686.0,8.8,2.8,24,3.1,7,5,6.8,8
+EMP200695,46,Male,IT,Vadodara,Master,Full-time,20,55535.0,8.7,4.1,7,8.7,12,5,5.3,5
+EMP200696,25,Male,IT,Ahmedabad,Bachelor,Full-time,3,35740.0,8.2,3.7,13,14.1,13,4,5.7,2
+EMP200697,25,Male,Accounting,Ahmedabad,Bachelor,Full-time,0,28354.0,8.2,3.1,9,4.4,6,2,10.7,8
+EMP200698,57,Female,Operations,Delhi,Master,Full-time,35,62902.0,8.5,2.8,14,13.2,5,4,7.2,2
+EMP200699,56,Female,Marketing,Vadodara,Bachelor,Full-time,27,76048.0,8.4,4.5,17,2.9,11,2,24.4,2
+EMP200700,44,Female,Sales,Pune,Diploma,Part-time,23,54453.0,8.7,3.7,25,7.0,11,5,13.1,2
+EMP200701,32,Male,IT,Mumbai,Diploma,Part-time,8,77842.0,9.2,3.8,13,9.9,3,2,10.6,8
+EMP200702,35,Male,Accounting,Surat,Bachelor,Part-time,3,20514.0,8.2,4.8,2,3.7,1,1,2.7,2
+EMP200703,41,Male,IT,Mumbai,Master,Full-time,21,41892.0,6.3,3.5,20,6.0,4,2,6.7,4
+EMP200704,57,Male,Design,Mumbai,Bachelor,Contract,37,57016.0,9.5,2.5,17,2.9,5,0,1.8,4
+EMP200705,27,Male,HR,Bengaluru,Bachelor,Full-time,0,75086.0,7.8,4.6,21,13.0,9,2,4.4,7
+EMP200706,23,Female,Accounting,Mumbai,PhD,Full-time,0,29390.0,9.7,2.5,6,17.9,15,1,2.4,5
+EMP200707,60,Male,Sales,Bengaluru,Bachelor,Full-time,38,61401.0,9.1,4.2,25,3.4,4,1,5.4,10
+EMP200708,42,Female,Sales,Mumbai,Master,Full-time,19,51980.0,8.8,2.6,6,2.2,7,3,3.5,8
+EMP200709,40,Female,Customer Support,Mumbai,Master,Full-time,10,65017.0,7.6,4.3,5,10.6,8,4,16.3,10
+EMP200710,27,Female,Design,Surat,Master,Full-time,3,74000.0,10.1,3.4,14,9.7,5,5,3.0,3
+EMP200711,54,Male,Marketing,Pune,High School,Full-time,24,48965.0,8.7,2.3,8,7.6,7,1,11.2,3
+EMP200712,31,Male,Marketing,Surat,Bachelor,Full-time,2,51875.0,8.5,5.0,4,11.9,12,3,4.2,8
+EMP200713,40,Male,Design,Pune,Bachelor,Full-time,17,55167.0,8.7,2.7,10,7.5,7,1,5.7,6
+EMP200714,51,Female,Accounting,Vadodara,High School,Full-time,30,64216.0,8.0,2.9,18,9.0,10,4,8.9,3
+EMP200715,55,Male,Customer Support,Surat,Bachelor,Full-time,23,62727.0,9.1,3.3,0,3.6,6,4,7.4,8
+EMP200716,40,Female,IT,Delhi,Diploma,Full-time,9,48466.0,8.8,3.9,2,13.9,8,0,20.8,6
+EMP200717,57,Male,Operations,Delhi,PhD,Full-time,24,33812.0,8.1,2.3,16,6.9,1,5,13.9,3
+EMP200718,28,Female,Design,Mumbai,PhD,Contract,8,53288.0,7.8,2.7,6,1.4,8,3,8.9,1
+EMP200719,43,Male,IT,Rajkot,Bachelor,Full-time,23,39581.0,9.2,3.4,10,3.0,1,2,3.7,4
+EMP200720,35,Male,IT,Mumbai,Bachelor,Full-time,6,37443.0,7.5,2.7,20,7.5,9,4,5.0,4
+EMP200721,21,Male,Design,Surat,Master,Full-time,0,93881.0,6.1,2.4,13,3.0,5,1,10.6,6
+EMP200722,35,Male,Accounting,Bengaluru,High School,Contract,1,91132.0,9.3,2.8,4,4.5,1,2,7.0,2
+EMP200723,43,Female,IT,Ahmedabad,Diploma,Part-time,21,18000.0,8.6,3.0,1,6.0,9,1,7.2,7
+EMP200724,37,Female,Customer Support,Surat,High School,Full-time,5,40412.0,8.3,3.8,11,1.9,7,5,1.0,1
+EMP200725,49,Female,Design,Mumbai,Bachelor,Full-time,28,63974.0,9.2,2.9,14,5.7,4,4,10.8,3
+EMP200726,42,Male,Marketing,Ahmedabad,Master,Full-time,20,55453.0,9.3,2.7,14,8.3,2,1,9.0,6
+EMP200727,45,Female,Customer Support,Mumbai,Bachelor,Full-time,25,47205.0,7.5,4.2,6,14.2,7,2,11.7,6
+EMP200728,31,Male,Sales,Delhi,Master,Full-time,11,51882.0,9.6,3.9,12,7.8,8,5,10.8,4
+EMP200729,39,Male,Sales,Pune,Bachelor,Full-time,10,62633.0,6.6,2.4,12,2.4,7,3,0.1,6
+EMP200730,42,Female,Design,Rajkot,High School,Full-time,12,56734.0,9.4,2.9,20,2.4,6,14,0.6,3
+EMP200731,21,Female,Marketing,Mumbai,Master,Full-time,0,60356.0,8.4,2.5,24,15.7,15,1,18.8,10
+EMP200732,26,Female,Design,Pune,Diploma,Full-time,3,59553.0,7.1,2.9,10,11.7,10,5,2.5,10
+EMP200733,37,Female,Design,Vadodara,High School,Full-time,15,53305.0,9.1,2.7,25,3.0,12,5,0.8,8
+EMP200734,56,Male,Sales,Mumbai,Bachelor,Full-time,33,62732.0,9.1,3.7,13,23.0,7,2,12.2,9
+EMP200735,50,Female,IT,Vadodara,Diploma,Full-time,25,47900.0,8.9,3.2,0,10.3,15,0,5.1,3
+EMP200736,57,Male,Customer Support,Rajkot,Bachelor,Full-time,23,68345.0,8.8,4.5,0,9.5,2,3,3.5,10
+EMP200737,46,Female,Customer Support,Vadodara,Bachelor,Full-time,15,43193.0,9.0,3.2,4,4.3,12,1,7.3,5
+EMP200738,38,Female,Customer Support,Rajkot,Bachelor,Contract,10,63448.0,7.1,2.5,15,4.2,4,4,2.2,1
+EMP200739,55,Male,HR,Vadodara,Diploma,Contract,26,59661.0,8.2,3.2,11,8.3,2,1,17.9,6
+EMP200740,49,Female,Accounting,Delhi,Bachelor,Full-time,17,48360.0,8.4,3.4,10,18.7,5,2,21.8,1
+EMP200741,34,Male,Sales,Bengaluru,Master,Full-time,6,63644.0,7.8,3.3,17,21.3,5,0,2.0,4
+EMP200742,58,Female,HR,Pune,Diploma,Full-time,29,51191.0,8.8,4.2,3,10.8,1,1,15.0,3
+EMP200743,40,Male,Customer Support,Rajkot,Master,Contract,10,32663.0,10.0,3.1,12,3.9,5,5,8.1,7
+EMP200744,25,Male,HR,Bengaluru,Bachelor,Full-time,0,60376.0,8.4,3.0,2,23.2,0,3,25.7,10
+EMP200745,30,Male,HR,Surat,Master,Full-time,9,67590.0,8.7,3.4,24,1.6,9,5,17.5,6
+EMP200746,43,Male,Accounting,Mumbai,Bachelor,Full-time,22,40733.0,10.2,3.9,18,13.6,5,5,8.2,10
+EMP200747,21,Male,Design,Rajkot,Bachelor,Full-time,0,46505.0,9.9,3.2,8,10.5,3,4,3.1,2
+EMP200748,60,Female,Accounting,Delhi,Diploma,Full-time,33,55394.0,8.5,2.6,10,13.6,6,1,7.4,10
+EMP200749,53,Female,Accounting,Ahmedabad,Diploma,Full-time,19,69027.0,10.2,3.6,21,16.0,3,3,6.0,3
+EMP200750,37,Male,Accounting,Surat,Diploma,Full-time,10,47637.0,9.0,2.3,4,4.4,6,3,7.1,6
+EMP200751,44,Female,Operations,Delhi,Diploma,Part-time,23,18000.0,6.5,3.9,12,2.5,15,2,11.5,9
+EMP200752,46,Female,Customer Support,Rajkot,Diploma,Part-time,19,18000.0,6.7,2.8,10,6.7,4,1,7.5,8
+EMP200753,43,Female,Accounting,Delhi,Master,Full-time,11,48700.0,7.1,2.5,22,9.4,8,5,9.9,6
+EMP200754,32,Male,Customer Support,Vadodara,Master,Full-time,3,41237.0,7.9,4.4,19,3.8,1,3,3.3,4
+EMP200755,57,Female,IT,Surat,Bachelor,Part-time,30,51417.0,8.7,3.9,2,9.1,11,4,7.8,10
+EMP200756,54,Male,Accounting,Rajkot,Bachelor,Full-time,28,45474.0,8.9,3.7,25,3.6,13,1,4.8,9
+EMP200757,45,Female,Accounting,Surat,Master,Full-time,18,67459.0,9.0,3.6,21,19.1,14,5,8.8,2
+EMP200758,39,Female,Sales,Mumbai,Bachelor,Full-time,19,58723.0,7.2,4.0,19,4.6,10,2,2.1,6
+EMP200759,56,Female,IT,Surat,Diploma,Full-time,35,40287.0,10.7,3.4,1,16.4,4,3,4.4,2
+EMP200760,30,Male,Design,Delhi,Master,Full-time,8,47509.0,9.6,3.6,4,12.5,6,1,8.6,10
+EMP200761,46,Male,Accounting,Delhi,Bachelor,Full-time,26,31134.0,8.8,3.6,3,13.6,4,2,13.0,2
+EMP200762,55,Male,Operations,Mumbai,High School,Full-time,29,38352.0,9.0,4.0,12,17.3,4,4,2.6,4
+EMP200763,51,Female,Operations,Ahmedabad,Bachelor,Contract,21,57554.0,7.4,4.8,15,15.1,1,2,4.1,2
+EMP200764,26,Female,Operations,Ahmedabad,Bachelor,Full-time,3,33279.0,6.5,3.3,23,3.8,13,0,11.8,3
+EMP200765,52,Male,HR,Delhi,Bachelor,Contract,32,49333.0,7.8,4.2,0,10.1,8,0,3.2,5
+EMP200766,60,Female,HR,Delhi,Diploma,Full-time,32,81699.0,7.8,2.7,10,11.4,0,1,11.7,5
+EMP200767,25,Male,Customer Support,Pune,Bachelor,Full-time,5,44781.0,8.7,3.1,6,0.5,7,3,2.6,10
+EMP200768,23,Male,Customer Support,Ahmedabad,Master,Full-time,0,72484.0,9.2,2.8,25,10.6,0,3,4.4,5
+EMP200769,22,Male,Operations,Pune,Master,Full-time,0,60422.0,8.3,3.2,1,8.1,2,3,4.8,2
+EMP200770,47,Male,Accounting,Pune,Bachelor,Full-time,25,59375.0,9.3,3.6,2,11.2,5,3,13.6,5
+EMP200771,42,Female,Marketing,Ahmedabad,Bachelor,Full-time,8,67067.0,8.8,3.8,9,13.8,13,4,16.3,5
+EMP200772,60,Male,HR,Rajkot,Master,Contract,28,46785.0,9.9,3.5,16,3.9,0,3,9.6,7
+EMP200773,22,Male,Design,Pune,Master,Contract,0,39974.0,6.3,3.3,5,9.2,14,5,2.1,10
+EMP200774,29,Female,Design,Bengaluru,Bachelor,Full-time,6,77171.0,9.7,3.7,25,11.3,8,3,5.3,4
+EMP200775,44,Female,Customer Support,Vadodara,Bachelor,Full-time,14,41845.0,8.8,2.8,2,22.6,13,3,10.8,8
+EMP200776,51,Female,HR,Rajkot,Bachelor,Contract,23,48131.0,9.6,4.2,15,10.5,10,4,6.3,5
+EMP200777,56,Female,Operations,Delhi,Bachelor,Full-time,25,70216.0,7.1,3.9,3,4.7,3,0,10.2,3
+EMP200778,52,Female,Operations,Pune,Master,Full-time,29,59387.0,7.9,4.2,22,14.6,4,0,14.1,3
+EMP200779,57,Female,Customer Support,Ahmedabad,Bachelor,Full-time,33,58811.0,8.8,3.8,4,14.2,12,4,16.1,9
+EMP200780,57,Male,Marketing,Pune,Bachelor,Full-time,25,29912.0,8.6,3.1,5,9.0,7,4,2.3,4
+EMP200781,50,Female,HR,Vadodara,Master,Full-time,24,59064.0,8.9,2.9,8,9.0,2,3,5.0,3
+EMP200782,40,Female,Sales,Bengaluru,PhD,Full-time,10,75008.0,6.2,3.6,9,28.2,9,3,0.9,4
+EMP200783,53,Male,Sales,Delhi,Diploma,Full-time,28,37191.0,7.6,3.5,18,4.7,12,0,7.5,5
+EMP200784,29,Female,Accounting,Vadodara,Bachelor,Full-time,0,84815.0,8.6,3.0,13,10.6,3,3,2.1,8
+EMP200785,49,Male,HR,Surat,Bachelor,Full-time,19,37297.0,9.1,2.6,20,10.4,13,3,27.7,1
+EMP200786,29,Female,Operations,Mumbai,Master,Full-time,3,50991.0,8.8,4.5,17,3.2,11,1,3.2,6
+EMP200787,43,Male,Operations,Surat,Diploma,Full-time,13,43328.0,7.8,2.1,21,18.5,10,0,8.1,10
+EMP200788,37,Female,HR,Rajkot,Diploma,Full-time,5,53268.0,8.5,3.2,0,10.4,7,2,9.2,7
+EMP200789,48,Male,IT,Delhi,Bachelor,Full-time,24,30381.0,8.1,3.5,19,7.7,9,0,13.5,1
+EMP200790,45,Male,Design,Bengaluru,Master,Full-time,17,67328.0,8.7,4.0,1,8.0,8,2,3.5,6
+EMP200791,55,Female,Marketing,Rajkot,Diploma,Full-time,29,65615.0,8.4,3.0,17,12.4,14,2,1.1,6
+EMP200792,51,Female,HR,Mumbai,High School,Full-time,21,47299.0,9.1,4.7,10,6.2,8,1,7.7,6
+EMP200793,57,Female,Operations,Bengaluru,Master,Full-time,30,18000.0,9.2,3.9,7,4.2,5,2,11.4,2
+EMP200794,53,Male,Operations,Ahmedabad,Bachelor,Full-time,26,39513.0,8.9,3.0,5,1.9,10,0,8.0,3
+EMP200795,53,Female,Sales,Surat,Master,Full-time,20,48675.0,7.6,3.0,18,11.4,6,1,2.4,8
+EMP200796,52,Female,Sales,Surat,Bachelor,Full-time,30,63689.0,10.3,4.2,24,9.4,12,4,3.0,6
+EMP200797,21,Female,Marketing,Bengaluru,Master,Part-time,0,44587.0,8.0,2.4,19,5.9,1,1,5.3,6
+EMP200798,23,Female,Design,Surat,Bachelor,Part-time,2,44157.0,9.8,3.3,24,5.6,10,5,4.4,8
+EMP200799,30,Female,HR,Surat,High School,Full-time,5,66411.0,10.6,3.3,17,2.5,8,1,4.2,5
+EMP200800,24,Male,Accounting,Mumbai,Master,Full-time,0,54764.0,9.4,3.2,9,15.8,11,5,6.8,2
+EMP200801,27,Male,Design,Surat,High School,Full-time,0,37868.0,8.4,3.0,24,4.5,0,5,5.4,2
+EMP200802,55,Female,Accounting,Vadodara,Bachelor,Full-time,35,61094.0,9.6,4.6,1,7.1,13,0,3.4,4
+EMP200803,60,Male,Customer Support,Vadodara,Master,Part-time,36,60263.0,9.1,3.4,22,29.9,11,2,8.9,2
+EMP200804,43,Male,HR,Ahmedabad,Bachelor,Full-time,15,41076.0,7.4,2.6,18,1.3,5,2,4.4,1
+EMP200805,28,Male,HR,Ahmedabad,PhD,Full-time,1,46045.0,8.3,3.0,5,2.5,4,4,6.0,9
+EMP200806,47,Female,Accounting,Ahmedabad,Bachelor,Contract,15,25915.0,10.2,3.6,4,4.0,15,4,18.9,5
+EMP200807,36,Female,Sales,Bengaluru,Diploma,Full-time,14,21575.0,9.4,4.0,20,3.7,15,5,17.8,6
+EMP200808,31,Female,Operations,Pune,Master,Full-time,8,23911.0,7.9,3.9,14,4.1,14,4,5.4,3
+EMP200809,53,Male,HR,Rajkot,Master,Part-time,19,53265.0,9.5,3.2,2,9.6,5,1,24.0,8
+EMP200810,24,Female,Marketing,Mumbai,Diploma,Full-time,0,40649.0,9.8,2.7,8,5.4,2,4,9.1,8
+EMP200811,22,Other,Marketing,Surat,Diploma,Full-time,0,67273.0,8.2,3.1,25,3.9,15,3,3.3,9
+EMP200812,30,Female,Design,Bengaluru,Master,Full-time,0,90832.0,10.4,4.0,13,9.0,15,4,8.3,3
+EMP200813,60,Female,IT,Delhi,Master,Full-time,34,57279.0,7.9,2.8,6,2.3,3,3,4.5,3
+EMP200814,56,Female,Marketing,Mumbai,PhD,Full-time,34,51958.0,10.1,4.3,19,7.4,10,3,9.4,5
+EMP200815,40,Female,HR,Surat,Master,Full-time,20,35066.0,8.0,3.8,6,34.3,15,5,6.4,8
+EMP200816,25,Female,IT,Ahmedabad,High School,Full-time,0,46175.0,9.6,5.0,6,19.7,8,0,7.7,4
+EMP200817,38,Male,IT,Delhi,Diploma,Full-time,14,52426.0,9.6,3.3,16,1.8,8,5,7.3,9
+EMP200818,33,Male,Design,Surat,Diploma,Full-time,0,48637.0,9.1,1.2,5,4.5,12,3,3.5,1
+EMP200819,54,Female,IT,Bengaluru,Bachelor,Full-time,31,65681.0,9.2,3.2,20,9.3,7,0,12.1,4
+EMP200820,24,Male,Marketing,Ahmedabad,Diploma,Full-time,1,39228.0,8.1,1.6,5,7.3,7,0,6.0,1
+EMP200821,21,Male,Customer Support,Ahmedabad,Bachelor,Full-time,0,42062.0,8.3,2.9,9,6.6,4,1,9.2,6
+EMP200822,36,Female,Design,Bengaluru,Bachelor,Full-time,7,65847.0,7.9,4.1,24,7.6,7,3,8.6,5
+EMP200823,31,Other,Design,Mumbai,PhD,Contract,7,32203.0,9.4,3.6,10,10.7,8,5,1.2,2
+EMP200824,53,Female,Accounting,Pune,High School,Full-time,26,40850.0,9.0,2.6,25,8.0,8,4,11.4,2
+EMP200825,32,Female,Design,Rajkot,High School,Full-time,11,55761.0,8.0,2.7,18,14.4,12,2,20.0,6
+EMP200826,29,Male,Accounting,Pune,Bachelor,Full-time,0,57768.0,9.0,2.8,18,6.5,3,0,10.9,6
+EMP200827,56,Female,HR,Vadodara,Bachelor,Full-time,29,68236.0,8.4,2.9,19,20.1,0,3,9.6,8
+EMP200828,59,Female,Accounting,Rajkot,Diploma,Part-time,33,69780.0,8.2,1.2,7,18.1,13,4,5.9,3
+EMP200829,21,Male,HR,Bengaluru,Diploma,Full-time,0,57683.0,7.8,4.9,3,3.7,10,5,4.7,2
+EMP200830,30,Male,Design,Surat,Master,Full-time,10,65060.0,7.7,3.1,0,6.8,13,0,4.4,2
+EMP200831,22,Female,Marketing,Ahmedabad,Master,Full-time,0,34331.0,9.1,2.9,3,7.5,5,1,36.1,8
+EMP200832,33,Female,HR,Vadodara,Bachelor,Full-time,13,36919.0,8.2,2.7,14,6.3,12,0,1.7,9
+EMP200833,23,Female,IT,Surat,Diploma,Full-time,0,29946.0,7.3,3.5,1,4.8,7,0,5.7,3
+EMP200834,52,Female,Operations,Vadodara,High School,Part-time,19,40095.0,6.7,2.9,14,8.4,8,3,9.0,4
+EMP200835,25,Female,Sales,Pune,Master,Contract,5,61492.0,7.6,2.9,10,6.3,5,3,6.2,4
+EMP200836,29,Female,Design,Delhi,High School,Full-time,8,59423.0,8.8,3.4,6,3.5,0,4,1.3,4
+EMP200837,31,Female,Operations,Vadodara,Bachelor,Contract,0,72598.0,5.8,3.4,15,20.7,15,4,420.0,7
+EMP200838,53,Male,Design,Pune,Diploma,Contract,33,35993.0,7.5,2.8,1,11.9,7,1,19.3,10
+EMP200839,29,Female,HR,Vadodara,Bachelor,Full-time,9,48022.0,8.5,2.5,25,2.3,4,4,3.4,1
+EMP200840,37,Female,HR,Rajkot,Bachelor,Full-time,14,63041.0,6.2,4.2,7,24.6,15,5,12.8,4
+EMP200841,28,Female,Customer Support,Mumbai,Bachelor,Full-time,5,67685.0,7.3,2.5,16,1.6,10,3,13.2,2
+EMP200842,60,Female,Accounting,Bengaluru,Bachelor,Full-time,33,68782.0,6.8,3.3,12,5.8,9,5,0.5,7
+EMP200843,52,Male,HR,Rajkot,PhD,Full-time,32,35030.0,7.5,1.7,12,7.0,7,2,3.1,8
+EMP200844,56,Male,Operations,Vadodara,Diploma,Full-time,22,63581.0,7.4,3.7,5,9.1,4,0,9.1,3
+EMP200845,25,Male,Sales,Vadodara,High School,Part-time,0,62524.0,9.0,2.6,25,9.7,4,3,1.5,2
+EMP200846,42,Male,Customer Support,Pune,Bachelor,Full-time,19,56519.0,8.8,2.9,21,34.9,7,3,15.8,2
+EMP200847,45,Male,Customer Support,Rajkot,High School,Full-time,15,62430.0,9.4,4.4,10,19.2,2,3,3.4,10
+EMP200848,35,Male,Operations,Rajkot,Master,Part-time,1,49248.0,8.1,3.3,0,7.6,1,1,7.2,8
+EMP200849,40,Female,HR,Vadodara,PhD,Full-time,9,74217.0,9.6,2.8,7,9.4,4,0,11.0,10
+EMP200850,58,Female,IT,Rajkot,Master,Part-time,28,40211.0,8.1,3.1,14,25.5,2,1,7.3,8
+EMP200851,46,Female,Marketing,Pune,Bachelor,Part-time,22,64452.0,8.7,3.3,11,10.4,7,4,9.5,1
+EMP200852,39,Female,IT,Surat,PhD,Contract,6,72610.0,9.3,3.8,18,9.2,11,0,4.2,8
+EMP200853,32,Other,Customer Support,Rajkot,High School,Full-time,3,41375.0,7.1,3.1,3,10.4,12,5,4.5,2
+EMP200854,48,Female,Sales,Vadodara,Diploma,Full-time,20,69859.0,9.4,2.5,10,14.3,15,2,21.3,4
+EMP200855,38,Male,Design,Ahmedabad,PhD,Full-time,11,67854.0,8.9,3.3,1,18.8,2,0,1.3,9
+EMP200856,39,Female,Sales,Mumbai,Bachelor,Full-time,12,58620.0,8.5,4.7,20,4.1,10,5,4.0,7
+EMP200857,57,Male,Design,Bengaluru,Master,Contract,34,54170.0,8.9,3.6,10,3.3,10,1,2.6,5
+EMP200858,24,Male,Marketing,Bengaluru,High School,Contract,4,56644.0,9.2,3.4,11,55.2,10,1,9.3,2
+EMP200859,44,Male,Sales,Surat,Bachelor,Full-time,19,28118.0,9.1,3.6,4,4.5,2,0,0.9,8
+EMP200860,53,Male,Design,Rajkot,Diploma,Full-time,28,66565.0,10.7,4.9,22,9.6,14,3,2.5,5
+EMP200861,26,Female,Marketing,Delhi,Diploma,Full-time,0,18000.0,8.3,3.4,23,1.5,0,4,10.4,6
+EMP200862,28,Male,Sales,Rajkot,High School,Full-time,0,67888.0,6.6,3.6,16,4.5,13,5,11.4,6
+EMP200863,47,Other,Marketing,Delhi,Diploma,Full-time,22,44104.0,8.5,2.2,0,4.5,0,1,6.5,8
+EMP200864,58,Female,Marketing,Mumbai,Diploma,Full-time,28,56210.0,8.8,3.1,11,12.9,0,5,6.4,6
+EMP200865,59,Male,Marketing,Delhi,High School,Full-time,33,74275.0,7.7,3.8,15,5.2,8,4,7.0,6
+EMP200866,55,Male,IT,Surat,Bachelor,Full-time,25,52757.0,8.3,3.5,22,4.2,4,3,8.1,1
+EMP200867,27,Male,Marketing,Delhi,PhD,Full-time,0,53817.0,9.1,3.8,7,17.5,15,2,10.9,2
+EMP200868,57,Male,HR,Mumbai,Master,Full-time,37,65501.0,8.5,3.1,17,9.7,14,2,2.9,6
+EMP200869,26,Female,Sales,Mumbai,Diploma,Full-time,0,62673.0,11.5,3.3,8,1.5,1,0,3.8,7
+EMP200870,54,Female,IT,Ahmedabad,Bachelor,Full-time,20,52671.0,8.2,3.4,4,36.7,14,3,9.1,8
+EMP200871,58,Male,Design,Surat,High School,Full-time,36,48379.0,8.8,2.6,17,3.5,5,1,9.3,2
+EMP200872,60,Female,IT,Pune,Bachelor,Full-time,26,74262.0,9.1,3.4,14,13.8,3,1,3.7,5
+EMP200873,59,Male,Customer Support,Vadodara,High School,Full-time,30,43232.0,8.3,4.0,0,13.2,2,3,16.1,3
+EMP200874,33,Female,Accounting,Surat,Bachelor,Full-time,10,49685.0,8.2,3.0,12,9.8,6,1,8.9,3
+EMP200875,24,Male,IT,Rajkot,Diploma,Full-time,2,57498.0,11.5,3.7,8,18.4,13,4,6.1,10
+EMP200876,22,Male,IT,Mumbai,Master,Full-time,0,50391.0,11.6,3.7,22,7.7,15,1,11.3,3
+EMP200877,51,Female,Accounting,Rajkot,High School,Full-time,28,55952.0,9.1,3.3,7,3.9,15,3,0.5,10
+EMP200878,40,Male,Sales,Delhi,Bachelor,Full-time,10,42852.0,8.4,2.7,20,2.5,13,4,5.4,2
+EMP200879,25,Female,Customer Support,Mumbai,Bachelor,Part-time,0,70140.0,9.7,4.0,2,9.8,15,5,3.4,6
+EMP200880,27,Male,Operations,Rajkot,Bachelor,Full-time,1,45325.0,7.9,3.8,21,5.2,3,1,3.9,2
+EMP200881,52,Male,IT,Surat,Diploma,Full-time,31,36790.0,9.5,2.8,15,25.2,8,5,1.1,2
+EMP200882,55,Male,Design,Surat,Diploma,Full-time,26,60674.0,7.1,4.3,20,8.3,10,2,3.2,1
+EMP200883,34,Female,Marketing,Pune,Diploma,Full-time,1,50243.0,7.4,4.2,13,1.9,5,1,24.9,10
+EMP200884,22,Male,Design,Ahmedabad,High School,Full-time,0,49401.0,7.7,3.5,12,11.0,0,3,9.5,7
+EMP200885,49,Female,IT,Pune,Bachelor,Full-time,19,65054.0,8.2,3.7,11,6.9,13,0,11.0,9
+EMP200886,38,Male,Accounting,Vadodara,High School,Part-time,10,48885.0,7.5,4.0,24,11.8,4,0,2.8,7
+EMP200887,39,Male,HR,Surat,Bachelor,Part-time,19,50835.0,7.9,3.6,1,11.4,9,2,13.1,9
+EMP200888,39,Female,Design,Ahmedabad,Master,Full-time,10,46101.0,9.2,3.1,20,7.2,5,3,12.1,7
+EMP200889,27,Male,Accounting,Bengaluru,Diploma,Full-time,0,54446.0,7.2,3.9,5,3.8,13,1,16.0,1
+EMP200890,34,Male,Design,Pune,Bachelor,Full-time,4,63400.0,8.6,3.2,18,12.2,6,2,15.4,4
+EMP200891,57,Female,Marketing,Ahmedabad,Master,Full-time,24,26262.0,8.1,3.8,8,7.2,6,0,8.5,6
+EMP200892,52,Female,Marketing,Bengaluru,Bachelor,Full-time,18,34045.0,8.2,3.9,6,8.8,2,3,1.3,5
+EMP200893,59,Male,HR,Ahmedabad,Bachelor,Full-time,38,51185.0,9.5,3.5,0,9.2,12,0,2.5,7
+EMP200894,31,Male,HR,Mumbai,High School,Full-time,10,57847.0,9.3,2.0,3,10.8,5,1,4.2,3
+EMP200895,45,Male,Marketing,Mumbai,High School,Full-time,16,51892.0,8.6,3.0,7,4.3,13,3,3.1,10
+EMP200896,45,Female,Sales,Mumbai,High School,Contract,16,60328.0,8.0,3.3,7,8.0,13,4,15.2,4
+EMP200897,38,Male,Sales,Rajkot,Bachelor,Full-time,9,44080.0,7.4,3.8,0,20.7,1,4,3.8,9
+EMP200898,21,Male,Sales,Vadodara,Diploma,Full-time,0,53884.0,7.8,2.2,6,6.5,6,5,1.2,1
+EMP200899,30,Female,IT,Surat,Diploma,Full-time,6,47175.0,8.7,4.8,25,5.0,11,4,5.7,9
+EMP200900,51,Male,HR,Pune,Bachelor,Full-time,26,70055.0,9.7,3.4,12,27.4,13,3,3.0,3
+EMP200901,48,Male,Customer Support,Pune,Master,Full-time,19,28817.0,7.3,4.0,16,8.0,12,1,3.9,6
+EMP200902,30,Male,Design,Vadodara,Master,Full-time,0,66802.0,8.9,2.7,9,9.2,13,1,1.8,2
+EMP200903,33,Female,Operations,Surat,Master,Full-time,11,47493.0,8.5,3.6,8,5.1,4,5,5.4,3
+EMP200904,42,Female,Marketing,Surat,Bachelor,Full-time,21,41619.0,9.4,2.8,11,5.8,11,2,2.5,1
+EMP200905,37,Female,HR,Delhi,Diploma,Full-time,6,52231.0,7.2,5.0,3,12.8,12,5,1.0,8
+EMP200906,37,Female,HR,Bengaluru,Diploma,Full-time,16,29829.0,9.5,3.5,10,6.5,12,1,3.9,10
+EMP200907,25,Female,Sales,Delhi,Master,Contract,0,83014.0,8.2,4.1,21,7.3,8,1,7.6,9
+EMP200908,24,Male,Customer Support,Surat,Diploma,Full-time,1,84484.0,10.0,3.9,17,12.9,3,1,3.9,4
+EMP200909,35,Male,IT,Mumbai,Master,Full-time,3,31345.0,9.2,3.2,25,8.3,3,4,29.5,3
+EMP200910,55,Male,Accounting,Delhi,Bachelor,Contract,30,40471.0,7.3,2.1,19,2.4,15,5,6.1,6
+EMP200911,56,Male,Marketing,Rajkot,Bachelor,Contract,33,39156.0,8.7,2.8,3,9.8,8,5,8.4,7
+EMP200912,54,Female,Sales,Ahmedabad,Diploma,Full-time,24,50256.0,7.9,1.8,18,5.2,2,1,3.1,3
+EMP200913,56,Male,Operations,Pune,Bachelor,Full-time,23,56002.0,7.6,3.5,8,2.0,8,0,1.3,1
+EMP200914,22,Female,Operations,Surat,Diploma,Contract,0,18000.0,8.7,3.4,12,3.5,7,1,1.5,3
+EMP200915,36,Male,Marketing,Pune,Bachelor,Contract,16,37984.0,9.6,2.3,1,3.7,5,0,5.7,6
+EMP200916,48,Male,Accounting,Vadodara,Diploma,Full-time,19,35640.0,7.9,4.2,5,15.8,0,4,17.9,7
+EMP200917,59,Female,Sales,Vadodara,Bachelor,Part-time,34,47530.0,10.5,3.5,8,5.2,15,0,3.3,2
+EMP200918,54,Female,Accounting,Vadodara,Diploma,Full-time,22,59439.0,6.8,3.1,11,10.1,10,0,13.1,1
+EMP200919,59,Female,Operations,Pune,Master,Full-time,39,52206.0,8.3,2.9,4,12.3,0,1,6.0,9
+EMP200920,53,Female,Accounting,Ahmedabad,Bachelor,Full-time,27,41917.0,8.8,3.0,5,14.6,3,0,7.5,9
+EMP200921,56,Male,IT,Pune,Bachelor,Contract,31,79597.0,9.5,3.2,13,3.8,9,0,8.8,10
+EMP200922,32,Male,Marketing,Mumbai,Master,Full-time,5,47170.0,8.5,4.0,24,6.0,0,1,13.8,6
+EMP200923,46,Female,IT,Rajkot,Diploma,Full-time,12,58506.0,8.1,2.6,20,9.5,12,3,6.8,1
+EMP200924,23,Male,HR,Mumbai,PhD,Full-time,0,46386.0,8.5,3.3,5,31.5,4,3,1.1,1
+EMP200925,59,Female,Marketing,Bengaluru,Master,Full-time,32,54929.0,8.1,4.0,3,23.8,6,5,10.9,8
+EMP200926,49,Female,Customer Support,Delhi,Bachelor,Contract,20,73768.0,9.3,3.7,14,21.8,7,4,6.2,8
+EMP200927,29,Male,Customer Support,Mumbai,PhD,Full-time,1,54130.0,7.9,4.3,1,7.6,2,2,11.8,1
+EMP200928,32,Male,Marketing,Mumbai,Master,Full-time,12,55930.0,7.3,3.1,3,34.4,9,3,13.9,8
+EMP200929,43,Male,HR,Surat,Master,Full-time,15,74258.0,7.8,3.0,0,13.8,4,4,3.6,10
+EMP200930,54,Male,IT,Surat,High School,Full-time,25,75357.0,7.7,2.4,7,33.9,1,1,2.6,10
+EMP200931,51,Other,IT,Vadodara,High School,Full-time,24,19505.0,10.7,5.0,21,8.4,12,5,9.3,3
+EMP200932,51,Male,Design,Delhi,Master,Contract,19,73217.0,7.0,2.6,25,4.1,10,4,5.4,6
+EMP200933,53,Male,HR,Vadodara,Diploma,Full-time,28,74644.0,8.3,3.4,20,2.5,3,1,8.8,3
+EMP200934,59,Male,Design,Mumbai,Bachelor,Full-time,32,45555.0,9.9,1.9,25,5.3,11,3,4.6,8
+EMP200935,46,Female,IT,Surat,Bachelor,Full-time,22,67590.0,7.6,3.6,15,3.6,15,1,4.1,2
+EMP200936,26,Male,Operations,Pune,Bachelor,Full-time,3,40970.0,8.5,4.0,0,9.5,7,1,6.0,3
+EMP200937,32,Male,Sales,Pune,Diploma,Full-time,2,51714.0,6.5,3.7,8,9.4,4,2,2.8,4
+EMP200938,41,Male,Operations,Bengaluru,Bachelor,Full-time,20,35206.0,10.3,3.4,13,1.0,15,2,2.7,10
+EMP200939,39,Male,Customer Support,Surat,High School,Full-time,7,38781.0,9.1,3.8,15,4.0,3,5,5.7,1
+EMP200940,56,Female,Design,Delhi,Bachelor,Full-time,23,66979.0,8.0,3.8,15,1.5,2,3,4.4,7
+EMP200941,56,Male,Sales,Surat,Bachelor,Part-time,33,81178.0,6.6,4.1,9,4.9,3,0,5.0,6
+EMP200942,31,Male,Marketing,Bengaluru,Bachelor,Full-time,0,47908.0,7.4,3.3,25,15.7,9,2,3.7,5
+EMP200943,56,Male,Customer Support,Delhi,Master,Contract,29,72292.0,8.3,4.2,1,21.6,5,3,3.2,10
+EMP200944,55,Female,Design,Pune,High School,Full-time,28,65310.0,9.5,4.0,6,19.6,12,1,2.6,5
+EMP200945,21,Female,HR,Rajkot,Master,Full-time,0,21722.0,8.0,3.2,19,12.8,5,1,2.8,8
+EMP200946,33,Female,Accounting,Vadodara,Diploma,Full-time,3,65797.0,8.6,4.0,22,7.5,4,0,28.3,2
+EMP200947,30,Female,Accounting,Ahmedabad,Bachelor,Full-time,9,63857.0,8.8,5.0,2,5.9,12,0,5.8,6
+EMP200948,22,Male,IT,Bengaluru,Diploma,Full-time,0,53778.0,8.8,3.7,4,5.3,11,2,11.2,25
+EMP200949,31,Male,HR,Rajkot,Master,Part-time,11,58486.0,7.7,3.2,18,9.1,4,3,17.3,1
+EMP200950,37,Female,Marketing,Vadodara,Bachelor,Contract,4,67697.0,7.5,5.0,5,7.0,3,0,3.5,1
+EMP200951,55,Female,Sales,Delhi,Bachelor,Full-time,31,21798.0,8.0,3.4,11,9.9,7,1,4.3,5
+EMP200952,48,Female,Sales,Vadodara,Master,Part-time,28,64667.0,8.7,3.0,9,7.6,1,5,2.6,4
+EMP200953,25,Male,Sales,Delhi,Bachelor,Part-time,5,47748.0,7.7,3.5,14,23.8,10,0,9.3,3
+EMP200954,21,Female,Sales,Pune,Diploma,Full-time,0,66112.0,8.6,3.1,10,4.7,0,0,2.7,7
+EMP200955,25,Male,Sales,Vadodara,Master,Full-time,0,57598.0,8.0,2.3,6,17.0,1,5,6.4,9
+EMP200956,41,Female,Accounting,Mumbai,Bachelor,Full-time,9,68945.0,11.1,4.6,13,1.3,15,4,5.6,5
+EMP200957,52,Female,Customer Support,Bengaluru,Bachelor,Full-time,30,67600.0,8.5,4.2,9,1.3,6,5,8.6,3
+EMP200958,36,Male,Sales,Surat,Master,Full-time,5,33398.0,7.7,4.5,11,8.1,1,3,4.2,8
+EMP200959,22,Other,Sales,Mumbai,Master,Full-time,0,61137.0,10.3,4.5,17,1.3,3,3,5.0,9
+EMP200960,22,Female,Marketing,Vadodara,Bachelor,Full-time,0,47812.0,9.7,3.0,7,9.5,5,1,2.0,3
+EMP200961,31,Male,Accounting,Surat,Bachelor,Full-time,1,38614.0,10.0,3.5,14,5.6,15,3,7.1,3
+EMP200962,55,Female,Sales,Rajkot,High School,Full-time,27,75304.0,9.9,3.0,19,17.9,10,2,7.7,7
+EMP200963,45,Male,Design,Surat,Master,Full-time,19,69404.0,10.2,2.9,23,6.8,2,2,4.7,1
+EMP200964,29,Male,Operations,Ahmedabad,Bachelor,Full-time,9,43055.0,8.8,3.0,14,5.6,12,5,2.7,6
+EMP200965,52,Male,HR,Delhi,Bachelor,Full-time,24,52264.0,9.1,3.0,24,8.1,14,0,6.9,7
+EMP200966,28,Female,Sales,Mumbai,Bachelor,Full-time,0,61239.0,8.0,3.6,21,18.5,13,1,15.4,10
+EMP200967,43,Female,Design,Rajkot,Master,Full-time,17,35715.0,8.6,2.5,11,3.8,7,0,13.2,8
+EMP200968,54,Female,Design,Delhi,Diploma,Full-time,26,44099.0,8.3,2.8,9,9.9,4,2,2.0,8
+EMP200969,41,Female,IT,Rajkot,Bachelor,Full-time,18,43323.0,10.3,3.3,15,21.6,6,5,12.9,1
+EMP200970,27,Female,Sales,Surat,High School,Full-time,0,56054.0,7.6,2.8,25,11.9,2,1,4.9,1
+EMP200971,25,Male,Accounting,Surat,Bachelor,Part-time,5,71133.0,8.2,3.3,19,15.4,12,3,0.3,10
+EMP200972,33,Female,Customer Support,Delhi,Bachelor,Full-time,3,18000.0,9.9,4.7,0,15.2,3,2,15.4,6
+EMP200973,44,Male,HR,Rajkot,Bachelor,Full-time,18,48372.0,7.0,2.3,3,9.0,4,1,6.9,9
+EMP200974,60,Female,Design,Surat,Bachelor,Part-time,26,47942.0,7.5,2.7,25,25.7,7,3,8.0,4
+EMP200975,40,Female,IT,Vadodara,Bachelor,Full-time,17,48220.0,7.9,4.2,1,8.5,2,4,21.4,8
+EMP200976,37,Male,Design,Mumbai,High School,Full-time,16,53814.0,8.3,3.4,16,9.7,12,1,7.8,9
+EMP200977,26,Male,Sales,Surat,Master,Full-time,0,47579.0,8.7,2.3,8,50.1,3,3,22.6,3
+EMP200978,27,Female,Design,Pune,Bachelor,Full-time,0,46574.0,8.9,4.0,14,5.1,12,0,6.9,8
+EMP200979,58,Female,Operations,Delhi,PhD,Contract,30,36414.0,8.1,2.8,23,4.9,15,2,5.1,5
+EMP200980,59,Male,Marketing,Vadodara,Bachelor,Full-time,27,60849.0,9.1,3.7,18,2.3,5,1,0.8,3
+EMP200981,47,Female,Operations,Ahmedabad,Master,Full-time,18,69373.0,7.3,3.4,23,13.6,11,2,8.8,2
+EMP200982,22,Male,IT,Ahmedabad,Bachelor,Full-time,1,47608.0,9.1,3.5,25,10.0,2,0,1.2,10
+EMP200983,57,Female,Operations,Bengaluru,Bachelor,Full-time,25,81366.0,8.6,3.8,0,4.4,4,0,1.3,10
+EMP200984,44,Female,HR,Pune,Master,Full-time,22,41655.0,9.0,3.6,23,4.0,3,4,2.8,1
+EMP200985,29,Male,Operations,Bengaluru,Bachelor,Full-time,0,57345.0,7.6,3.9,9,12.8,3,1,5.6,8
+EMP200986,36,Female,Sales,Delhi,Master,Full-time,10,57165.0,9.5,3.5,7,6.4,9,1,3.4,3
+EMP200987,31,Male,Marketing,Pune,Bachelor,Part-time,0,32570.0,6.6,3.4,16,3.5,1,5,6.0,9
+EMP200988,54,Female,Accounting,Ahmedabad,High School,Full-time,34,30568.0,10.2,2.4,16,19.4,10,5,2.2,1
+EMP200989,39,Male,Sales,Rajkot,Bachelor,Contract,6,83131.0,9.4,2.5,2,9.1,8,5,7.8,10
+EMP200990,46,Female,Design,Vadodara,Master,Full-time,12,59784.0,8.6,4.3,0,5.9,9,3,3.2,3
+EMP200991,32,Male,Customer Support,Vadodara,PhD,Full-time,0,52332.0,7.9,3.4,14,6.7,7,4,9.0,10
+EMP200992,55,Male,HR,Mumbai,Bachelor,Full-time,33,61747.0,9.2,2.9,8,18.0,11,1,5.5,7
+EMP200993,26,Female,Sales,Mumbai,Diploma,Part-time,0,55235.0,9.4,3.4,7,6.0,8,0,15.0,4
+EMP200994,54,Male,Operations,Mumbai,Bachelor,Full-time,26,67702.0,9.3,4.6,5,9.3,11,4,13.8,4
+EMP200995,36,Male,Sales,Pune,Diploma,Full-time,3,41175.0,6.8,3.1,12,1.6,7,0,2.8,10
+EMP200996,40,Male,Accounting,Delhi,Master,Full-time,15,40466.0,9.6,2.8,19,4.6,13,3,3.9,3
+EMP200997,24,Female,Marketing,Rajkot,Master,Contract,0,56650.0,7.5,3.2,2,7.7,9,5,12.1,1
+EMP200998,43,Female,HR,Pune,Diploma,Part-time,12,48269.0,8.7,2.8,8,6.4,0,5,8.3,1
+EMP200999,38,Male,Design,Ahmedabad,Bachelor,Full-time,17,18000.0,7.5,3.5,16,8.1,2,5,6.0,1
+EMP201000,34,Female,Operations,Ahmedabad,Diploma,Full-time,11,67437.0,6.6,2.6,19,2.7,12,3,11.5,6
+EMP201001,24,Female,Operations,Bengaluru,Diploma,Full-time,0,61340.0,8.1,2.7,16,23.4,11,4,5.8,5
+EMP201002,32,Male,IT,Pune,Diploma,Full-time,4,71794.0,7.6,5.0,6,7.2,8,2,2.4,3
+EMP201003,38,Male,IT,Bengaluru,PhD,Full-time,14,27664.0,9.4,2.3,22,3.7,11,1,1.7,6
+EMP201004,33,Female,HR,Surat,Bachelor,Full-time,7,55976.0,9.7,4.3,13,11.8,7,3,10.3,8
+EMP201005,30,Female,HR,Ahmedabad,Bachelor,Part-time,2,36938.0,6.2,4.0,14,3.2,13,0,9.1,5
+EMP201006,36,Male,HR,Vadodara,Diploma,Full-time,14,44177.0,9.1,4.5,22,8.5,14,3,3.3,1
+EMP201007,49,Female,Operations,Ahmedabad,Bachelor,Full-time,21,47049.0,10.8,2.1,8,5.8,14,0,12.3,10
+EMP201008,28,Female,Operations,Delhi,Bachelor,Contract,6,48363.0,9.9,3.8,6,30.4,3,0,13.7,5
+EMP201009,60,Female,HR,Rajkot,Diploma,Full-time,39,49392.0,9.2,3.7,11,8.5,14,3,7.3,10
+EMP201010,27,Male,Marketing,Bengaluru,Bachelor,Full-time,0,68274.0,7.3,2.0,21,2.3,4,2,11.7,8
+EMP201011,55,Male,Operations,Surat,Bachelor,Full-time,35,68577.0,9.8,3.0,23,7.5,4,4,6.9,8
+EMP201012,52,Other,Customer Support,Surat,Diploma,Full-time,24,66924.0,9.0,3.5,10,6.8,4,3,4.9,8
+EMP201013,45,Female,Design,Mumbai,Bachelor,Full-time,16,83480.0,7.7,2.3,10,15.7,9,1,3.7,5
+EMP201014,39,Male,Design,Mumbai,Bachelor,Full-time,5,18000.0,9.3,3.3,15,11.9,4,4,6.2,4
+EMP201015,50,Female,Design,Mumbai,Bachelor,Full-time,18,57609.0,8.4,4.4,20,15.6,10,3,2.1,9
+EMP201016,59,Male,IT,Rajkot,Master,Full-time,28,48953.0,8.2,3.5,25,20.6,13,1,8.7,3
+EMP201017,54,Female,Sales,Pune,Master,Contract,25,75723.0,8.1,1.1,10,4.2,8,5,29.0,4
+EMP201018,35,Male,Accounting,Delhi,Bachelor,Full-time,15,28183.0,6.1,2.7,11,2.7,5,4,24.5,2
+EMP201019,53,Female,IT,Delhi,Diploma,Full-time,21,36204.0,7.9,3.7,18,15.8,15,2,6.6,5
+EMP201020,60,Male,HR,Delhi,Diploma,Part-time,40,62843.0,7.6,2.3,23,6.1,11,1,8.2,4
+EMP201021,57,Male,IT,Delhi,Bachelor,Full-time,35,100487.0,7.5,3.9,20,10.4,6,2,3.5,10
+EMP201022,26,Female,Operations,Delhi,Bachelor,Contract,4,66111.0,8.7,2.6,3,9.4,4,4,8.1,3
+EMP201023,44,Female,Operations,Bengaluru,Master,Contract,17,44374.0,7.4,4.7,24,5.7,12,4,9.7,2
+EMP201024,38,Female,HR,Ahmedabad,Bachelor,Part-time,18,41638.0,8.0,2.9,6,14.7,15,5,2.5,7
+EMP201025,27,Male,Marketing,Rajkot,Bachelor,Full-time,7,64067.0,8.4,3.9,25,29.8,12,2,13.2,6
+EMP201026,56,Male,Operations,Vadodara,Diploma,Contract,30,33920.0,8.9,3.5,22,5.1,9,3,6.0,9
+EMP201027,37,Female,Sales,Pune,Bachelor,Part-time,11,59574.0,8.4,4.1,4,9.0,14,5,6.0,10
+EMP201028,41,Female,Customer Support,Bengaluru,Bachelor,Full-time,12,69194.0,7.7,4.4,17,6.9,3,1,6.2,4
+EMP201029,22,Female,Sales,Vadodara,Bachelor,Part-time,0,71124.0,8.2,3.1,7,14.2,15,5,12.7,3
+EMP201030,48,Male,Accounting,Pune,High School,Full-time,26,36391.0,7.8,3.0,17,0.5,5,2,6.0,9
+EMP201031,55,Male,HR,Vadodara,Bachelor,Full-time,23,65196.0,8.5,2.5,19,11.1,1,4,3.0,6
+EMP201032,23,Female,Operations,Bengaluru,Diploma,Full-time,0,72508.0,6.3,2.7,21,8.1,9,4,3.1,1
+EMP201033,29,Male,Sales,Mumbai,Bachelor,Part-time,1,60452.0,9.5,2.9,10,7.6,3,5,5.4,9
+EMP201034,54,Male,Accounting,Vadodara,Bachelor,Full-time,29,34706.0,8.2,4.0,13,17.8,0,3,7.7,6
+EMP201035,40,Female,Customer Support,Delhi,Bachelor,Full-time,12,78498.0,9.8,3.7,16,6.3,0,5,2.4,4
+EMP201036,47,Male,Design,Surat,Master,Full-time,21,76696.0,6.6,2.3,7,5.2,11,2,11.7,4
+EMP201037,46,Female,Marketing,Vadodara,Master,Full-time,25,54194.0,9.5,2.6,7,3.6,9,2,4.6,5
+EMP201038,26,Male,Sales,Mumbai,Bachelor,Full-time,2,55610.0,8.4,3.8,16,35.5,13,1,9.4,6
+EMP201039,50,Male,Accounting,Pune,Bachelor,Full-time,17,38991.0,8.8,4.3,1,3.4,3,3,12.3,6
+EMP201040,42,Female,Sales,Vadodara,Bachelor,Full-time,20,38984.0,10.0,3.0,20,10.2,2,5,15.1,1
+EMP201041,34,Male,Operations,Mumbai,High School,Full-time,6,78516.0,5.6,3.9,7,16.1,4,2,2.4,2
+EMP201042,38,Male,HR,Ahmedabad,Master,Full-time,5,52298.0,6.3,2.8,23,14.8,6,5,18.7,6
+EMP201043,27,Male,IT,Bengaluru,Bachelor,Full-time,2,48040.0,8.8,4.2,15,7.7,14,5,2.9,4
+EMP201044,60,Female,HR,Mumbai,Bachelor,Part-time,38,75685.0,8.0,4.0,19,8.3,11,0,2.4,2
+EMP201045,57,Female,Accounting,Rajkot,Bachelor,Part-time,26,72938.0,9.3,4.2,21,20.1,8,0,17.2,6
+EMP201046,38,Male,HR,Delhi,Bachelor,Full-time,18,48472.0,8.4,2.7,24,8.1,6,0,1.8,7
+EMP201047,57,Male,Accounting,Surat,Diploma,Full-time,26,70144.0,9.1,3.8,5,5.6,6,4,11.4,1
+EMP201048,32,Male,IT,Bengaluru,Master,Part-time,4,80387.0,7.5,3.0,25,7.1,14,5,17.0,3
+EMP201049,30,Male,Customer Support,Surat,Bachelor,Full-time,1,50904.0,7.7,4.1,7,8.6,12,4,2.3,1
+EMP201050,42,Female,Design,Vadodara,High School,Full-time,15,35365.0,7.6,3.4,1,5.1,0,2,1.9,3
+EMP201051,59,Male,IT,Mumbai,Bachelor,Full-time,38,108143.0,8.0,3.6,11,6.2,12,5,9.7,4
+EMP201052,53,Male,Marketing,Vadodara,Diploma,Full-time,21,65543.0,9.9,2.3,17,5.4,8,2,15.9,5
+EMP201053,47,Female,Accounting,Surat,Bachelor,Full-time,13,42809.0,8.9,3.2,25,5.4,14,0,26.7,1
+EMP201054,21,Male,Operations,Surat,Bachelor,Full-time,0,59878.0,9.0,4.1,10,14.3,11,3,11.0,8
+EMP201055,34,Female,Operations,Vadodara,Bachelor,Contract,1,24742.0,9.0,2.3,11,25.4,14,5,12.6,2
+EMP201056,30,Female,HR,Rajkot,Bachelor,Contract,0,18000.0,9.4,2.4,19,11.8,3,2,6.2,7
+EMP201057,58,Male,Accounting,Pune,Diploma,Full-time,34,78722.0,8.2,4.5,2,3.7,15,1,15.2,9
+EMP201058,49,Female,HR,Surat,High School,Full-time,16,59454.0,9.7,2.7,25,11.4,2,4,11.4,6
+EMP201059,21,Female,Accounting,Bengaluru,Diploma,Full-time,0,5000.0,7.9,3.4,23,7.6,13,3,2.7,4
+EMP201060,23,Male,HR,Vadodara,Bachelor,Contract,0,73669.0,8.7,3.7,6,15.6,12,2,9.7,2
+EMP201061,25,Male,HR,Bengaluru,Master,Full-time,0,58505.0,8.6,3.1,10,9.5,7,5,1.7,9
+EMP201062,57,Female,Design,Rajkot,Bachelor,Full-time,31,53826.0,8.9,2.6,23,4.5,0,3,1.9,2
+EMP201063,48,Female,Accounting,Rajkot,Master,Full-time,27,56221.0,8.4,1.7,5,23.9,5,5,1.6,9
+EMP201064,45,Male,Operations,Mumbai,Diploma,Full-time,19,57815.0,7.3,3.6,17,3.7,3,5,4.2,5
+EMP201065,37,Male,Operations,Delhi,Bachelor,Full-time,11,76008.0,7.8,2.9,11,9.9,12,2,5.9,9
+EMP201066,39,Female,IT,Delhi,Master,Full-time,5,49514.0,8.9,3.4,25,12.9,8,1,10.0,4
+EMP201067,24,Male,Operations,Surat,Bachelor,Full-time,1,67831.0,9.3,3.5,10,4.9,15,5,4.9,6
+EMP201068,57,Male,Marketing,Delhi,Master,Full-time,28,44861.0,9.9,2.4,21,10.1,14,2,3.4,6
+EMP201069,48,Male,HR,Pune,Master,Full-time,22,57308.0,7.8,3.2,6,14.1,15,3,11.8,5
+EMP201070,48,Male,Operations,Vadodara,Master,Full-time,19,51808.0,7.1,3.4,18,5.5,8,1,14.7,2
+EMP201071,42,Female,Accounting,Pune,Bachelor,Contract,11,53379.0,7.8,3.9,15,14.8,8,4,11.6,9
+EMP201072,22,Male,Operations,Mumbai,Bachelor,Full-time,0,24698.0,6.4,4.6,16,11.1,2,0,14.6,2
+EMP201073,27,Male,IT,Mumbai,Diploma,Part-time,5,68521.0,7.6,5.0,10,1.9,2,3,11.5,3
+EMP201074,34,Male,Accounting,Rajkot,Diploma,Full-time,7,73292.0,9.6,2.4,13,18.0,7,3,0.7,8
+EMP201075,26,Female,IT,Vadodara,Diploma,Full-time,0,58674.0,9.7,3.1,18,10.5,14,0,0.5,3
+EMP201076,51,Female,Sales,Mumbai,Diploma,Full-time,27,29677.0,10.0,3.0,2,13.9,7,3,30.6,4
+EMP201077,52,Female,Operations,Surat,Bachelor,Full-time,18,18696.0,9.2,4.0,5,11.3,15,2,6.3,3
+EMP201078,48,Female,IT,Ahmedabad,Master,Full-time,23,42789.0,9.2,2.3,0,2.9,11,5,24.5,10
+EMP201079,60,Female,Accounting,Mumbai,Bachelor,Full-time,34,51481.0,9.5,2.4,18,17.2,14,2,0.8,10
+EMP201080,21,Female,Customer Support,Mumbai,Bachelor,Full-time,0,39710.0,8.8,4.3,19,18.4,0,3,3.7,5
+EMP201081,29,Female,Sales,Delhi,Master,Full-time,9,62057.0,8.9,2.7,8,0.8,0,3,8.1,2
+EMP201082,42,Female,Operations,Mumbai,Bachelor,Contract,21,73854.0,6.3,2.8,10,8.9,6,1,15.8,6
+EMP201083,26,Female,HR,Delhi,Bachelor,Part-time,0,61475.0,9.2,2.8,25,0.6,7,5,6.1,5
+EMP201084,21,Male,Customer Support,Ahmedabad,Master,Full-time,0,36764.0,7.5,2.5,19,6.0,0,5,6.1,2
+EMP201085,29,Male,Accounting,Delhi,Diploma,Full-time,7,57569.0,10.3,3.3,18,7.1,13,2,4.6,9
+EMP201086,39,Male,Operations,Pune,Master,Full-time,12,69785.0,6.9,4.0,21,9.4,1,0,6.7,10
+EMP201087,43,Female,Marketing,Ahmedabad,Bachelor,Full-time,19,26817.0,8.3,3.2,5,25.5,1,2,7.5,10
+EMP201088,31,Female,Marketing,Ahmedabad,Bachelor,Full-time,10,39233.0,8.3,3.5,12,3.2,9,2,14.3,7
+EMP201089,41,Female,Marketing,Ahmedabad,Master,Full-time,13,72614.0,6.8,2.6,21,0.5,3,4,16.0,8
+EMP201090,53,Male,Marketing,Delhi,Master,Full-time,25,55294.0,7.1,4.0,20,3.1,14,4,3.1,2
+EMP201091,22,Male,Design,Rajkot,Master,Part-time,1,44261.0,9.7,2.7,9,17.9,0,1,1.9,4
+EMP201092,33,Other,Accounting,Delhi,Bachelor,Full-time,4,37214.0,7.9,3.3,2,5.2,2,3,3.2,10
+EMP201093,32,Male,Customer Support,Delhi,Bachelor,Full-time,2,49147.0,7.6,5.0,21,22.8,2,1,4.9,10
+EMP201094,45,Female,HR,Ahmedabad,Bachelor,Full-time,24,54997.0,9.1,1.8,18,1.6,0,5,18.9,9
+EMP201095,49,Male,Customer Support,Pune,Bachelor,Full-time,20,62828.0,7.9,4.1,6,15.9,10,3,3.0,7
+EMP201096,53,Female,Operations,Pune,Master,Full-time,33,73679.0,8.4,3.4,14,14.0,14,0,4.9,1
+EMP201097,24,Male,IT,Bengaluru,High School,Part-time,0,59581.0,9.2,3.3,2,8.0,2,1,19.8,3
+EMP201098,40,Female,HR,Ahmedabad,Bachelor,Full-time,12,23363.0,9.4,5.0,17,13.1,11,5,7.4,2
+EMP201099,31,Male,Design,Ahmedabad,Diploma,Full-time,5,75604.0,10.4,3.8,8,17.5,7,3,4.1,8
+EMP201100,38,Female,Operations,Bengaluru,Bachelor,Full-time,8,54648.0,8.2,3.0,14,6.1,13,4,19.8,2
+EMP201101,49,Female,Customer Support,Pune,Bachelor,Full-time,15,55049.0,9.0,2.3,20,11.9,0,1,14.8,10
+EMP201102,29,Female,Design,Bengaluru,Bachelor,Full-time,0,61399.0,8.4,3.7,7,26.6,0,5,10.2,9
+EMP201103,44,Female,Design,Mumbai,Bachelor,Full-time,12,57505.0,9.2,4.0,15,24.9,15,0,3.2,10
+EMP201104,21,Female,Customer Support,Mumbai,Bachelor,Full-time,0,59115.0,9.4,2.0,11,15.5,11,0,7.8,10
+EMP201105,25,Female,Operations,Bengaluru,Master,Contract,1,36212.0,10.5,2.9,17,8.5,8,2,1.4,6
+EMP201106,25,Female,Operations,Ahmedabad,Master,Part-time,0,56814.0,7.5,2.5,0,2.1,15,5,4.3,10
+EMP201107,40,Female,Operations,Vadodara,Master,Full-time,17,57451.0,9.8,3.3,4,5.5,8,5,14.0,1
+EMP201108,26,Female,Operations,Bengaluru,Bachelor,Full-time,4,35789.0,7.7,2.7,0,3.5,4,5,6.6,7
+EMP201109,53,Male,IT,Bengaluru,Bachelor,Full-time,28,57034.0,9.8,2.9,7,2.9,2,1,11.3,10
+EMP201110,44,Female,Operations,Rajkot,Master,Full-time,18,50375.0,7.8,3.5,2,12.9,15,2,1.6,9
+EMP201111,25,Female,Operations,Surat,Bachelor,Part-time,0,46970.0,8.7,3.5,7,13.9,10,0,1.5,6
+EMP201112,26,Female,Sales,Surat,High School,Full-time,0,51425.0,9.0,3.2,11,13.7,3,2,7.1,6
+EMP201113,52,Male,Customer Support,Vadodara,Bachelor,Full-time,26,56347.0,8.5,2.6,22,5.9,9,1,16.7,3
+EMP201114,60,Male,Accounting,Ahmedabad,Master,Contract,32,55002.0,9.6,3.4,5,9.4,13,5,2.2,8
+EMP201115,23,Female,Sales,Vadodara,Master,Full-time,0,39188.0,8.1,2.2,1,16.7,5,0,8.4,1
+EMP201116,23,Male,IT,Mumbai,Bachelor,Full-time,0,63887.0,8.0,2.8,18,11.0,12,5,5.1,3
+EMP201117,43,Male,Accounting,Bengaluru,Bachelor,Full-time,14,45808.0,7.0,3.8,17,5.1,2,3,12.2,8
+EMP201118,54,Male,Customer Support,Rajkot,Diploma,Full-time,26,79168.0,8.0,3.7,3,7.6,3,5,5.6,7
+EMP201119,59,Male,Sales,Vadodara,Bachelor,Full-time,30,44211.0,9.6,2.9,8,13.3,12,1,2.7,2
+EMP201120,31,Female,Accounting,Surat,Bachelor,Full-time,1,46823.0,8.2,3.5,25,4.9,3,4,2.0,2
+EMP201121,25,Male,Customer Support,Surat,Master,Full-time,5,62806.0,6.4,3.6,19,9.2,8,4,3.2,3
+EMP201122,29,Female,HR,Rajkot,High School,Part-time,7,45099.0,9.1,3.8,9,18.3,1,0,1.0,3
+EMP201123,54,Female,Accounting,Rajkot,Diploma,Full-time,29,39261.0,8.8,3.4,7,14.6,8,0,12.9,10
+EMP201124,39,Female,Sales,Pune,High School,Contract,9,44060.0,8.4,2.9,2,9.3,0,4,6.8,1
+EMP201125,49,Female,Marketing,Mumbai,Diploma,Full-time,23,60173.0,8.6,3.4,21,8.9,0,5,5.0,8
+EMP201126,56,Male,Design,Mumbai,Bachelor,Full-time,25,53151.0,8.0,3.7,2,20.8,3,5,11.2,4
+EMP201127,39,Male,IT,Vadodara,Bachelor,Part-time,7,81366.0,8.3,4.3,5,8.7,2,1,8.6,7
+EMP201128,22,Female,Operations,Delhi,PhD,Full-time,0,72393.0,9.9,3.3,4,6.0,5,3,4.6,9
+EMP201129,56,Female,Accounting,Surat,Diploma,Full-time,36,69734.0,8.6,4.9,9,6.5,10,0,7.6,8
+EMP201130,36,Male,Accounting,Pune,Diploma,Full-time,10,42871.0,8.6,2.6,19,2.3,11,0,2.7,3
+EMP201131,41,Male,IT,Pune,Bachelor,Full-time,15,18000.0,8.1,3.4,0,8.7,13,5,13.7,10
+EMP201132,24,Female,Design,Delhi,High School,Full-time,4,77034.0,8.4,3.4,5,18.7,9,3,6.4,8
+EMP201133,56,Male,Operations,Surat,High School,Full-time,35,69608.0,7.9,3.4,16,4.2,9,3,0.8,7
+EMP201134,38,Female,Accounting,Mumbai,Bachelor,Contract,11,50335.0,9.4,3.8,14,8.8,7,0,8.4,5
+EMP201135,49,Female,Marketing,Ahmedabad,PhD,Full-time,18,42355.0,9.7,2.4,4,14.8,4,1,8.7,5
+EMP201136,59,Female,HR,Bengaluru,Diploma,Full-time,29,66033.0,7.4,2.4,17,5.5,10,4,8.1,10
+EMP201137,42,Female,IT,Mumbai,Bachelor,Full-time,15,89919.0,9.3,3.0,12,6.2,8,2,0.9,10
+EMP201138,42,Female,Design,Delhi,Diploma,Part-time,11,95437.0,8.1,2.8,5,2.7,12,1,2.7,8
+EMP201139,28,Male,Operations,Bengaluru,Bachelor,Full-time,1,37784.0,8.4,3.6,16,0.7,11,0,5.2,9
+EMP201140,58,Male,HR,Ahmedabad,Bachelor,Part-time,34,37808.0,9.7,3.0,10,11.6,10,4,13.3,9
+EMP201141,28,Female,Accounting,Delhi,High School,Full-time,0,76673.0,8.0,3.2,10,16.6,8,0,9.8,8
+EMP201142,26,Female,Marketing,Mumbai,Diploma,Full-time,0,71279.0,8.7,4.2,11,13.8,5,2,7.3,9
+EMP201143,23,Female,Design,Ahmedabad,Master,Full-time,0,57574.0,8.2,4.6,6,9.7,5,3,7.1,6
+EMP201144,26,Female,HR,Rajkot,Diploma,Full-time,0,74378.0,8.9,2.5,3,4.7,13,1,5.9,10
+EMP201145,27,Male,Marketing,Bengaluru,Bachelor,Full-time,0,24050.0,8.3,3.5,25,7.3,11,0,13.5,8
+EMP201146,33,Male,Customer Support,Rajkot,PhD,Full-time,6,38560.0,8.6,3.7,12,5.1,10,0,5.3,2
+EMP201147,25,Female,HR,Pune,High School,Full-time,4,72615.0,7.2,2.8,17,7.9,8,5,10.9,2
+EMP201148,35,Male,Marketing,Rajkot,Bachelor,Full-time,6,79488.0,8.5,3.2,1,7.2,12,3,16.0,1
+EMP201149,54,Male,Accounting,Rajkot,Bachelor,Full-time,20,43644.0,9.1,3.5,11,8.4,9,0,13.3,2
+EMP201150,54,Female,IT,Pune,Diploma,Full-time,29,51379.0,8.4,3.3,6,9.6,11,1,4.9,4
+EMP201151,59,Male,Design,Pune,Master,Full-time,27,38368.0,8.3,2.2,16,6.9,5,0,14.3,3
+EMP201152,58,Female,Design,Mumbai,Diploma,Full-time,35,45155.0,9.9,4.6,1,24.5,11,5,4.9,4
+EMP201153,51,Male,Design,Pune,Master,Full-time,22,50760.0,8.9,3.2,1,16.9,2,5,1.2,7
+EMP201154,51,Female,Accounting,Delhi,Master,Part-time,28,50471.0,8.5,3.1,14,18.7,4,1,1.6,5
+EMP201155,60,Female,Customer Support,Rajkot,Bachelor,Contract,26,28603.0,7.8,3.7,0,16.3,15,5,8.9,9
+EMP201156,40,Female,IT,Vadodara,High School,Full-time,16,52047.0,7.5,2.6,25,7.6,5,2,7.4,10
+EMP201157,34,Male,Customer Support,Rajkot,Bachelor,Full-time,4,55698.0,7.4,2.4,10,4.6,0,4,16.6,9
+EMP201158,44,Female,Accounting,Surat,PhD,Full-time,12,55054.0,6.7,4.1,15,21.1,1,1,8.1,8
+EMP201159,26,Male,Customer Support,Rajkot,Master,Full-time,6,60394.0,8.2,3.6,4,5.7,11,3,7.9,6
+EMP201160,50,Female,Operations,Vadodara,Diploma,Part-time,26,85736.0,7.4,3.5,15,9.1,3,2,11.7,2
+EMP201161,53,Female,IT,Delhi,Bachelor,Full-time,19,32702.0,7.7,3.9,4,2.2,2,4,3.4,5
+EMP201162,45,Female,IT,Ahmedabad,Bachelor,Contract,25,29961.0,9.7,3.2,25,6.9,6,0,4.3,8
+EMP201163,45,Male,Sales,Bengaluru,Diploma,Full-time,18,51442.0,8.3,2.7,16,15.6,1,5,4.3,7
+EMP201164,23,Female,Marketing,Rajkot,Bachelor,Full-time,0,64472.0,8.9,3.5,8,21.0,9,3,13.7,1
+EMP201165,48,Female,Design,Ahmedabad,Bachelor,Contract,21,75007.0,8.9,1.6,4,9.6,3,1,3.9,10
+EMP201166,38,Female,Design,Ahmedabad,Diploma,Full-time,11,56636.0,6.8,1.7,20,4.8,15,3,2.0,9
+EMP201167,43,Male,Customer Support,Bengaluru,Bachelor,Full-time,20,80453.0,9.0,3.8,13,16.1,4,5,5.8,2
+EMP201168,47,Female,Accounting,Delhi,Master,Full-time,26,35801.0,7.7,2.8,23,9.0,5,0,6.2,4
+EMP201169,37,Male,Sales,Surat,PhD,Full-time,4,47003.0,7.8,2.7,8,10.5,3,0,4.3,7
+EMP201170,50,Male,Sales,Rajkot,Bachelor,Part-time,28,48377.0,0.5,3.4,4,8.2,15,1,6.8,2
+EMP201171,27,Female,Marketing,Rajkot,Diploma,Contract,6,30091.0,7.1,3.7,9,14.0,3,1,5.3,10
+EMP201172,49,Male,Accounting,Rajkot,Diploma,Full-time,28,69693.0,8.4,4.1,24,6.9,15,0,2.0,9
+EMP201173,43,Male,Customer Support,Surat,Bachelor,Full-time,23,66000.0,8.6,3.1,14,12.8,9,3,11.9,8
+EMP201174,22,Male,Accounting,Surat,Bachelor,Full-time,0,49957.0,8.2,3.0,21,3.3,7,4,2.8,4
+EMP201175,35,Female,IT,Delhi,Master,Full-time,12,43839.0,6.7,3.9,11,33.2,12,5,6.2,4
+EMP201176,31,Female,HR,Pune,Diploma,Full-time,0,50133.0,7.7,3.3,4,4.6,9,1,1.2,2
+EMP201177,50,Male,IT,Pune,PhD,Full-time,26,44085.0,8.6,3.8,16,2.0,11,3,26.2,3
+EMP201178,32,Male,Accounting,Bengaluru,High School,Part-time,0,97243.0,8.4,4.3,3,21.5,0,3,5.1,4
+EMP201179,25,Female,Customer Support,Vadodara,Diploma,Full-time,1,24338.0,9.8,3.2,24,10.5,4,2,15.6,8
+EMP201180,34,Female,IT,Delhi,Bachelor,Full-time,11,39141.0,10.1,5.0,12,39.9,11,4,7.5,5
+EMP201181,45,Male,Sales,Vadodara,Bachelor,Full-time,17,68430.0,6.2,4.1,25,11.4,4,0,2.5,7
+EMP201182,32,Female,Customer Support,Rajkot,Bachelor,Full-time,6,47486.0,9.4,2.6,10,4.9,8,0,4.7,5
+EMP201183,35,Female,Operations,Delhi,Bachelor,Full-time,4,56909.0,11.0,3.4,14,18.1,2,3,4.3,3
+EMP201184,53,Male,HR,Ahmedabad,Bachelor,Full-time,27,63443.0,9.0,3.2,0,5.6,2,4,11.5,7
+EMP201185,33,Female,Design,Rajkot,High School,Part-time,13,61629.0,9.2,3.4,0,18.9,12,1,4.6,8
+EMP201186,27,Female,Operations,Vadodara,High School,Full-time,1,33651.0,10.3,4.7,24,12.5,6,4,4.9,1
+EMP201187,27,Female,Operations,Delhi,Bachelor,Part-time,6,21878.0,7.1,3.2,9,7.2,3,3,5.5,10
+EMP201188,41,Male,Customer Support,Mumbai,Bachelor,Full-time,7,43828.0,7.6,3.6,23,8.3,8,1,4.1,5
+EMP201189,27,Female,HR,Vadodara,Bachelor,Full-time,0,33866.0,11.3,4.2,8,17.8,13,1,6.1,6
+EMP201190,37,Male,Accounting,Mumbai,Bachelor,Full-time,14,42952.0,8.0,3.0,0,4.1,12,0,3.8,6
+EMP201191,39,Male,Accounting,Pune,Bachelor,Full-time,10,70513.0,8.4,3.3,23,12.2,8,5,13.7,5
+EMP201192,23,Male,Marketing,Ahmedabad,Bachelor,Full-time,0,49612.0,10.8,1.8,11,17.4,7,2,14.7,7
+EMP201193,48,Female,Operations,Pune,Bachelor,Full-time,24,34492.0,9.1,3.7,16,1.5,3,1,2.8,8
+EMP201194,40,Female,Marketing,Ahmedabad,Diploma,Full-time,10,56819.0,10.0,3.1,8,3.3,15,3,6.7,8
+EMP201195,37,Male,Accounting,Pune,Bachelor,Part-time,6,74294.0,7.8,3.8,11,4.9,1,5,13.6,7
+EMP201196,26,Female,Marketing,Vadodara,Bachelor,Part-time,0,48549.0,7.9,3.4,10,7.3,4,1,15.5,5
+EMP201197,27,Female,Sales,Bengaluru,Master,Full-time,6,68280.0,6.1,2.6,11,13.7,2,3,1.1,6
+EMP201198,38,Female,Operations,Delhi,Bachelor,Full-time,17,39049.0,8.9,3.0,24,12.4,13,0,11.5,9
+EMP201199,50,Male,Customer Support,Pune,Bachelor,Full-time,26,76433.0,7.4,3.8,23,4.7,11,1,1.2,7
+EMP201200,25,Male,HR,Surat,Bachelor,Contract,0,34527.0,9.3,3.1,6,8.8,1,4,3.1,8
+EMP201201,37,Female,HR,Ahmedabad,Diploma,Full-time,4,34444.0,8.4,3.4,13,4.5,10,5,8.4,8
+EMP201202,25,Male,IT,Pune,Diploma,Full-time,4,66028.0,8.1,3.1,0,3.3,9,2,4.1,3
+EMP201203,23,Male,Operations,Mumbai,Diploma,Full-time,0,62262.0,8.9,4.0,3,4.6,6,2,4.1,4
+EMP201204,52,Female,Customer Support,Surat,Bachelor,Full-time,32,52246.0,9.3,4.0,21,3.0,2,2,15.5,7
+EMP201205,59,Female,Marketing,Vadodara,Bachelor,Full-time,29,56485.0,9.2,2.8,0,11.5,4,5,12.9,7
+EMP201206,35,Male,IT,Surat,Bachelor,Full-time,4,44010.0,7.3,3.3,0,3.9,9,4,8.3,6
+EMP201207,57,Female,Operations,Vadodara,Master,Full-time,33,18000.0,6.7,3.4,22,15.1,4,4,2.9,10
+EMP201208,49,Female,Sales,Delhi,Master,Full-time,23,59901.0,10.8,3.1,7,10.5,0,4,5.4,5
+EMP201209,29,Male,Design,Ahmedabad,Master,Contract,0,18000.0,8.0,4.0,2,9.3,5,1,10.7,3
+EMP201210,48,Female,Customer Support,Vadodara,Bachelor,Full-time,20,43902.0,8.8,3.8,1,10.6,13,2,9.6,2
+EMP201211,56,Female,HR,Mumbai,PhD,Full-time,25,41803.0,7.7,3.6,1,5.6,14,3,11.1,5
+EMP201212,33,Female,Design,Bengaluru,Master,Full-time,13,30038.0,9.1,3.3,15,7.8,3,5,14.1,1
+EMP201213,51,Male,IT,Pune,Master,Full-time,31,69067.0,6.7,4.7,17,8.3,15,1,23.9,1
+EMP201214,59,Female,HR,Pune,High School,Full-time,34,81906.0,9.0,3.8,24,1.6,5,2,18.9,10
+EMP201215,58,Female,Operations,Surat,Master,Full-time,37,56206.0,5.9,3.6,20,34.6,9,4,5.8,2
+EMP201216,51,Female,Sales,Rajkot,Bachelor,Full-time,24,69260.0,9.0,3.0,3,1.3,10,4,5.5,5
+EMP201217,47,Male,HR,Ahmedabad,Bachelor,Full-time,16,44138.0,8.4,2.6,25,3.0,5,4,10.3,10
+EMP201218,30,Male,Marketing,Pune,Bachelor,Full-time,0,28254.0,8.9,4.0,10,8.8,8,5,7.9,7
+EMP201219,45,Female,IT,Surat,Master,Full-time,18,46556.0,8.5,4.0,5,2.2,15,5,11.6,8
+EMP201220,48,Male,IT,Bengaluru,Master,Full-time,18,77417.0,9.8,2.8,3,16.2,10,3,18.0,3
+EMP201221,42,Male,Sales,Surat,Diploma,Contract,10,44439.0,8.3,3.4,4,5.8,15,0,1.6,1
+EMP201222,39,Female,Design,Rajkot,Bachelor,Full-time,17,53844.0,9.5,3.1,13,21.3,8,5,2.1,2
+EMP201223,28,Male,Accounting,Vadodara,Bachelor,Full-time,6,47672.0,7.1,4.4,23,7.9,9,0,7.5,10
+EMP201224,58,Other,Operations,Rajkot,Diploma,Full-time,24,42782.0,5.7,3.5,8,13.8,5,4,1.3,6
+EMP201225,29,Female,Operations,Rajkot,Bachelor,Full-time,7,45427.0,9.3,3.9,12,7.8,0,1,1.0,1
+EMP201226,42,Male,Operations,Surat,Master,Full-time,10,42147.0,9.7,2.0,15,29.9,6,5,12.5,3
+EMP201227,49,Female,Customer Support,Vadodara,Bachelor,Full-time,19,46028.0,7.9,3.1,2,3.3,5,2,12.1,8
+EMP201228,37,Female,Design,Rajkot,Bachelor,Full-time,8,49105.0,8.5,2.1,1,9.7,5,1,3.8,6
+EMP201229,46,Female,Sales,Rajkot,Diploma,Contract,12,44981.0,8.0,4.2,12,2.5,3,1,3.0,10
+EMP201230,47,Male,IT,Ahmedabad,Bachelor,Full-time,14,27235.0,10.2,3.0,15,1.6,12,5,17.7,9
+EMP201231,29,Female,Customer Support,Pune,Diploma,Contract,4,57957.0,6.7,3.8,17,3.6,0,5,12.3,10
+EMP201232,37,Female,Marketing,Rajkot,Master,Contract,6,78037.0,9.5,3.0,7,1.9,7,2,15.4,9
+EMP201233,57,Male,Sales,Mumbai,Master,Full-time,23,57378.0,7.9,3.5,10,32.2,0,2,9.4,8
+EMP201234,32,Male,Customer Support,Mumbai,Bachelor,Full-time,1,64374.0,10.6,3.6,10,16.8,11,3,8.8,4
+EMP201235,54,Female,HR,Ahmedabad,Bachelor,Full-time,27,48959.0,9.1,2.9,22,8.1,4,2,5.8,10
+EMP201236,59,Female,Accounting,Delhi,Bachelor,Full-time,31,47747.0,8.4,3.1,9,3.8,9,1,15.2,7
+EMP201237,42,Female,Customer Support,Pune,Bachelor,Part-time,15,51598.0,9.2,2.0,6,9.7,6,2,7.7,3
+EMP201238,24,Female,HR,Surat,Bachelor,Full-time,0,65871.0,8.6,3.7,9,3.2,6,3,3.4,8
+EMP201239,60,Male,Design,Surat,Master,Full-time,40,38943.0,7.3,3.1,14,11.7,4,0,3.6,7
+EMP201240,46,Male,IT,Delhi,Diploma,Full-time,13,53600.0,8.0,3.6,18,1.5,4,3,3.9,4
+EMP201241,59,Male,Customer Support,Pune,Bachelor,Full-time,26,59306.0,9.2,3.5,5,7.2,0,2,8.0,7
+EMP201242,49,Female,Marketing,Bengaluru,Master,Full-time,19,75801.0,8.7,3.1,22,4.4,10,0,5.7,7
+EMP201243,47,Male,Design,Ahmedabad,Bachelor,Full-time,15,67639.0,9.1,3.6,6,6.4,4,1,3.0,3
+EMP201244,24,Male,HR,Pune,Diploma,Full-time,0,55712.0,9.5,3.0,25,14.6,13,5,1.3,1
+EMP201245,28,Male,Operations,Pune,Diploma,Full-time,1,51093.0,6.9,4.4,25,10.4,15,3,5.1,4
+EMP201246,33,Male,Marketing,Delhi,Master,Full-time,2,29089.0,8.5,1.6,15,3.7,14,1,8.4,1
+EMP201247,52,Female,Operations,Pune,Master,Full-time,30,46054.0,9.1,2.4,4,14.2,0,5,9.0,10
+EMP201248,31,Male,IT,Pune,High School,Full-time,3,18000.0,8.4,4.4,24,4.2,6,2,9.0,7
+EMP201249,57,Male,HR,Surat,Bachelor,Full-time,35,26529.0,6.3,3.4,18,27.5,4,5,3.2,2
+EMP201250,60,Male,Marketing,Delhi,Bachelor,Full-time,30,33792.0,9.1,3.1,22,5.9,8,2,11.2,10
+EMP201251,59,Female,HR,Rajkot,Diploma,Full-time,39,18759.0,8.6,3.8,14,4.1,7,1,7.2,9
+EMP201252,54,Female,IT,Rajkot,PhD,Full-time,32,61635.0,6.4,2.5,13,1.5,12,5,5.4,7
+EMP201253,58,Male,HR,Rajkot,Bachelor,Full-time,36,46244.0,7.6,2.5,25,15.5,1,4,6.1,10
+EMP201254,42,Male,Operations,Ahmedabad,Master,Full-time,12,58332.0,9.2,2.9,8,31.1,8,3,8.0,6
+EMP201255,52,Male,Accounting,Vadodara,Diploma,Full-time,25,68493.0,7.6,3.5,13,5.8,2,1,3.6,8
+EMP201256,35,Female,Design,Delhi,Bachelor,Full-time,15,53551.0,10.4,3.0,0,15.0,2,0,18.0,7
+EMP201257,40,Male,Sales,Vadodara,Bachelor,Contract,6,55833.0,7.0,3.7,4,22.1,1,5,12.5,1
+EMP201258,46,Male,HR,Bengaluru,Bachelor,Full-time,12,72840.0,10.3,3.0,14,6.4,15,4,14.4,7
+EMP201259,41,Female,HR,Vadodara,Bachelor,Full-time,17,53923.0,9.7,3.3,8,4.3,4,3,5.3,8
+EMP201260,50,Male,Sales,Pune,Bachelor,Full-time,25,52463.0,9.4,3.2,24,9.2,11,4,8.6,9
+EMP201261,57,Male,Accounting,Pune,Bachelor,Part-time,25,53433.0,7.2,2.8,6,15.9,9,5,9.6,7
+EMP201262,28,Female,Customer Support,Rajkot,Bachelor,Contract,2,44108.0,8.3,3.0,7,4.4,5,5,16.0,5
+EMP201263,30,Male,Customer Support,Delhi,Bachelor,Contract,9,23983.0,8.2,2.9,1,13.3,5,3,4.4,5
+EMP201264,39,Male,Design,Ahmedabad,Master,Full-time,18,57775.0,7.6,3.5,21,24.6,13,0,8.2,7
+EMP201265,35,Male,IT,Mumbai,Bachelor,Contract,11,78608.0,12.0,4.6,13,0.7,6,2,4.1,5
+EMP201266,31,Female,Sales,Ahmedabad,Diploma,Full-time,1,38397.0,8.9,2.8,19,18.0,5,1,5.5,10
+EMP201267,55,Female,IT,Vadodara,Master,Full-time,21,84929.0,9.7,4.0,16,5.6,8,2,6.7,4
+EMP201268,55,Male,Design,Pune,Bachelor,Full-time,35,35975.0,8.3,3.2,6,20.6,2,4,9.5,2
+EMP201269,38,Other,Sales,Vadodara,Bachelor,Full-time,18,49736.0,8.0,3.9,0,1.9,14,1,5.3,3
+EMP201270,55,Female,Customer Support,Delhi,Diploma,Full-time,33,54768.0,7.6,3.5,2,9.1,12,3,3.3,6
+EMP201271,49,Female,IT,Ahmedabad,Master,Full-time,23,39231.0,9.8,3.0,24,12.4,12,3,15.8,4
+EMP201272,52,Female,HR,Pune,High School,Full-time,25,78203.0,7.9,4.3,25,7.3,7,4,5.5,8
+EMP201273,27,Male,Accounting,Mumbai,Diploma,Full-time,0,68971.0,9.5,3.8,5,6.2,2,5,0.8,3
+EMP201274,43,Male,Sales,Delhi,Bachelor,Full-time,13,46054.0,6.9,4.0,4,11.4,13,3,3.3,4
+EMP201275,44,Female,Accounting,Ahmedabad,Diploma,Full-time,18,45709.0,9.2,3.6,17,16.5,1,5,10.2,3
+EMP201276,29,Male,HR,Pune,Bachelor,Full-time,3,53956.0,7.8,3.0,2,11.5,3,0,15.2,2
+EMP201277,49,Male,Design,Delhi,Bachelor,Full-time,18,76089.0,10.9,3.9,19,9.3,13,1,6.3,4
+EMP201278,21,Female,Operations,Rajkot,Diploma,Part-time,0,59985.0,9.1,3.6,17,3.3,3,4,6.2,6
+EMP201279,23,Male,HR,Ahmedabad,Diploma,Full-time,0,46970.0,9.1,3.1,20,11.2,11,1,7.4,4
+EMP201280,51,Male,Customer Support,Ahmedabad,Bachelor,Contract,30,38450.0,10.6,2.6,5,4.7,10,1,13.9,5
+EMP201281,32,Other,Accounting,Vadodara,Bachelor,Full-time,6,34883.0,7.6,3.0,22,0.0,4,2,10.3,9
+EMP201282,42,Female,Marketing,Surat,Bachelor,Part-time,16,42680.0,5.9,4.8,25,8.3,7,4,2.5,1
+EMP201283,42,Female,Sales,Bengaluru,Bachelor,Full-time,18,37386.0,9.8,3.0,21,11.0,10,0,8.2,5
+EMP201284,56,Female,Design,Surat,Master,Part-time,23,78168.0,9.2,3.2,9,5.7,14,5,5.2,4
+EMP201285,55,Male,IT,Vadodara,Master,Full-time,34,50850.0,10.3,3.5,8,2.1,14,1,5.3,7
+EMP201286,45,Male,Design,Vadodara,Bachelor,Contract,23,49863.0,7.3,2.6,21,18.3,4,3,13.4,8
+EMP201287,23,Male,Customer Support,Mumbai,Diploma,Part-time,0,49432.0,9.5,3.8,11,9.7,4,1,4.7,5
+EMP201288,47,Female,Operations,Rajkot,Master,Full-time,24,22908.0,9.1,3.2,24,7.9,2,3,4.3,10
+EMP201289,48,Female,Marketing,Mumbai,Bachelor,Full-time,25,38214.0,11.0,2.6,19,7.9,6,5,3.9,10
+EMP201290,35,Male,IT,Delhi,Diploma,Full-time,7,77908.0,9.5,4.1,14,8.7,13,0,10.5,5
+EMP201291,34,Other,HR,Pune,Bachelor,Full-time,2,77683.0,8.7,3.7,20,12.7,11,3,7.3,9
+EMP201292,34,Female,HR,Delhi,Bachelor,Contract,5,59062.0,7.2,3.0,20,15.7,12,2,4.1,3
+EMP201293,49,Female,Design,Surat,Diploma,Contract,27,60691.0,9.6,3.4,10,9.5,10,1,13.0,7
+EMP201294,53,Female,Accounting,Delhi,Master,Full-time,23,20291.0,7.7,3.1,6,20.6,0,1,5.0,10
+EMP201295,42,Female,Customer Support,Rajkot,Master,Full-time,20,64469.0,8.8,2.8,10,1.4,7,2,17.0,2
+EMP201296,43,Female,IT,Pune,Master,Full-time,20,39362.0,7.9,3.1,1,7.9,2,1,11.1,6
+EMP201297,59,Female,Marketing,Surat,Master,Full-time,35,37930.0,8.7,3.8,14,8.5,14,2,1.3,9
+EMP201298,34,Female,IT,Rajkot,Bachelor,Full-time,10,37289.0,8.9,3.2,6,9.9,14,3,6.9,10
+EMP201299,35,Female,Design,Surat,Diploma,Part-time,4,40743.0,9.2,3.1,3,14.1,1,1,9.9,3
+EMP201300,36,Male,IT,Bengaluru,Bachelor,Full-time,6,68785.0,8.4,3.0,2,9.0,7,3,11.0,7
+EMP201301,43,Female,Design,Bengaluru,Diploma,Full-time,12,50802.0,8.3,3.7,14,3.4,5,1,11.2,1
+EMP201302,39,Female,IT,Ahmedabad,Bachelor,Full-time,6,43583.0,9.1,3.1,18,17.6,3,4,4.2,8
+EMP201303,21,Male,Customer Support,Pune,Master,Full-time,0,66056.0,9.0,2.5,4,11.1,8,2,17.3,1
+EMP201304,35,Male,HR,Surat,Bachelor,Part-time,14,51279.0,7.2,3.4,25,9.7,10,0,4.5,8
+EMP201305,46,Male,Marketing,Bengaluru,Bachelor,Contract,12,59927.0,11.5,3.6,5,1.2,10,3,4.5,5
+EMP201306,28,Male,Design,Surat,Diploma,Full-time,5,41275.0,7.3,2.5,2,15.2,13,4,2.9,4
+EMP201307,39,Male,Customer Support,Delhi,Master,Full-time,13,35750.0,10.4,2.2,8,1.3,14,2,10.0,2
+EMP201308,48,Male,Operations,Ahmedabad,Master,Contract,24,37775.0,8.4,2.6,0,6.9,0,2,1.1,10
+EMP201309,22,Female,Accounting,Rajkot,Bachelor,Contract,0,47882.0,6.9,3.1,21,4.4,1,5,4.5,4
+EMP201310,49,Male,Accounting,Ahmedabad,Diploma,Full-time,28,58581.0,7.8,4.1,10,10.2,10,4,5.1,5
+EMP201311,32,Female,Marketing,Surat,Master,Full-time,11,71776.0,8.9,2.6,5,3.5,15,3,5.5,9
+EMP201312,22,Male,Sales,Pune,Bachelor,Contract,0,50901.0,9.8,3.0,2,19.6,14,0,8.6,4
+EMP201313,31,Male,HR,Ahmedabad,Bachelor,Full-time,0,49292.0,8.5,2.8,7,6.5,14,5,13.6,6
+EMP201314,51,Female,Accounting,Ahmedabad,Bachelor,Full-time,30,58980.0,7.0,2.7,24,11.0,8,2,4.3,8
+EMP201315,45,Male,Design,Surat,Bachelor,Contract,13,33978.0,6.8,3.3,21,7.0,14,2,4.5,7
+EMP201316,38,Male,Customer Support,Pune,Bachelor,Full-time,18,48006.0,6.0,3.1,17,8.0,6,0,9.6,7
+EMP201317,44,Male,HR,Mumbai,Bachelor,Full-time,17,55374.0,6.7,3.2,4,16.7,7,4,2.4,2
+EMP201318,46,Male,Marketing,Rajkot,Master,Full-time,20,69870.0,8.0,3.3,24,12.7,15,3,5.1,3
+EMP201319,49,Female,Design,Bengaluru,Diploma,Part-time,15,42465.0,9.9,3.7,9,12.9,7,5,1.9,1
+EMP201320,59,Male,Customer Support,Bengaluru,Master,Contract,37,34522.0,6.5,4.1,24,31.2,0,5,14.7,5
+EMP201321,53,Female,Marketing,Bengaluru,Diploma,Contract,21,18382.0,8.2,2.9,8,22.3,0,5,16.2,8
+EMP201322,40,Female,Operations,Delhi,Bachelor,Part-time,16,48596.0,5.6,3.4,4,26.3,14,5,6.3,5
+EMP201323,21,Male,Marketing,Rajkot,Master,Full-time,1,77286.0,9.0,3.5,15,1.9,6,0,13.2,2
+EMP201324,41,Male,IT,Mumbai,Bachelor,Full-time,17,23614.0,9.1,2.6,7,8.3,6,5,4.2,10
+EMP201325,43,Female,Customer Support,Mumbai,Master,Full-time,10,53895.0,8.9,3.7,15,5.7,12,3,4.4,3
+EMP201326,58,Male,Accounting,Delhi,Diploma,Full-time,29,59252.0,8.2,4.4,20,3.1,6,2,9.5,8
+EMP201327,50,Female,IT,Ahmedabad,Bachelor,Full-time,22,61099.0,8.9,4.5,2,16.7,14,4,29.7,6
+EMP201328,52,Male,Customer Support,Mumbai,Bachelor,Full-time,31,81189.0,11.0,3.2,21,2.8,7,2,16.4,9
+EMP201329,47,Female,Accounting,Surat,Diploma,Full-time,20,37346.0,7.9,2.4,21,6.1,8,5,2.0,3
+EMP201330,59,Male,Design,Rajkot,Diploma,Full-time,27,59883.0,8.4,2.5,17,5.9,3,0,7.2,6
+EMP201331,45,Male,Operations,Rajkot,High School,Contract,11,39931.0,9.1,3.5,19,9.9,0,0,2.4,4
+EMP201332,28,Female,Operations,Surat,Master,Full-time,1,52611.0,6.9,2.9,14,8.6,9,3,3.8,7
+EMP201333,26,Female,Sales,Bengaluru,Master,Part-time,0,41946.0,10.3,2.5,18,0.9,15,4,4.8,4
+EMP201334,46,Female,Operations,Surat,Diploma,Full-time,14,23812.0,7.2,3.4,18,21.3,6,4,3.4,4
+EMP201335,22,Male,IT,Delhi,High School,Full-time,0,27795.0,9.6,3.2,12,3.7,14,3,19.6,7
+EMP201336,51,Male,IT,Bengaluru,Master,Full-time,26,58896.0,8.1,3.1,19,6.9,6,1,4.7,6
+EMP201337,41,Male,Marketing,Delhi,Bachelor,Contract,17,43057.0,7.6,3.0,15,7.8,5,3,12.9,6
+EMP201338,41,Female,Sales,Mumbai,High School,Full-time,11,25041.0,8.0,4.0,17,9.6,9,0,3.3,8
+EMP201339,48,Male,Accounting,Vadodara,Diploma,Full-time,18,41754.0,7.9,4.3,9,14.6,13,1,3.5,10
+EMP201340,26,Female,Customer Support,Surat,Master,Contract,3,24390.0,8.8,3.1,0,12.7,15,2,10.1,7
+EMP201341,49,Female,Operations,Vadodara,Master,Contract,18,32218.0,7.6,4.2,9,3.0,2,3,4.0,5
+EMP201342,48,Female,Customer Support,Pune,Bachelor,Full-time,16,51595.0,8.4,3.1,4,9.8,0,4,5.9,2
+EMP201343,43,Male,Marketing,Rajkot,Bachelor,Full-time,17,57412.0,8.4,3.9,12,2.8,10,0,8.1,7
+EMP201344,41,Male,Design,Surat,Bachelor,Full-time,16,59304.0,8.1,3.5,3,12.8,6,4,0.9,8
+EMP201345,33,Male,Sales,Pune,Diploma,Full-time,12,73023.0,8.5,2.4,12,7.0,13,3,5.2,8
+EMP201346,53,Male,Marketing,Delhi,Bachelor,Part-time,22,85172.0,9.5,2.9,20,1.3,0,2,11.0,8
+EMP201347,29,Female,Accounting,Vadodara,Diploma,Part-time,0,18000.0,7.6,3.5,17,9.6,11,0,10.7,3
+EMP201348,27,Male,Marketing,Bengaluru,Master,Full-time,0,47046.0,8.0,3.4,9,15.7,14,5,11.3,4
+EMP201349,53,Male,IT,Surat,Master,Contract,25,40564.0,8.1,4.1,2,5.3,4,1,4.9,9
+EMP201350,48,Male,Sales,Rajkot,Master,Part-time,17,65943.0,8.1,3.4,11,8.8,14,2,4.7,6
+EMP201351,26,Male,IT,Vadodara,Bachelor,Full-time,0,29383.0,8.4,5.0,5,3.5,7,3,1.3,9
+EMP201352,26,Female,IT,Ahmedabad,Bachelor,Full-time,0,32050.0,12.0,4.1,19,10.9,5,4,1.9,1
+EMP201353,39,Female,Sales,Rajkot,Bachelor,Full-time,9,68851.0,8.2,3.6,19,4.4,2,3,3.7,6
+EMP201354,58,Male,Operations,Ahmedabad,Diploma,Full-time,30,76631.0,9.6,4.1,15,10.2,8,0,6.0,1
+EMP201355,21,Male,Accounting,Bengaluru,Diploma,Part-time,0,65273.0,8.2,4.2,22,6.7,13,0,10.2,5
+EMP201356,57,Female,IT,Bengaluru,Master,Full-time,36,23282.0,7.5,4.2,18,4.6,13,5,5.0,2
+EMP201357,34,Female,Sales,Surat,Master,Full-time,7,41440.0,8.5,4.5,8,8.8,4,5,4.2,9
+EMP201358,35,Male,Customer Support,Pune,Diploma,Part-time,9,68399.0,9.2,4.3,1,10.5,14,1,9.5,1
+EMP201359,22,Female,Sales,Delhi,Master,Full-time,0,72357.0,7.8,2.3,21,12.8,10,3,1.8,8
+EMP201360,43,Male,IT,Bengaluru,Diploma,Full-time,22,43561.0,8.8,2.6,18,13.9,10,1,2.9,6
+EMP201361,30,Male,HR,Bengaluru,High School,Full-time,10,30314.0,6.9,2.2,25,1.3,1,0,9.2,8
+EMP201362,28,Male,Customer Support,Surat,Master,Full-time,6,47866.0,9.9,3.1,1,5.3,2,4,3.7,7
+EMP201363,30,Female,Marketing,Rajkot,Master,Full-time,2,37481.0,8.4,3.4,1,9.6,12,4,0.9,10
+EMP201364,31,Male,HR,Pune,High School,Full-time,10,53499.0,8.5,2.6,5,5.9,2,4,0.9,7
+EMP201365,37,Female,Customer Support,Mumbai,Bachelor,Full-time,9,58683.0,8.2,4.2,8,19.3,10,2,8.8,7
+EMP201366,48,Female,Accounting,Delhi,Bachelor,Full-time,18,50457.0,9.3,3.2,13,5.0,7,1,10.7,7
+EMP201367,27,Female,Sales,Surat,Bachelor,Full-time,0,65952.0,8.4,3.7,10,23.9,5,4,4.8,8
+EMP201368,24,Male,Customer Support,Rajkot,Bachelor,Contract,0,73517.0,7.9,4.5,19,6.0,10,1,2.2,7
+EMP201369,40,Female,Sales,Surat,Bachelor,Contract,7,77319.0,8.2,3.2,14,3.0,8,2,16.4,1
+EMP201370,23,Male,Accounting,Mumbai,High School,Full-time,3,49628.0,6.0,3.8,17,7.5,13,1,13.0,5
+EMP201371,26,Male,Operations,Vadodara,Bachelor,Full-time,0,28605.0,8.2,2.7,15,12.2,8,5,3.4,10
+EMP201372,54,Male,Design,Delhi,Diploma,Full-time,31,57553.0,7.0,3.7,22,2.0,11,5,16.1,3
+EMP201373,54,Male,HR,Delhi,Master,Full-time,20,77625.0,9.5,3.8,24,8.1,4,4,8.6,6
+EMP201374,50,Male,Design,Pune,Diploma,Full-time,29,51015.0,8.0,3.6,23,26.6,12,0,10.3,4
+EMP201375,60,Female,Sales,Ahmedabad,Master,Contract,40,51456.0,7.2,2.5,13,23.4,7,0,5.8,5
+EMP201376,53,Female,HR,Vadodara,Diploma,Full-time,30,37263.0,6.7,3.5,6,2.9,10,2,6.7,5
+EMP201377,23,Male,Customer Support,Pune,Bachelor,Contract,0,57513.0,7.8,3.4,0,10.7,13,0,3.2,1
+EMP201378,35,Male,Sales,Pune,PhD,Full-time,15,39264.0,8.6,2.9,14,9.7,11,2,5.8,7
+EMP201379,29,Female,Design,Ahmedabad,Bachelor,Full-time,5,52564.0,8.8,3.5,23,9.2,13,2,10.3,4
+EMP201380,22,Male,Marketing,Pune,Master,Full-time,0,47556.0,8.7,4.5,8,12.9,3,3,6.7,7
+EMP201381,48,Female,Marketing,Surat,PhD,Full-time,15,18000.0,7.5,2.6,18,14.9,12,3,7.0,4
+EMP201382,47,Female,Customer Support,Delhi,Diploma,Full-time,17,67300.0,9.3,3.4,2,0.6,15,5,6.6,8
+EMP201383,35,Male,Design,Rajkot,High School,Full-time,9,34169.0,8.7,3.2,8,20.3,5,2,0.6,2
+EMP201384,45,Male,Accounting,Bengaluru,Bachelor,Full-time,19,53337.0,7.4,2.6,22,20.2,0,2,5.3,3
+EMP201385,43,Other,Sales,Delhi,Diploma,Full-time,9,64488.0,8.1,4.5,24,7.3,3,5,11.4,8
+EMP201386,60,Female,Customer Support,Rajkot,Diploma,Full-time,31,63550.0,7.5,3.8,12,12.4,8,2,5.4,1
+EMP201387,51,Male,Operations,Ahmedabad,Master,Full-time,21,47475.0,7.6,4.2,8,4.9,3,4,2.4,8
+EMP201388,49,Male,HR,Rajkot,Diploma,Full-time,27,53500.0,8.8,4.6,6,16.7,4,4,4.5,9
+EMP201389,55,Male,HR,Rajkot,Master,Full-time,25,34019.0,8.4,3.8,22,1.6,15,1,9.5,6
+EMP201390,51,Male,Customer Support,Rajkot,Bachelor,Part-time,18,50595.0,10.0,3.9,9,12.9,14,5,5.2,3
+EMP201391,49,Male,Operations,Rajkot,Bachelor,Full-time,29,67927.0,9.4,2.8,1,27.3,5,0,13.7,1
+EMP201392,27,Male,HR,Pune,Bachelor,Full-time,0,39251.0,9.4,4.0,-5,12.7,0,0,29.1,9
+EMP201393,40,Female,Accounting,Delhi,Master,Full-time,14,63443.0,8.2,4.2,1,20.4,7,2,5.8,3
+EMP201394,59,Male,Accounting,Mumbai,Diploma,Full-time,35,53440.0,9.8,3.5,10,2.0,10,1,4.2,2
+EMP201395,23,Male,Accounting,Vadodara,Bachelor,Full-time,0,71286.0,8.6,5.0,24,9.6,13,1,12.5,8
+EMP201396,40,Female,Customer Support,Surat,Bachelor,Full-time,6,43613.0,8.1,4.4,13,19.5,6,3,6.9,2
+EMP201397,40,Female,Customer Support,Mumbai,Master,Full-time,11,54790.0,7.9,3.8,9,4.2,4,5,4.4,7
+EMP201398,23,Female,Operations,Pune,Diploma,Full-time,3,77838.0,8.9,2.7,0,18.2,10,5,10.7,7
+EMP201399,43,Female,Design,Vadodara,Bachelor,Full-time,10,59203.0,5.8,3.4,25,14.7,12,0,2.3,2
+EMP201400,33,Male,Sales,Pune,High School,Full-time,5,45847.0,8.7,3.3,20,6.8,8,5,13.6,4
+EMP201401,49,Male,Customer Support,Delhi,PhD,Part-time,16,73059.0,7.2,2.8,1,2.6,7,4,2.7,6
+EMP201402,24,Male,Marketing,Bengaluru,Master,Full-time,0,53718.0,8.2,3.6,6,1.6,3,2,7.7,3
+EMP201403,21,Female,HR,Pune,Diploma,Full-time,0,54444.0,8.0,4.3,9,12.8,5,5,6.7,4
+EMP201404,58,Female,Accounting,Rajkot,PhD,Part-time,28,48340.0,9.0,4.4,14,13.9,0,2,9.9,6
+EMP201405,22,Male,IT,Mumbai,Diploma,Full-time,2,31611.0,8.9,2.8,22,3.5,1,2,7.1,9
+EMP201406,21,Female,Operations,Mumbai,Master,Full-time,0,38615.0,9.2,3.5,2,0.4,13,0,4.6,5
+EMP201407,57,Female,Customer Support,Mumbai,Master,Full-time,26,49177.0,7.7,3.0,15,3.5,15,4,0.7,8
+EMP201408,23,Male,Marketing,Delhi,Bachelor,Part-time,0,68216.0,8.8,3.8,8,14.7,1,4,7.8,8
+EMP201409,27,Male,Customer Support,Mumbai,PhD,Part-time,0,60315.0,6.1,2.9,14,9.8,5,3,18.4,1
+EMP201410,50,Female,IT,Surat,Bachelor,Full-time,28,80899.0,8.9,3.7,9,10.8,1,0,17.5,7
+EMP201411,35,Male,Design,Delhi,Bachelor,Part-time,11,48418.0,10.8,4.3,22,12.3,4,5,8.8,3
+EMP201412,56,Female,Marketing,Rajkot,Master,Full-time,33,40316.0,7.5,3.5,21,2.8,5,5,8.0,8
+EMP201413,25,Female,Accounting,Delhi,Bachelor,Full-time,5,71905.0,10.3,4.4,6,7.9,7,5,2.7,4
+EMP201414,58,Female,Operations,Rajkot,Diploma,Part-time,29,54575.0,8.3,3.6,10,16.0,2,3,13.1,6
+EMP201415,27,Male,Customer Support,Rajkot,Bachelor,Full-time,0,58912.0,8.1,4.1,21,14.6,14,1,9.8,4
+EMP201416,56,Female,Design,Vadodara,High School,Full-time,30,77505.0,9.4,3.1,22,11.9,1,5,14.1,9
+EMP201417,55,Male,Operations,Ahmedabad,High School,Full-time,31,42915.0,8.6,2.9,16,14.7,15,2,0.8,1
+EMP201418,32,Female,Operations,Surat,Master,Contract,9,51347.0,8.1,4.0,3,11.5,15,0,3.9,9
+EMP201419,54,Male,HR,Surat,Bachelor,Full-time,21,48304.0,8.1,2.7,15,8.5,15,0,7.8,4
+EMP201420,29,Female,HR,Surat,Bachelor,Full-time,0,52152.0,7.9,4.1,16,12.6,4,4,0.8,2
+EMP201421,35,Female,Customer Support,Surat,Master,Full-time,2,41524.0,9.2,3.9,12,6.2,2,3,14.7,10
+EMP201422,42,Female,Design,Rajkot,Master,Full-time,15,58640.0,8.0,2.8,4,33.9,10,3,17.5,3
+EMP201423,23,Female,Marketing,Mumbai,Diploma,Full-time,0,82727.0,8.8,3.6,23,19.2,1,1,10.3,6
+EMP201424,49,Female,Design,Delhi,Master,Full-time,26,70872.0,7.7,3.9,16,5.4,11,2,10.7,3
+EMP201425,35,Male,Sales,Surat,Bachelor,Contract,5,39077.0,8.3,4.4,3,10.1,5,2,19.2,3
+EMP201426,36,Male,Operations,Ahmedabad,Bachelor,Full-time,4,55166.0,7.6,3.8,3,21.8,5,2,5.7,3
+EMP201427,22,Female,Design,Surat,Bachelor,Full-time,0,68981.0,8.6,1.6,11,7.7,3,5,9.7,7
+EMP201428,35,Male,Accounting,Ahmedabad,Diploma,Full-time,10,62935.0,7.7,3.7,6,6.0,8,4,9.3,3
+EMP201429,26,Other,Customer Support,Delhi,Master,Full-time,0,46907.0,7.5,3.1,18,5.7,2,0,2.8,8
+EMP201430,38,Male,Design,Pune,High School,Part-time,12,56450.0,8.7,3.1,15,8.0,15,0,8.4,2
+EMP201431,31,Female,Operations,Mumbai,High School,Full-time,8,50162.0,7.7,4.0,6,14.2,11,1,9.9,7
+EMP201432,41,Male,IT,Pune,Bachelor,Full-time,7,71527.0,8.2,3.1,12,4.3,15,3,4.0,4
+EMP201433,60,Female,IT,Mumbai,Bachelor,Full-time,30,49533.0,9.3,3.4,2,11.8,5,1,8.6,9
+EMP201434,51,Female,Operations,Pune,Bachelor,Full-time,20,53510.0,7.3,1.9,13,24.3,12,3,4.3,1
+EMP201435,37,Female,Operations,Rajkot,Bachelor,Part-time,3,50184.0,7.3,3.9,23,8.5,5,4,8.4,7
+EMP201436,43,Male,Customer Support,Surat,Bachelor,Part-time,14,59638.0,6.7,3.0,3,13.4,7,1,2.5,1
+EMP201437,33,Male,IT,Ahmedabad,Master,Full-time,0,72843.0,8.2,2.6,8,6.5,12,2,0.9,8
+EMP201438,56,Male,Design,Pune,Bachelor,Full-time,35,55847.0,8.6,4.2,2,8.3,4,5,15.6,5
+EMP201439,25,Female,Operations,Bengaluru,Master,Contract,0,22575.0,9.1,2.8,19,4.9,13,0,11.0,6
+EMP201440,44,Male,Accounting,Surat,Bachelor,Full-time,12,52349.0,7.2,4.0,0,6.8,1,3,5.1,6
+EMP201441,47,Female,Sales,Vadodara,Master,Full-time,20,38341.0,9.5,2.1,24,3.6,3,0,7.9,8
+EMP201442,45,Female,IT,Ahmedabad,Bachelor,Full-time,24,59862.0,7.8,3.1,3,7.3,0,1,3.6,4
+EMP201443,28,Male,Customer Support,Delhi,Diploma,Full-time,3,46359.0,7.9,2.6,18,9.2,6,3,7.3,1
+EMP201444,58,Female,Operations,Vadodara,Diploma,Full-time,25,56858.0,8.7,3.9,8,10.8,1,5,8.5,9
+EMP201445,37,Male,Customer Support,Rajkot,Bachelor,Part-time,10,66798.0,7.7,4.4,5,19.3,4,4,3.8,2
+EMP201446,60,Female,Customer Support,Bengaluru,High School,Full-time,30,47640.0,10.8,3.6,15,9.5,3,2,7.2,6
+EMP201447,46,Male,Accounting,Ahmedabad,Bachelor,Full-time,26,28217.0,8.7,3.0,4,4.5,15,1,12.2,4
+EMP201448,29,Male,IT,Bengaluru,Bachelor,Full-time,7,32589.0,9.4,3.1,20,5.8,5,2,8.0,7
+EMP201449,56,Female,Marketing,Delhi,Bachelor,Full-time,29,61053.0,8.9,2.9,4,0.7,1,3,12.5,3
+EMP201450,21,Male,HR,Pune,Bachelor,Full-time,0,73225.0,7.2,3.2,24,0.5,14,4,5.4,6
+EMP201451,33,Female,Marketing,Pune,Bachelor,Full-time,13,33982.0,7.1,2.9,8,9.8,13,1,12.4,3
+EMP201452,49,Female,HR,Rajkot,High School,Part-time,16,33521.0,7.1,3.2,20,9.4,8,5,4.6,10
+EMP201453,53,Female,Accounting,Delhi,Bachelor,Full-time,28,57250.0,8.0,2.6,25,8.5,5,3,8.0,4
+EMP201454,39,Female,Customer Support,Pune,Bachelor,Full-time,12,54410.0,10.7,3.3,12,1.6,5,0,4.4,10
+EMP201455,26,Male,Accounting,Mumbai,Bachelor,Full-time,1,58399.0,8.1,2.7,25,25.1,7,5,5.2,9
+EMP201456,44,Female,Customer Support,Rajkot,Bachelor,Full-time,17,21376.0,11.0,3.1,11,5.6,10,3,1.7,3
+EMP201457,60,Female,IT,Surat,Diploma,Full-time,34,55967.0,7.4,3.2,11,11.0,0,3,0.6,9
+EMP201458,34,Female,IT,Ahmedabad,Bachelor,Full-time,4,54125.0,7.9,3.7,8,20.8,9,4,38.7,8
+EMP201459,54,Male,HR,Surat,PhD,Full-time,22,46002.0,7.4,4.5,18,2.9,8,3,2.8,5
+EMP201460,35,Male,Accounting,Pune,Master,Full-time,9,41476.0,8.1,2.5,20,0.8,5,1,2.1,1
+EMP201461,29,Female,Sales,Surat,Bachelor,Full-time,0,62094.0,9.3,4.2,23,16.5,10,0,9.5,4
+EMP201462,47,Male,HR,Pune,Master,Part-time,22,18460.0,8.9,3.9,9,10.0,8,5,10.8,8
+EMP201463,55,Male,Operations,Delhi,Bachelor,Full-time,31,41146.0,7.3,3.4,3,5.6,14,2,7.2,10
+EMP201464,46,Female,Sales,Mumbai,Diploma,Full-time,26,71037.0,10.0,5.0,2,15.1,15,3,6.1,10
+EMP201465,33,Female,Marketing,Ahmedabad,Bachelor,Full-time,8,60934.0,9.6,2.9,11,3.2,8,3,2.8,7
+EMP201466,35,Female,Marketing,Rajkot,Bachelor,Full-time,9,92689.0,8.6,3.3,20,7.0,2,4,6.0,9
+EMP201467,22,Female,HR,Rajkot,Master,Full-time,0,46106.0,7.9,3.1,3,19.2,4,0,9.5,9
+EMP201468,34,Female,Sales,Vadodara,High School,Full-time,12,37777.0,7.2,2.8,1,12.9,1,4,2.7,4
+EMP201469,36,Female,Customer Support,Mumbai,Master,Full-time,13,75271.0,6.2,4.5,12,12.6,15,5,1.9,4
+EMP201470,49,Female,HR,Vadodara,Bachelor,Full-time,28,56566.0,8.2,4.0,25,17.2,10,1,3.5,2
+EMP201471,50,Male,Marketing,Ahmedabad,Master,Full-time,20,18000.0,5.4,3.7,4,2.5,1,5,8.4,3
+EMP201472,25,Female,Customer Support,Surat,Diploma,Full-time,0,51421.0,7.4,4.0,18,4.0,2,2,5.4,7
+EMP201473,52,Male,HR,Delhi,Diploma,Full-time,22,68517.0,8.4,3.8,17,13.4,0,0,17.0,3
+EMP201474,47,Male,Sales,Delhi,Bachelor,Full-time,21,54688.0,6.7,2.8,0,1.2,3,3,11.4,5
+EMP201475,47,Female,HR,Ahmedabad,Master,Full-time,21,62752.0,8.3,3.0,17,5.9,0,0,7.0,6
+EMP201476,48,Female,Accounting,Surat,Bachelor,Full-time,23,38487.0,8.1,3.5,5,21.7,10,3,9.9,1
+EMP201477,48,Female,Customer Support,Ahmedabad,Bachelor,Full-time,14,25115.0,7.7,2.6,18,6.6,0,2,17.0,3
+EMP201478,44,Female,HR,Surat,Diploma,Full-time,11,39730.0,7.4,0.1,6,10.2,6,2,7.1,2
+EMP201479,52,Male,Design,Ahmedabad,Bachelor,Full-time,28,69862.0,5.9,4.9,19,4.1,11,4,6.8,6
+EMP201480,35,Female,Marketing,Ahmedabad,High School,Full-time,10,76315.0,10.2,2.6,5,8.5,14,1,6.0,6
+EMP201481,48,Male,Customer Support,Mumbai,Master,Part-time,20,53686.0,8.9,4.9,4,5.8,13,2,4.7,4
+EMP201482,50,Male,IT,Pune,Diploma,Full-time,26,20872.0,8.6,3.1,22,7.5,1,0,12.1,4
+EMP201483,41,Male,Customer Support,Pune,Master,Full-time,9,55358.0,7.8,3.3,10,4.4,7,3,2.4,6
+EMP201484,60,Female,Operations,Surat,PhD,Full-time,32,55974.0,6.9,3.9,10,6.1,5,3,13.3,1
+EMP201485,43,Female,IT,Bengaluru,Master,Full-time,16,82725.0,7.3,3.0,9,14.0,1,2,9.3,6
+EMP201486,22,Female,Accounting,Bengaluru,High School,Contract,0,41560.0,8.6,2.6,21,27.3,9,3,2.2,4
+EMP201487,26,Male,Operations,Ahmedabad,Master,Full-time,1,84872.0,8.8,4.2,14,18.9,5,3,4.7,7
+EMP201488,46,Male,Accounting,Ahmedabad,Diploma,Full-time,13,46763.0,9.9,3.5,13,18.2,11,4,5.8,3
+EMP201489,24,Male,Sales,Vadodara,Bachelor,Full-time,0,57903.0,9.5,3.2,20,0.8,11,3,8.6,3
+EMP201490,47,Male,Customer Support,Vadodara,Master,Full-time,13,49703.0,8.0,4.0,4,10.2,7,1,6.8,1
+EMP201491,52,Male,Accounting,Ahmedabad,Diploma,Part-time,18,57857.0,8.0,2.8,3,5.4,0,0,11.4,3
+EMP201492,51,Male,IT,Rajkot,Bachelor,Full-time,30,85535.0,9.8,2.2,8,7.8,8,3,5.0,5
+EMP201493,28,Female,Accounting,Delhi,Master,Full-time,0,43630.0,9.1,2.8,13,9.8,7,1,5.8,3
+EMP201494,52,Female,Design,Surat,Diploma,Full-time,29,18000.0,8.6,3.6,6,6.0,8,5,5.4,7
+EMP201495,59,Male,Design,Ahmedabad,Master,Full-time,30,53442.0,7.7,3.3,3,8.6,7,4,3.5,8
+EMP201496,41,Female,HR,Vadodara,Master,Full-time,14,68424.0,7.5,4.2,4,7.8,6,4,16.2,6
+EMP201497,36,Male,IT,Ahmedabad,Master,Full-time,9,36238.0,9.1,2.8,5,7.1,8,0,9.1,10
+EMP201498,22,Male,IT,Delhi,Diploma,Contract,2,19260.0,8.1,4.3,15,5.0,12,2,5.6,5
+EMP201499,37,Female,IT,Surat,Bachelor,Contract,16,70938.0,8.8,3.9,5,14.3,11,2,2.9,10
+EMP201500,55,Male,Design,Rajkot,Master,Full-time,29,30094.0,7.7,3.0,19,1.6,3,2,7.6,1
